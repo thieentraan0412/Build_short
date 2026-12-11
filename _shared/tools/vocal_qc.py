@@ -32,7 +32,9 @@ INST_EN = {'pluck': 'ukulele', 'marimba': 'marimba', 'bassn': 'plucked bass', 'b
            'kazoo': 'kazoo', 'accordion': 'accordion', 'strings': 'spiccato strings'}
 KIT_EN = {'toy': 'hand claps and shaker', 'pop': 'claps and tambourine', 'clap': 'hand claps and tambourine', 'tri': 'triangle and soft shaker',
           'wood': 'woodblock and shaker', 'comic': 'cartoon woodblocks', 'epic': 'timpani and snare', 'bongo': 'bongos', 'rim': 'rim clicks and brushes',
-          'sleigh': 'sleigh bells and clip-clop woodblocks', 'brush': 'brushes', 'latin': 'claves and shaker', 'none': 'no drums'}
+          'sleigh': 'sleigh bells and clip-clop woodblocks', 'brush': 'brushes', 'latin': 'claves and shaker', 'none': 'no drums',
+          'boogie': 'brushes, shaker and finger snaps', 'rub': 'rubboard scrape, snare and woodblock', 'doowop': 'finger snaps and soft shaker',
+          'tamb': 'frame drum and tambourine'}
 GENRE = {'playful': 'Playful Kids Pop', 'happy': 'Catchy Sing-along', 'funny': 'Cartoon Musical (comedy)', 'magic': 'Cartoon Musical (magical)',
          'cute': 'Nursery Rhyme', 'bouncy': 'Bouncy Melody', 'epic': 'Cartoon Musical (big finish)', 'suspense': 'Cartoon Musical'}
 FINAL_CL = re.compile(r'(ŋz|ŋk?s|kz|ks|ɡz|gz|ts|dz|lz|vz|nz|mz|ðz|ps|bz|z|s|ʃ|tʃ|dʒ|θ|k|t|p|d|ɡ|g)$')   # âm cuối dễ bị nuốt khi hát

@@ -1,0 +1,908 @@
+{
+ "bpm": 120,
+ "dur": 24,
+ "secs": [
+  {
+   "id": "hook",
+   "t0": 0,
+   "t1": 4.15
+  },
+  {
+   "id": "lens",
+   "t0": 4.15,
+   "t1": 13
+  },
+  {
+   "id": "gag",
+   "t0": 13,
+   "t1": 24
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "emo": "curious",
+   "who": "loupe",
+   "text": "Could you sleep in a pile of friends?",
+   "em": [
+    "sleep",
+    "pile",
+    "friends"
+   ],
+   "t": 0.38,
+   "dur": 2.239,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 47,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 48,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 50,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.87,
+      "d": 0.125,
+      "m": 50,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 0.995,
+      "d": 0.125,
+      "m": 50,
+      "syl": 4,
+      "w": 4
+     },
+     {
+      "t": 1.12,
+      "d": 0.25,
+      "m": 52,
+      "syl": 5,
+      "w": 5
+     },
+     {
+      "t": 1.37,
+      "d": 0.25,
+      "m": 50,
+      "syl": 6,
+      "w": 6
+     },
+     {
+      "t": 1.62,
+      "d": 0.5,
+      "m": 52,
+      "syl": 7,
+      "w": 7
+     }
+    ]
+   }
+  },
+  {
+   "id": "L02",
+   "emo": "excited",
+   "who": "loupe",
+   "text": "Let's zoom in!",
+   "em": [
+    "zoom"
+   ],
+   "catch": true,
+   "t": 3.318,
+   "dur": 0.999,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2381,
+      "m": 48,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3581,
+      "d": 0.2381,
+      "m": 50,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.5962,
+      "d": 0.4762,
+      "m": 52,
+      "syl": 2,
+      "w": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "L03",
+   "emo": "calm",
+   "who": "loupe",
+   "text": "Some ladybugs nap in a big pile!",
+   "em": [
+    "ladybugs",
+    "nap",
+    "pile"
+   ],
+   "t": 4.48,
+   "dur": 2.669,
+   "tune": {
+    "mode": "sing-talk",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2778,
+      "m": 50,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3978,
+      "d": 0.2778,
+      "m": 47,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.6756,
+      "d": 0.2778,
+      "m": 50,
+      "syl": 2,
+      "w": 1
+     },
+     {
+      "t": 0.9533,
+      "d": 0.2778,
+      "m": 50,
+      "syl": 3,
+      "w": 1
+     },
+     {
+      "t": 1.2311,
+      "d": 0.2778,
+      "m": 47,
+      "syl": 4,
+      "w": 2
+     },
+     {
+      "t": 1.5089,
+      "d": 0.2778,
+      "m": 50,
+      "syl": 5,
+      "w": 3
+     },
+     {
+      "t": 1.7867,
+      "d": 0.2778,
+      "m": 52,
+      "syl": 6,
+      "w": 4
+     },
+     {
+      "t": 2.0644,
+      "d": 0.2778,
+      "m": 50,
+      "syl": 7,
+      "w": 5
+     },
+     {
+      "t": 2.3422,
+      "d": 0.5556,
+      "m": 55,
+      "syl": 8,
+      "w": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "L04",
+   "emo": "calm",
+   "who": "loupe",
+   "text": "Together, they keep safe from the cold!",
+   "em": [
+    "together",
+    "safe",
+    "cold"
+   ],
+   "was": "Together, safe from the cold!",
+   "why": "base.en nghe \"safe from\" thành \"save from\" (05/12/2026); thêm \"they keep\" thì cả hai Whisper nghe đúng",
+   "t": 7.536,
+   "dur": 2.778,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2778,
+      "m": 50,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3978,
+      "d": 0.2778,
+      "m": 52,
+      "syl": 1,
+      "w": 0
+     },
+     {
+      "t": 0.6756,
+      "d": 0.2778,
+      "m": 50,
+      "syl": 2,
+      "w": 0
+     },
+     {
+      "t": 1.2311,
+      "d": 0.2778,
+      "m": 50,
+      "syl": 3,
+      "w": 1
+     },
+     {
+      "t": 1.5089,
+      "d": 0.2778,
+      "m": 52,
+      "syl": 4,
+      "w": 2
+     },
+     {
+      "t": 1.7867,
+      "d": 0.2778,
+      "m": 55,
+      "syl": 5,
+      "w": 3
+     },
+     {
+      "t": 2.0644,
+      "d": 0.2778,
+      "m": 52,
+      "syl": 6,
+      "w": 4
+     },
+     {
+      "t": 2.3422,
+      "d": 0.2778,
+      "m": 50,
+      "syl": 7,
+      "w": 5
+     },
+     {
+      "t": 2.62,
+      "d": 0.2778,
+      "m": 47,
+      "syl": 8,
+      "w": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "L05",
+   "emo": "happy",
+   "who": "loupe",
+   "text": "Pile up! Nap all winter!",
+   "em": [
+    "pile",
+    "nap",
+    "winter"
+   ],
+   "t": 10.48,
+   "dur": 1.937,
+   "tune": {
+    "mode": "sing",
+    "pre": 0.12,
+    "chorus": "nap",
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2419,
+      "m": 50,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3619,
+      "d": 0.2419,
+      "m": 52,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.8458,
+      "d": 0.2419,
+      "m": 55,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 1.0877,
+      "d": 0.2419,
+      "m": 52,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.3297,
+      "d": 0.2419,
+      "m": 50,
+      "syl": 4,
+      "w": 4
+     },
+     {
+      "t": 1.5716,
+      "d": 0.4839,
+      "m": 47,
+      "syl": 5,
+      "w": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "L06",
+   "emo": "calm",
+   "who": "dot",
+   "t": 14.1,
+   "dur": 2.06,
+   "pace": 0.8,
+   "text": "Forty-one... forty-two... and...",
+   "say": "Forty-one! Forty-two! And...",
+   "em": [
+    "forty-two"
+   ],
+   "was": "Forty-one... forty-two... (say: \"Forty one... forty two...\")",
+   "why": "Kokoro bf_isabella +3,5 nửa cung đọc \"Forty-one...\" thành tiếng mà Whisper nghe \"I’ve already won\" / \"A 41-42\"; dấu chấm than tách hai số thì cả hai Whisper nghe \"41, 42\" (thử 14 cách, 05/12/2026). Thêm \"and...\" (Dot ngủ gật trước khi kịp nói số 43): phụ đề đủ 3 từ, cả hai Whisper nghe đúng"
+  },
+  {
+   "id": "L07",
+   "emo": "happy",
+   "who": "loupe",
+   "text": "Pile up! Nap all winter!",
+   "em": [
+    "pile",
+    "nap",
+    "winter"
+   ],
+   "t": 18.08,
+   "dur": 1.937,
+   "tune": {
+    "mode": "sing",
+    "pre": 0.12,
+    "chorus": "nap",
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2419,
+      "m": 50,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3619,
+      "d": 0.2419,
+      "m": 52,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.8458,
+      "d": 0.2419,
+      "m": 55,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 1.0877,
+      "d": 0.2419,
+      "m": 52,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.3297,
+      "d": 0.2419,
+      "m": 50,
+      "syl": 4,
+      "w": 4
+     },
+     {
+      "t": 1.5716,
+      "d": 0.4839,
+      "m": 47,
+      "syl": 5,
+      "w": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "L08",
+   "emo": "happy",
+   "who": "loupe",
+   "text": "Can YOU count this pile?",
+   "say": "Can you count this pile?",
+   "em": [
+    "you",
+    "count",
+    "pile"
+   ],
+   "cta": true,
+   "was": "Can YOU count the ladybugs? (pace .9)",
+   "why": "CTA ≤ 2 s mà vẫn chậm: câu cũ ở .81 nói 4,0 âm tiết/s (Vocal QC), ở .72–.75 dài 2,03–2,15 s; \"How many ladybugs?\" ở .765 nói 4,25 âm tiết/s, chậm hơn thì small.en nghe \"lay debugs\"; \"Count the ladybug pile!\" không phải câu hỏi (qa.py: câu hỏi kết cho trẻ). \"Can YOU count this pile?\" ở .765: 1,69 s, 3,2 âm tiết/s, cả hai Whisper nghe đúng (thử 15 cách, 05/12/2026). Câu hỏi trẻ trả lời bằng cách đếm; Dot đếm ngay sau đó",
+   "t": 20.257,
+   "dur": 1.689,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2419,
+      "m": 50,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3619,
+      "d": 0.2419,
+      "m": 55,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.6039,
+      "d": 0.2419,
+      "m": 52,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.8458,
+      "d": 0.2419,
+      "m": 50,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.0877,
+      "d": 0.4839,
+      "m": 52,
+      "syl": 4,
+      "w": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "L09",
+   "emo": "startled",
+   "who": "dot",
+   "t": 22.4,
+   "dur": 1.489,
+   "pace": 0.8,
+   "text": "One, two, three...",
+   "em": [
+    "one"
+   ],
+   "was": "One, two...",
+   "why": "Whisper nghe \"One, two...\" thành \"1, 2, 3\" / \"1, 2, 8\" (tự đếm tiếp); \"One, two, three...\" thì cả hai Whisper nghe đúng"
+  }
+ ],
+ "hit": {
+  "words": [
+   0,
+   0.12
+  ],
+  "flop": [
+   0.8,
+   1.3
+  ],
+  "bounce": [
+   1.3,
+   2.1
+  ],
+  "startle": 0.95,
+  "puzzle": [
+   2,
+   2.9
+  ],
+  "titleOut": [
+   2.1,
+   2.4
+  ],
+  "step": [
+   3.05,
+   3.75
+  ],
+  "zoom": [
+   4.15,
+   4.65
+  ],
+  "glide": [
+   4.9,
+   8.2
+  ],
+  "hundreds": 7.45,
+  "pull": [
+   8.2,
+   8.9
+  ],
+  "gusts": [
+   8.75,
+   9.75
+  ],
+  "pileUp": [
+   10.62,
+   10.92
+  ],
+  "napZ": [
+   11.3,
+   12.6
+  ],
+  "lensDown": [
+   12.55,
+   13
+  ],
+  "tap39": 13.35,
+  "tap40": 13.75,
+  "nod": [
+   16.2,
+   16.6
+  ],
+  "snores": [
+   16.7,
+   17.35
+  ],
+  "spindle": [
+   16.75,
+   17.45
+  ],
+  "tuck": [
+   17.35,
+   17.95
+  ],
+  "glows": [
+   20.3,
+   22
+  ],
+  "recall": 22.15,
+  "wake": [
+   22.3,
+   22.65
+  ],
+  "loop": [
+   23.6,
+   24
+  ]
+ },
+ "standard": "2026-11b",
+ "song": {
+  "key": "G",
+  "tonic": 7,
+  "film": 120,
+  "parts": [
+   {
+    "t0": 0,
+    "t1": 3.2,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "G Em C D"
+   },
+   {
+    "t0": 3.2,
+    "t1": 4.6,
+    "bpm": 126,
+    "beat": 0.47619,
+    "origin": 3.2,
+    "meter": 4,
+    "chords": "C D"
+   },
+   {
+    "t0": 4.6,
+    "t1": 10.6,
+    "bpm": 108,
+    "beat": 0.555556,
+    "origin": 4.6,
+    "meter": 4,
+    "chords": "G C Em D"
+   },
+   {
+    "t0": 10.6,
+    "t1": 12.8,
+    "bpm": 124,
+    "beat": 0.483871,
+    "origin": 10.6,
+    "meter": 4,
+    "chords": "G,C D"
+   },
+   {
+    "t0": 12.8,
+    "t1": 18.2,
+    "bpm": 116,
+    "beat": 0.517241,
+    "origin": 12.8,
+    "meter": 4,
+    "chords": "C G Am D"
+   },
+   {
+    "t0": 18.2,
+    "t1": 24,
+    "bpm": 124,
+    "beat": 0.483871,
+    "origin": 18.2,
+    "meter": 4,
+    "chords": "G,C D G Em"
+   }
+  ],
+  "chart": [
+   [
+    0,
+    2,
+    "G"
+   ],
+   [
+    2,
+    3.2,
+    "Em"
+   ],
+   [
+    3.2,
+    4.6,
+    "C"
+   ],
+   [
+    4.6,
+    6.822,
+    "G"
+   ],
+   [
+    6.822,
+    9.044,
+    "C"
+   ],
+   [
+    9.044,
+    10.6,
+    "Em"
+   ],
+   [
+    10.6,
+    12.535,
+    "G"
+   ],
+   [
+    12.535,
+    12.8,
+    "D"
+   ],
+   [
+    12.8,
+    14.869,
+    "C"
+   ],
+   [
+    14.869,
+    16.938,
+    "G"
+   ],
+   [
+    16.938,
+    18.2,
+    "Am"
+   ],
+   [
+    18.2,
+    20.135,
+    "G"
+   ],
+   [
+    20.135,
+    22.071,
+    "D"
+   ],
+   [
+    22.071,
+    24,
+    "G"
+   ]
+  ],
+  "motif": [
+   {
+    "b": 0,
+    "d": 0.5,
+    "s": 7
+   },
+   {
+    "b": 0.5,
+    "d": 0.5,
+    "s": 9
+   },
+   {
+    "b": 1.5,
+    "d": 0.5,
+    "s": 12
+   },
+   {
+    "b": 2,
+    "d": 0.5,
+    "s": 9
+   },
+   {
+    "b": 2.5,
+    "d": 0.5,
+    "s": 7
+   },
+   {
+    "b": 3,
+    "d": 1,
+    "s": 4
+   }
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "t0": 0,
+   "t1": 2.4,
+   "what": "Dot (vừa đếm \"1, 2\") ngả lưng xuống đống bọ rùa như xuống nệm, cả đống nảy; \"Could you sleep in a pile of friends?\""
+  },
+  {
+   "id": "setup",
+   "t0": 2.4,
+   "t1": 4.9,
+   "what": "Miss Loupe bước tới miệng hốc gỗ: \"Let's zoom in!\", kính lớn bật lên"
+  },
+  {
+   "id": "discovery",
+   "t0": 4.9,
+   "t1": 13,
+   "what": "Trong kính: lia dọc đống bọ rùa ngủ (\"Some ladybugs nap in a big pile!\") · HUNDREDS! · gió tuyết ngoài hốc, đống nằm yên (\"Together, safe from the cold!\") · điệp khúc 1: hai bạn lăn lên đỉnh, cả đống ngủ"
+  },
+  {
+   "id": "surprise",
+   "t0": 13,
+   "t1": 18.08,
+   "what": "Gag: Dot đếm bạn 39, 40, \"Forty-one... forty-two... and...\", gục đầu ngủ gật, ngáy; Spindle ló xuống; Miss Loupe đắp chăn lá"
+  },
+  {
+   "id": "payoff",
+   "t0": 18.08,
+   "t1": 20.257,
+   "what": "Điệp khúc 2: cả đống phập phồng theo nhịp, Miss Loupe đung đưa; nhạc chơi giai điệu"
+  },
+  {
+   "id": "cta",
+   "t0": 20.257,
+   "t1": 24,
+   "what": "\"Can YOU count this pile?\": vòng sáng mời đếm; chữ móc trở lại; Dot giật mình hất lá, \"One, two, three...\" như khung đầu"
+  }
+ ],
+ "shots": [
+  {
+   "t": 0,
+   "kind": "trung, khúc gỗ đổ phủ tuyết, hốc đầy bọ rùa, máy đặt cao đẩy chậm",
+   "why": "khung nối vòng lặp: Dot vừa đếm \"1, 2\"; chữ móc nảy"
+  },
+  {
+   "t": 0.8,
+   "kind": "rung nhẹ: Dot ngả lưng xuống đống, cả đống nảy",
+   "why": "phản ứng bằng hành động: ngủ trong đống bạn"
+  },
+  {
+   "t": 2,
+   "kind": "máy lùi nhẹ, dấu \"?\" trên Miss Loupe",
+   "why": "bí ẩn: trong hốc có bao nhiêu bạn?"
+  },
+  {
+   "t": 3.05,
+   "kind": "máy hạ, lia theo Miss Loupe bước tới miệng hốc",
+   "why": "\"Let's zoom in!\": vào bí mật"
+  },
+  {
+   "t": 4.15,
+   "kind": "kính lớn bật lên giữa khung",
+   "why": "bí mật xảy ra trong kính"
+  },
+  {
+   "t": 5.6,
+   "kind": "lia trong kính sâu vào hốc",
+   "why": "\"Some ladybugs nap in a big pile!\" thành hình: đống nối dài"
+  },
+  {
+   "t": 7.45,
+   "kind": "phóng thêm trong kính, chữ HUNDREDS!",
+   "why": "wow: đếm không xuể"
+  },
+  {
+   "t": 8.399999999999999,
+   "kind": "phóng nhỏ lại trong kính: thấy miệng hốc, gió tuyết thổi ngang",
+   "why": "lý do: an toàn trước cái lạnh"
+  },
+  {
+   "t": 10.7,
+   "kind": "đẩy trong kính vào đỉnh đống",
+   "why": "điệp khúc 1 diễn bằng hành động: hai bạn lăn lên, cả đống ngủ"
+  },
+  {
+   "t": 12.55,
+   "kind": "kính hạ xuống, cận Dot trên đỉnh đống",
+   "why": "mở gag: Dot đếm bạn"
+  },
+  {
+   "t": 15,
+   "kind": "máy trôi theo Dot đếm chậm dần",
+   "why": "gag: mí mắt nặng, gục đầu"
+  },
+  {
+   "t": 16.6,
+   "kind": "rung nhẹ khi gục; Spindle ló xuống ở góc hốc",
+   "why": "bất ngờ: Dot ngủ gật giữa chừng; trứng phục sinh"
+  },
+  {
+   "t": 17.35,
+   "kind": "máy lùi: Miss Loupe đắp chiếc lá",
+   "why": "đạo cụ gài từ khung đầu"
+  },
+  {
+   "t": 18.3,
+   "kind": "máy đung đưa theo nhịp, cả đống phập phồng",
+   "why": "điệp khúc 2: trẻ đọc theo"
+  },
+  {
+   "t": 20.3,
+   "kind": "đẩy vào đống, vòng sáng trên vài bạn",
+   "why": "CTA: mời trẻ đếm"
+  },
+  {
+   "t": 22.15,
+   "kind": "máy về khung đầu, chữ móc trở lại, Dot giật mình",
+   "why": "vòng lặp liền"
+  }
+ ],
+ "secret": {
+  "kw": [
+   "pile",
+   "nap",
+   "winter",
+   "ladybugs",
+   "cold"
+  ]
+ }
+}

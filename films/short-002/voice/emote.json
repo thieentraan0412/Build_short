@@ -1,0 +1,20 @@
+{
+ "L07": {
+  "emo": "proud",
+  "k": 0.5,
+  "range_before": 8.2,
+  "range_after": 10.0,
+  "median_hz": 80.9,
+  "em_words": 1,
+  "version": 1
+ },
+ "L08": {
+  "emo": "startled",
+  "k": 0.9,
+  "range_before": 11.6,
+  "range_after": 13.5,
+  "median_hz": 93.9,
+  "em_words": 1,
+  "version": 1
+ }
+}

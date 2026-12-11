@@ -1,6 +1,8 @@
 # SHORT-005 · Soundtrack Timeline
 
-> **Bản hiện hành:** lượt Sound Design Plan (11/2026), ngay bên dưới; bảng đầy đủ ở [`SOUND-PLAN.md`](SOUND-PLAN.md). Lượt nhạc nền sinh động (11/2026, [mục cuối](#lượt-nhạc-nền-sinh-động-112026--bản-trước-sound-design-plan)) và các bảng cũ hơn giữ lại để so sánh; các điểm nhấn viết tay vẫn dùng.
+> **Cập nhật 23/11/2026 (chuẩn 11/2026b, dựng lại theo SHORT-016):** nhạc nay theo bài hát của tập "Tap-Tap Waltz" (La trưởng, `SONG` trong `timeline.js`), lớp nhịp `Groove(..., song=, accomp=True)`, điệp khúc "Same smell? Same home!" ×2 do vibraphone chơi giai điệu, mọi cảnh giọng trưởng ≥ 108 BPM (bỏ cảnh rình rập Pha♯ thứ và cảnh lắng "hush"), âm thanh theo cảnh 4 lớp. Bảng hiện hành sinh tự động ở [`SOUND-PLAN.md`](SOUND-PLAN.md); hướng nhạc ở [`TREATMENT.md`](TREATMENT.md) mục A. Các bảng dưới đây là của các lượt trước, giữ lại để so sánh.
+
+> **Lượt trước (bản 24 s):** lượt Sound Design Plan (11/2026), ngay bên dưới; bảng đầy đủ ở [`SOUND-PLAN.md`](SOUND-PLAN.md). Lượt nhạc nền sinh động (11/2026, [mục cuối](#lượt-nhạc-nền-sinh-động-112026--bản-trước-sound-design-plan)) và các bảng cũ hơn giữ lại để so sánh; các điểm nhấn viết tay vẫn dùng.
 
 ## Lượt Sound Design Plan (11/2026) · bản hiện hành
 

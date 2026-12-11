@@ -1,5 +1,7 @@
 # SHORT-008 · Bảng cue âm thanh (hình ↔ tiếng)
 
+> **Cập nhật 23/11/2026 (dựng lại theo chuẩn 11/2026b, như SHORT-016):** phần dưới đây mô tả bản 22 s. Mốc thời gian của các cue đã dời theo timeline mới (25 s); hai tia "pop" cuối, cú bừng sáng và nhiệt kế nay nằm đúng vào các chữ "Mix, pop, glow… heat" của điệp khúc 1; các tiếng lặp được ghi thành chuỗi có chủ đích (`pops`, `albiecount`, `flash2`); thêm chữ móc thu nhỏ, bong bóng khi câu giải thích hết, máy đẩy vào ở câu hỏi kết và điệp khúc 2 (xoa tay hơ, đuôi nháy ba nhịp, băng lấp lánh). Tiếng "run cầm cập" dưới câu móc nhỏ lại (lời rõ ≥ 12 dB). Bảng hiện hành: [`SOUND-PLAN.md`](SOUND-PLAN.md) (sinh từ `out/music.json`, `events.json`, `out/scenes.json`), [`TREATMENT.md`](TREATMENT.md) mục 7, 8, A và H.
+
 Mọi tiếng động đặt theo sự kiện trong `timeline.js` (`EV`) → `events.json` → `mix.py` (bảng `SFX`). Tiếng nằm dưới lời thì ở dải cao và nhỏ, hoặc ở dải trầm; tiếng động nhường giọng bằng `toon.duck`. Mỗi chuyển cảnh một tiếng riêng.
 
 | Giây | Hình | Tiếng | Hàm |

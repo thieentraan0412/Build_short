@@ -1,5 +1,7 @@
 # SHORT-006 · Soundtrack Timeline
 
+> **Cập nhật 23/11/2026 (dựng lại theo chuẩn 11/2026b, như SHORT-016):** phần dưới đây mô tả bản 22 s. "Barnyard Hoedown" giờ là một bài hát (Mi trưởng, 6 phần 112–126 BPM, cảnh nhạc 112–136 BPM): 6/9 câu đọc vào phách, điệp khúc "Tap, tap! Like milking tiny cows!" ×2 (kazoo chơi giai điệu), chủ đề của tập là giai điệu điệp khúc; không còn cảnh rón rén ở Đô thăng thứ (100 BPM, `tiptoe`), mọi cảnh giọng trưởng ≥ 108 BPM; mô-típ bí mật Mi–Sol♯–Si dời sang nhịp "ồ" (sau điệp khúc 1, không đè lên lời); giọt trúng kính là một cú ban nhạc chặn (bỏ chỗ khựng sát điệp khúc 2); thêm cảnh nhạc "điệp khúc 2" và lớp nền / năng lượng theo cảnh. Phim dài 25 s. Bảng hiện hành: [`SOUND-PLAN.md`](SOUND-PLAN.md) (sinh từ `out/music.json`, `events.json`, `out/scenes.json`), [`TREATMENT.md`](TREATMENT.md) mục 7, 8, A và H.
+
 ## Lượt chống trùng giữa các tập (11/2026, lượt 2) · bản hiện hành
 
 Điệu riêng của tập: **đồng quê** (móc, "tiny cows"), chiếm 31 % thời lượng. SHORT-004 đã bỏ đồng quê, nên điệu này chỉ còn ở tập này.

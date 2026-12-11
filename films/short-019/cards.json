@@ -1,0 +1,76 @@
+[
+ {
+  "t0": 3.318,
+  "t1": 4.46,
+  "text": "Let's zoom in!",
+  "em": [
+   "zoom"
+  ]
+ },
+ {
+  "t0": 4.48,
+  "t1": 7.34,
+  "text": "Some ladybugs nap in a big pile!",
+  "em": [
+   "ladybugs",
+   "nap",
+   "pile"
+  ]
+ },
+ {
+  "t0": 7.536,
+  "t1": 10.436,
+  "text": "Together, they keep safe from the cold!",
+  "em": [
+   "together",
+   "safe",
+   "cold"
+  ]
+ },
+ {
+  "t0": 10.48,
+  "t1": 12.54,
+  "text": "Pile up! Nap all winter!",
+  "em": [
+   "pile",
+   "nap",
+   "winter"
+  ]
+ },
+ {
+  "t0": 14.1,
+  "t1": 17.12,
+  "text": "Forty-one... forty-two... and...",
+  "em": [
+   "fortytwo"
+  ]
+ },
+ {
+  "t0": 18.08,
+  "t1": 20.14,
+  "text": "Pile up! Nap all winter!",
+  "em": [
+   "pile",
+   "nap",
+   "winter"
+  ]
+ },
+ {
+  "t0": 20.257,
+  "t1": 22.057,
+  "text": "Can YOU count this pile?",
+  "em": [
+   "you",
+   "count",
+   "pile"
+  ]
+ },
+ {
+  "t0": 22.4,
+  "t1": 23.7,
+  "text": "One, two, three...",
+  "em": [
+   "one"
+  ]
+ }
+]

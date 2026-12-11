@@ -3,50 +3,104 @@
   "id": "L01",
   "text": "What if your pet made you sweets?",
   "voice": "af_heart",
-  "speed": 0.765
+  "speed": 0.765,
+  "kw": [
+   "pet",
+   "sweets"
+  ]
  },
  {
   "id": "L02",
   "text": "My pet does!",
   "voice": "af_jessica",
   "speed": 0.85,
-  "pitch": 5
+  "pitch": 5,
+  "kw": [
+   "pet"
+  ],
+  "emo": "proud",
+  "emo_k": 1.1,
+  "home": 61
  },
  {
   "id": "L03",
   "text": "Let's zoom in!",
   "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.9,
+  "kw": [
+   "zoom"
+  ]
  },
  {
   "id": "L04",
   "text": "Some ants tap aphids for sweet drops!",
   "voice": "af_heart",
-  "speed": 0.765
+  "speed": 0.765,
+  "kw": [
+   "tap",
+   "aphids",
+   "sweet"
+  ]
  },
  {
   "id": "L05",
-  "text": "Like milking tiny cows!",
+  "text": "Tap, tap! Like milking tiny cows!",
   "voice": "af_heart",
-  "speed": 0.765
+  "speed": 0.765,
+  "asr": "Tap, tap! Like milking tiny cows!",
+  "kw": [
+   "tap",
+   "milking",
+   "cows"
+  ]
  },
  {
   "id": "L06",
   "text": "Six legs? In you go!",
   "voice": "bm_lewis",
-  "speed": 0.8
+  "speed": 0.8,
+  "kw": [
+   "legs"
+  ],
+  "emo": "proud",
+  "emo_k": 0.5,
+  "home": 41,
+  "catch": true
  },
  {
   "id": "L07",
   "text": "Wait! Come back!",
   "voice": "af_jessica",
   "speed": 0.85,
-  "pitch": 5
+  "pitch": 5,
+  "kw": [
+   "wait"
+  ],
+  "emo": "excited",
+  "emo_k": 1.1,
+  "home": 61
+ },
+ {
+  "id": "L09",
+  "text": "Tap, tap! Like milking tiny cows!",
+  "voice": "af_heart",
+  "speed": 0.765,
+  "asr": "Tap, tap! Like milking tiny cows!",
+  "kw": [
+   "tap",
+   "milking",
+   "cows"
+  ]
  },
  {
   "id": "L08",
-  "text": "What would YOUR pet make?",
+  "text": "What sweets would your pet make?",
   "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.765,
+  "asr": "What sweets would YOUR pet make?",
+  "kw": [
+   "sweets",
+   "your"
+  ]
  }
 ]

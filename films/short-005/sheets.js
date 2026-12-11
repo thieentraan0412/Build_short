@@ -1,10 +1,11 @@
-// Trang kiểm tra: bảng nhân vật của tập và storyboard, vẽ bằng đúng code của phim (rig dùng chung _shared/characters).
+// Trang kiểm tra: bảng nhân vật của tập và storyboard, vẽ bằng đúng code của phim (rig dùng chung _shared/characters; từ 23/11/2026 nhân vật v2,
+// LOOK.v = 2 đặt trong film.js; nền trời xanh như phim).
 import { C, rrect, subFont, wrap, ground } from '/_shared/kit.js';
 import { drawChar } from '/_shared/characters/stage.js';
 import { BY } from '/_shared/characters/cast/index.js';
 import { drawFilm } from './film.js';
 import { BOARD } from './timeline.js';
-import { antAt, smellCloud, SMELL } from './props.js';
+import { antAt, smellCloud, SMELL, SKY } from './props.js';
 
 function label(c, s, x, y, px = 26, f = C.ink, align = 'center') { c.font = subFont(px); c.fillStyle = f; c.textAlign = align; c.textBaseline = 'middle'; c.fillText(s, x, y); }
 const cell = (c, x, y, w, h, col) => rrect(c, x, y, w, h, 28, col);
@@ -21,9 +22,9 @@ export function modelSheet(c) {
     label(c, n, x, 595, 22);
   });
   label(c, 'NON-SPEAKING · big sister (home smell) and the stranger: the same ant drawing, only the smell cloud differs (visible in the lens)', 40, 650, 26, C.leafD, 'left');
-  cell(c, 20, 675, 700, 380, C.pink);
+  cell(c, 20, 675, 700, 380, SKY.base);
   smellCloud(c, 330, 860, 300, 150, 0, SMELL.home, .34); antAt(c, 220, 960, 200, 0, { dir: 1, walk: 0 }); label(c, 'sister · mint = same home', 370, 1025, 22);
-  cell(c, 740, 675, 700, 380, C.pink);
+  cell(c, 740, 675, 700, 380, SKY.base);
   smellCloud(c, 1080, 860, 300, 150, 0, SMELL.away, .38); antAt(c, 980, 960, 200, 0, { dir: 1, walk: 0, eye: 'shut', shrug: 1 }); label(c, 'stranger · orange = other home (shrugs, walks back)', 1090, 1025, 22);
   cell(c, 1460, 130, 440, 925, C.mintL);
   drawChar(c, BY.loupe, { x: 1680, y: 900, h: 330, expr: 'laugh', showFx: false }); label(c, 'Miss Loupe', 1680, 960, 22);

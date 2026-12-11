@@ -3,43 +3,73 @@
   "id": "L01",
   "text": "What if your ears were on your knees?",
   "voice": "af_heart",
-  "speed": 0.765
+  "speed": 0.765,
+  "kw": [
+   "ears",
+   "knees"
+  ]
  },
  {
   "id": "L02",
   "text": "Let's zoom in!",
   "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.9,
+  "kw": [
+   "zoom"
+  ]
  },
  {
   "id": "L03",
   "text": "Its ears are on its front legs!",
   "voice": "af_heart",
-  "speed": 0.765
+  "speed": 0.765,
+  "kw": [
+   "ears",
+   "legs"
+  ]
  },
  {
   "id": "L04",
-  "text": "Each one is like a tiny drum!",
+  "text": "Ears on the legs, like a tiny drum!",
   "voice": "af_heart",
-  "speed": 0.765
+  "speed": 0.765,
+  "asr": "Ears on the legs, like a tiny drum!",
+  "kw": [
+   "ears",
+   "legs",
+   "drum"
+  ]
  },
  {
   "id": "L05",
   "text": "Hello, little ears!",
   "voice": "af_heart",
-  "speed": 0.765
+  "speed": 0.765,
+  "kw": [
+   "ears"
+  ]
  },
  {
   "id": "L06",
   "text": "Six legs? In you go!",
   "voice": "bm_lewis",
-  "speed": 0.8
+  "speed": 0.8,
+  "kw": [
+   "legs"
+  ],
+  "emo": "proud",
+  "emo_k": 0.5,
+  "home": 41,
+  "catch": true
  },
  {
   "id": "L07",
   "text": "Ears on its head?",
   "voice": "bm_lewis",
-  "speed": 0.8
+  "speed": 0.8,
+  "kw": [
+   "head"
+  ]
  },
  {
   "id": "L08",
@@ -49,14 +79,34 @@
  },
  {
   "id": "L09",
-  "text": "Oops! Sorry!",
+  "text": "Oops! I'm sorry!",
   "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.9,
+  "kw": [
+   "sorry"
+  ]
+ },
+ {
+  "id": "L11",
+  "text": "Ears on the legs, like a tiny drum!",
+  "voice": "af_heart",
+  "speed": 0.765,
+  "asr": "Ears on the legs, like a tiny drum!",
+  "kw": [
+   "ears",
+   "legs",
+   "drum"
+  ]
  },
  {
   "id": "L10",
-  "text": "Where are YOUR ears?",
+  "text": "Where are your ears?",
   "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.765,
+  "asr": "Where are YOUR ears?",
+  "kw": [
+   "your",
+   "ears"
+  ]
  }
 ]

@@ -1,23 +1,31 @@
 1
-00:00:00,100 --> 00:00:03,753
-What if your pet made you sweets? My pet does!
+00:00:02,650 --> 00:00:03,736
+My pet does!
 
 2
-00:00:03,800 --> 00:00:09,000
-Let's zoom in! Some ants tap aphids for sweet drops!
+00:00:03,756 --> 00:00:04,956
+Let's zoom in!
 
 3
-00:00:09,150 --> 00:00:11,909
-Like milking tiny cows!
+00:00:05,280 --> 00:00:08,180
+Some ants tap aphids for sweet drops!
 
 4
-00:00:13,350 --> 00:00:16,247
-Six legs? In you go!
+00:00:09,130 --> 00:00:12,190
+Tap, tap! Like milking tiny cows!
 
 5
-00:00:17,600 --> 00:00:19,400
-Wait! Come back!
+00:00:13,900 --> 00:00:16,400
+Six legs? In you go!
 
 6
-00:00:19,750 --> 00:00:21,550
-What would YOUR pet make?
+00:00:17,750 --> 00:00:18,950
+Wait! Come back!
+
+7
+00:00:19,130 --> 00:00:22,190
+Tap, tap! Like milking tiny cows!
+
+8
+00:00:22,380 --> 00:00:24,520
+What sweets would YOUR pet make?

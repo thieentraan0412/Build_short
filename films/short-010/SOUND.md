@@ -1,5 +1,7 @@
 # SHORT-010 · Bảng cue âm thanh (hình ↔ tiếng)
 
+> **Cập nhật 26/11/2026 (chuẩn 11/2026b):** bảng dưới đây là của bản 44 s. Mốc thời gian đã đổi (phim 48 s, logo 3,5 s, hai lần điệp khúc); tiếng Zip bay lùi tách thành loại `rewind`, thêm `stingout`, `chorus`, `dance`, `badgepop`, `swish` (máy hạ sau móc). Bảng hiện hành: mục SFX Timeline của [`SOUND-PLAN.md`](SOUND-PLAN.md) (sinh từ `events.json`) và bảng `SFX` trong [`mix.py`](mix.py).
+
 Mọi tiếng động đặt theo sự kiện trong `timeline.js` (`EV`) → `events.json` → `mix.py` (bảng `SFX`). Tiếng nằm dưới lời thì ở dải cao và nhỏ, hoặc ở dải trầm; tiếng động nhường giọng bằng `toon.duck`. Mỗi chuyển cảnh một tiếng riêng.
 
 | Giây | Hình | Tiếng | Hàm |

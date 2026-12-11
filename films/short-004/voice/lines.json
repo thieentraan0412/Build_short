@@ -3,52 +3,77 @@
   "id": "L01",
   "text": "Could you smell with your fingers?",
   "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.765,
+  "kw": [
+   "smell",
+   "fingers"
+  ]
  },
  {
   "id": "L02",
   "text": "Ants can! Well, sort of!",
   "voice": "af_jessica",
   "speed": 0.85,
-  "pitch": 5
- },
- {
-  "id": "L03",
-  "text": "Big secrets of tiny bugs!",
-  "voice": "af_heart",
-  "speed": 0.9
+  "pitch": 5,
+  "kw": [
+   "ants"
+  ]
  },
  {
   "id": "L04",
   "text": "This is Crumb, the ant!",
   "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.765,
+  "kw": [
+   "crumb",
+   "ant"
+  ]
  },
  {
   "id": "L05",
   "text": "Let's zoom in!",
   "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.9,
+  "kw": [
+   "zoom"
+  ]
  },
  {
   "id": "L06",
   "text": "Ants sniff with their antennae!",
   "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.765,
+  "kw": [
+   "sniff",
+   "antennae"
+  ]
  },
  {
   "id": "L07",
   "text": "Tap, tap, hello!",
   "voice": "af_jessica",
   "speed": 0.85,
-  "pitch": 5
+  "pitch": 5,
+  "kw": [
+   "tap",
+   "hello"
+  ],
+  "emo": "excited",
+  "emo_k": 0.6,
+  "home": 61
  },
  {
   "id": "L08",
   "text": "So, they follow a map?",
   "voice": "af_jessica",
   "speed": 0.85,
-  "pitch": 5
+  "pitch": 5,
+  "kw": [
+   "follow"
+  ],
+  "emo": "curious",
+  "emo_k": 1.15,
+  "home": 61
  },
  {
   "id": "L09",
@@ -60,44 +85,115 @@
   "id": "L10",
   "text": "They follow a smell trail!",
   "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.765,
+  "kw": [
+   "smell",
+   "trail"
+  ]
+ },
+ {
+  "id": "L03",
+  "text": "Sniff with antennae, follow the trail!",
+  "voice": "af_heart",
+  "speed": 0.765,
+  "kw": [
+   "sniff",
+   "antennae",
+   "trail"
+  ]
  },
  {
   "id": "L11",
   "text": "Some ants keep tiny cows!",
   "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.765,
+  "kw": [
+   "ants",
+   "cows"
+  ]
+ },
+ {
+  "id": "L17",
+  "text": "They give sweet drops, like milk!",
+  "voice": "af_jessica",
+  "speed": 0.85,
+  "pitch": 5,
+  "kw": [
+   "sweet",
+   "milk"
+  ],
+  "emo": "excited",
+  "emo_k": 1.1,
+  "home": 61
  },
  {
   "id": "L12",
   "text": "Six legs? In you go!",
   "voice": "bm_lewis",
-  "speed": 0.8
+  "speed": 0.8,
+  "kw": [
+   "legs"
+  ],
+  "emo": "proud",
+  "emo_k": 0.5,
+  "home": 41,
+  "catch": true
  },
  {
   "id": "L13",
   "text": "Can I hold the lens?",
   "voice": "af_jessica",
   "speed": 0.85,
-  "pitch": 5
+  "pitch": 5,
+  "kw": [
+   "lens"
+  ],
+  "emo": "curious",
+  "emo_k": 1.1,
+  "home": 61
  },
  {
   "id": "L14",
-  "text": "Not yet!",
+  "text": "Not yet, Crumb!",
   "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.765,
+  "kw": [
+   "yet"
+  ]
  },
  {
   "id": "L15",
   "text": "I can carry it!",
   "voice": "af_jessica",
   "speed": 0.85,
-  "pitch": 5
+  "pitch": 5,
+  "kw": [
+   "carry"
+  ],
+  "emo": "excited",
+  "emo_k": 1.1,
+  "home": 61
+ },
+ {
+  "id": "L18",
+  "text": "Sniff with antennae, follow the trail!",
+  "voice": "af_heart",
+  "speed": 0.765,
+  "kw": [
+   "sniff",
+   "antennae",
+   "trail"
+  ]
  },
  {
   "id": "L16",
-  "text": "What can YOU smell right now?",
+  "text": "What can you smell right now?",
   "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.765,
+  "asr": "What can YOU smell right now?",
+  "kw": [
+   "you",
+   "smell"
+  ]
  }
 ]

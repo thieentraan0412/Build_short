@@ -1,5 +1,7 @@
 # SHORT-010 · Soundtrack Timeline
 
+> **Cập nhật 26/11/2026 (dựng lại theo chuẩn 11/2026b, như SHORT-016):** phần dưới đây mô tả bản 44 s. "Rewind Pond Hop" giờ là một bài hát (Mi giáng trưởng, 9 phần 108–132 BPM): 13/18 câu đọc vào phách (77 % số từ), điệp khúc "Big eyes, tiny eyes, flying backwards!" ×2 (trumpet, rồi trống thép chơi giai điệu), samba vẫn là điệu riêng của tập, mọi cảnh giọng trưởng ≥ 108 BPM, lớp nền / năng lượng theo cảnh. Phim 48 s. Bảng hiện hành: [`SOUND-PLAN.md`](SOUND-PLAN.md) (sinh từ `out/music.json`, `events.json`, `out/scenes.json`), [`TREATMENT.md`](TREATMENT.md) mục 7, 8, A và H.
+
 ## Lượt chống trùng giữa các tập (11/2026, lượt 2) · bản hiện hành
 
 Điệu riêng của tập: **samba lễ hội**, chiếm 24 % thời lượng.

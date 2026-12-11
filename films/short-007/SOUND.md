@@ -1,5 +1,7 @@
 # SHORT-007 · Bảng cue âm thanh
 
+> **Cập nhật 23/11/2026 (dựng lại theo chuẩn 11/2026b, như SHORT-016):** phần dưới đây mô tả bản 44 s. Mốc thời gian của các cue đã dời theo timeline mới (48 s); thêm các tiếng của điệp khúc 1, 2 (`chorus`, `sync` ở dải cao, `badgepop`), `liftfly` và các chuỗi có chủ đích (`run`). Bảng hiện hành: [`SOUND-PLAN.md`](SOUND-PLAN.md) (sinh từ `out/music.json`, `events.json`, `out/scenes.json`), [`TREATMENT.md`](TREATMENT.md) mục 7, 8, A và H.
+
 - Tiếng động lấy từ [`_shared/audio/toon.py`](../../_shared/audio/toon.py), `core/audio/sfx.py` và các hàm riêng trong `mix.py` (`beep`, `roll`, `hushroll`, `nom`, `steps`).
 - Nhạc cụ lấy từ [`_shared/audio/band.py`](../../_shared/audio/band.py); tiếng dế của Chirp là `band.chirp`.
 - Không dùng mẫu âm thanh của bên thứ ba.

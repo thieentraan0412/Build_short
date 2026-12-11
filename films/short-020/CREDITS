@@ -1,0 +1,43 @@
+Big Secrets of Tiny Bugs · SHORT-020 "Is a Spider a Bug? Nope!" — third-party material and licences
+
+FONTS (both under the SIL Open Font License 1.1; full texts in _shared/fonts/)
+  Baloo 2 — Copyright 2019 The Baloo 2 Project Authors (https://github.com/EkType/Baloo2)
+    source: https://github.com/google/fonts/tree/main/ofl/baloo2 — _shared/fonts/OFL-Baloo2.txt
+  Paytone One — Copyright 2011 The Paytone Project Authors (https://github.com/googlefonts/paytoneFont)
+    source: https://github.com/google/fonts/tree/main/ofl/paytoneone — _shared/fonts/OFL-PaytoneOne.txt
+
+VOICE
+  Miss Loupe (af_heart), Albie (bm_lewis), Dot (bf_isabella, pitched up 3.5 semitones by _shared/voicefx.py) and
+  Spindle (af_kore, pitched down 1 semitone by _shared/voicefx.py):
+  Kokoro-82M text-to-speech by hexgrad, Apache License 2.0
+    model: https://huggingface.co/hexgrad/Kokoro-82M · runtime: kokoro-onnx (MIT), https://github.com/thewh1teagle/kokoro-onnx
+    phonemes: espeak-ng (GPL-3.0), used as a tool; no espeak-ng output is distributed.
+  Nobody sings in this episode (QUALITY.md §8.3). Spoken lines of Dot, Albie and Spindle are inflected by _shared/emote.py
+    with Praat's PSOLA (praat-parselmouth, GPL-3.0, used as a tool); Miss Loupe's lines keep their original TTS intonation.
+
+MUSIC AND SOUND EFFECTS
+  Original. Every note and every effect are synthesized in mix.py, _shared/audio/band.py, the scene-by-scene
+  groove layer _shared/audio/groove.py (song mode, accompaniment under speech, the new "tarantella" groove of this
+  episode) and the cartoon effects of _shared/audio/toon.py (numpy/scipy), with the procedural helpers of core/audio/sfx.py.
+  The score ("Eight-Leg Tarantella", MUSIC.md and SOUND-PLAN.md) uses the synthesized accordion, banjo, ukulele,
+  xylophone, marimba, glockenspiel, celesta, harp, vibraphone, piano, clarinet, bassoon, flute, kazoo, trumpet,
+  trombone, tuba, steel drum, spiccato strings, pizzicato and percussion voices. The silk "zip", Albie's buzzer
+  "bzzt", the weaving ticks, the chewing and the "PTOO!" are synthesized in mix.py. The room tone is
+  _shared/audio/ambience.py (paper_room). No samples, loops or recordings by third parties.
+
+PICTURE
+  Original. Every frame and both cover images (poster-shorts-9x16.jpg, thumbnail-16x9.jpg) are drawn
+  in code (film.js, poster.js, props.js) with the channel's character rigs in _shared/characters/,
+  including Spindle (the spider), whose on-screen debut this is (_shared/characters/cast/spindle.js),
+  drawn in the channel's character style v2. The silk sticker technique comes from films/long-002/props.js.
+  No images, footage or generated video.
+
+TOOLS (used to make the film, not part of it)
+  Speech check: faster-whisper with the Whisper small.en / base.en models (MIT).
+  Rendering and mux: Chrome Headless Shell via playwright-core (Apache-2.0), ffmpeg.
+
+FACTS
+  Every claim in the narration and on screen, with its source and quoted wording: FACTS.md.
+  Sources: University of Kentucky Department of Entomology (Kentucky Critter Files); Smithsonian Education
+  ("Under the Spell of Spiders"); Cornell Cooperative Extension; Wikipedia "Spider", "Insect"
+  (CC BY-SA 4.0, quoted only).

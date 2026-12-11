@@ -1,55 +1,67 @@
 1
-00:00:00,000 --> 00:00:02,126
-Can you taste with your feet?
-
-2
-00:00:02,250 --> 00:00:04,050
+00:00:02,600 --> 00:00:04,080
 Butterflies can!
 
+2
+00:00:04,908 --> 00:00:06,188
+Let's zoom in!
+
 3
-00:00:04,125 --> 00:00:06,432
-Big secrets of tiny bugs!
+00:00:06,297 --> 00:00:08,777
+Tiny taste spots on its feet!
 
 4
-00:00:06,500 --> 00:00:10,199
-A butterfly lands on a flower. Let's zoom in!
-
-5
-00:00:10,300 --> 00:00:13,599
-Tiny taste spots on its feet tell it right away:
-
-6
-00:00:14,250 --> 00:00:16,190
+00:00:08,797 --> 00:00:10,677
 Sweet! Time to eat!
 
+5
+00:00:12,239 --> 00:00:13,859
+Where are its ears?
+
+6
+00:00:14,049 --> 00:00:15,409
+On its head?
+
 7
-00:00:18,000 --> 00:00:21,311
-What about crickets? Where are its ears?
+00:00:15,859 --> 00:00:17,059
+Nope!
 
 8
-00:00:21,350 --> 00:00:23,548
-On its head? Nope!
+00:00:17,152 --> 00:00:18,532
+A cricket's ears are
 
 9
-00:00:24,000 --> 00:00:26,644
-A cricket's ears are on its front legs!
+00:00:18,552 --> 00:00:19,910
+on its front legs!
 
 10
-00:00:28,000 --> 00:00:31,571
-Honeybees can't talk, so they dance!
+00:00:19,930 --> 00:00:22,470
+Tasting feet and hearing legs!
 
 11
-00:00:32,000 --> 00:00:33,915
-The dance shows the way!
+00:00:24,148 --> 00:00:26,068
+Honeybees can't talk,
 
 12
-00:00:42,000 --> 00:00:44,897
-Six legs? In you go!
+00:00:26,291 --> 00:00:27,931
+so they dance!
 
 13
-00:00:44,950 --> 00:00:48,201
-Go outside with a grown-up, and look closely!
+00:00:29,189 --> 00:00:31,149
+The dance shows the way!
 
 14
-00:00:49,000 --> 00:00:51,119
+00:00:33,750 --> 00:00:36,250
+Six legs? In you go!
+
+15
+00:00:38,250 --> 00:00:40,460
 Hey... is it tasting me?
+
+16
+00:00:40,480 --> 00:00:43,020
+Tasting feet and hearing legs!
+
+17
+00:00:43,813 --> 00:00:45,653
+Can YOUR feet taste ice cream?

@@ -1,5 +1,7 @@
 # SHORT-007 · Soundtrack Timeline
 
+> **Cập nhật 23/11/2026 (dựng lại theo chuẩn 11/2026b, như SHORT-016):** phần dưới đây mô tả bản 44 s. "Glow-Code Bossa" giờ là một bài hát (Si giáng trưởng, 7 phần 112–126 BPM, cảnh nhanh nhất 132): 15/19 câu đọc vào phách (83 % số từ), điệp khúc "Cold light, beetle wings, secret code!" ×2 (kèn đồ chơi, rồi trống thép chơi giai điệu), bossa nova là điệu riêng của tập, mọi cảnh giọng trưởng ≥ 108 BPM (bỏ các cảnh rình rập, nhịp tim hồi hộp Sol thứ, rón rén 96–104 BPM), lớp nền / năng lượng theo cảnh. Phim 48 s. Bảng hiện hành: [`SOUND-PLAN.md`](SOUND-PLAN.md) (sinh từ `out/music.json`, `events.json`, `out/scenes.json`), [`TREATMENT.md`](TREATMENT.md) mục 7, 8, A và H.
+
 ## Lượt chống trùng giữa các tập (11/2026, lượt 2) · bản hiện hành
 
 Điệu riêng của tập: **bossa nova** (điệu mới của kênh, đúng tên màu nhạc), chiếm 24 % thời lượng: móc, sổ, nháy đáp.

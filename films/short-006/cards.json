@@ -1,32 +1,75 @@
 [
  {
-  "t0": 0.1,
-  "t1": 3.753,
-  "text": "What if your pet made you sweets? My pet does!"
+  "t0": 2.65,
+  "t1": 3.736,
+  "text": "My pet does!",
+  "em": [
+   "pet"
+  ]
  },
  {
-  "t0": 3.8,
-  "t1": 9,
-  "text": "Let's zoom in! Some ants tap aphids for sweet drops!"
+  "t0": 3.756,
+  "t1": 4.956,
+  "text": "Let's zoom in!",
+  "em": [
+   "zoom"
+  ]
  },
  {
-  "t0": 9.15,
-  "t1": 11.909,
-  "text": "Like milking tiny cows!"
+  "t0": 5.28,
+  "t1": 8.18,
+  "text": "Some ants tap aphids for sweet drops!",
+  "em": [
+   "tap",
+   "aphids",
+   "sweet"
+  ]
  },
  {
-  "t0": 13.35,
-  "t1": 16.247,
-  "text": "Six legs? In you go!"
+  "t0": 9.13,
+  "t1": 12.19,
+  "text": "Tap, tap! Like milking tiny cows!",
+  "em": [
+   "tap",
+   "tap",
+   "milking",
+   "cows"
+  ]
  },
  {
-  "t0": 17.6,
-  "t1": 19.400000000000002,
-  "text": "Wait! Come back!"
+  "t0": 13.9,
+  "t1": 16.4,
+  "text": "Six legs? In you go!",
+  "em": [
+   "legs"
+  ]
  },
  {
-  "t0": 19.75,
-  "t1": 21.55,
-  "text": "What would YOUR pet make?"
+  "t0": 17.75,
+  "t1": 18.95,
+  "text": "Wait! Come back!",
+  "em": [
+   "wait"
+  ]
+ },
+ {
+  "t0": 19.13,
+  "t1": 22.19,
+  "text": "Tap, tap! Like milking tiny cows!",
+  "em": [
+   "tap",
+   "tap",
+   "milking",
+   "cows"
+  ]
+ },
+ {
+  "t0": 22.38,
+  "t1": 24.52,
+  "text": "What sweets would YOUR pet make?",
+  "em": [
+   "sweets",
+   "your"
+  ]
  }
 ]

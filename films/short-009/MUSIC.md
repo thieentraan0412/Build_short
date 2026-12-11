@@ -1,5 +1,7 @@
 # SHORT-009 · Soundtrack Timeline
 
+> **Cập nhật 26/11/2026 (dựng lại theo chuẩn 11/2026b, như SHORT-016):** phần dưới đây mô tả bản 24 s. "Sunset Counting Song" giờ là một bài hát "Sunset Counting Ska" (Rê trưởng, 7 phần 112–128 BPM): 7/11 câu đọc vào phách (72 % số từ), điệp khúc "Count the wings to find the fly!" ×2 (trumpet chơi giai điệu leo từng bậc như đếm), chủ đề của tập là giai điệu điệp khúc (kazoo của Fizz nhại lại ở gag); không còn cảnh đếm ska 104 BPM, khoảng khựng hồi hộp trước "Nope!" và gag rình rập Si thứ 100 BPM: mọi cảnh giọng trưởng ≥ 108 BPM; cao trào là điệp khúc 1 (ska 128); gag là đi bộ hài 116 BPM; thêm cảnh nhạc "điệp khúc 2" và lớp nền / năng lượng theo cảnh. Ska chiếm khoảng 44 % thời lượng. Phim dài 25 s. Bảng hiện hành: [`SOUND-PLAN.md`](SOUND-PLAN.md) (sinh từ `out/music.json`, `events.json`, `out/scenes.json`), [`TREATMENT.md`](TREATMENT.md) mục 7, 8, A và H.
+
 ## Lượt chống trùng giữa các tập (11/2026, lượt 2) · bản hiện hành
 
 Điệu riêng của tập: **ska** (đếm theo phách lẻ), chiếm 23 % thời lượng.

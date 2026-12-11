@@ -1,5 +1,7 @@
 # SHORT-001 · Soundtrack Timeline
 
+> **Cập nhật 23/11/2026 (dựng lại theo chuẩn 11/2026b, như SHORT-016):** phần dưới đây mô tả bản 52 s ("Tổ khúc khu vườn"). Nhạc nay là bài hát "Garden Jig" (Đô trưởng, 8 phần 108–132 BPM): 15/17 câu đọc vào phách, điệp khúc "Tasting feet and hearing legs!" ×2 (xylophone chơi giai điệu), jig là điệu riêng của tập (35 % thời lượng), mọi cảnh giọng trưởng (bỏ các đoạn rình rập La thứ), nhạc hiệu 0,8 s, lớp nền / năng lượng theo cảnh. Phim 46 s. Bảng hiện hành: [`SOUND-PLAN.md`](SOUND-PLAN.md) (sinh từ `out/music.json`, `events.json`, `out/scenes.json`), [`TREATMENT.md`](TREATMENT.md) mục 7, 8, A và H.
+
 ## Lượt chống trùng giữa các tập (11/2026, lượt 2) · bản hiện hành
 
 Điệu riêng của tập: **jig 12/8** (chân nhảy step-dance), chiếm 24 % thời lượng. Jig chia ba mỗi phách của phim, nên hình vẫn nhún đúng 120 BPM.

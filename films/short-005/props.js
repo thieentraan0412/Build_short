@@ -1,4 +1,4 @@
-// Đạo cụ của SHORT-005: cành cây làm cầu, vườn buổi sáng, kiến thợ nhìn nghiêng (chị kiến và chú kiến lạ dùng chung một hình), mây mùi.
+// Đạo cụ của SHORT-005: cành cây làm cầu, vườn buổi sáng (trời xanh từ 23/11/2026), kiến thợ nhìn nghiêng (chị kiến và chú kiến lạ dùng chung một hình), mây mùi.
 // Khối phẳng, không viền, không gradient (Khối Kẹo Phẳng). Mây mùi là khối phẳng trong mờ, chỉ vẽ trong kính.
 import { C, circle, ell, capsule, rrect, poly, rays, lerp, TAU } from '/_shared/kit.js';
 
@@ -74,11 +74,14 @@ export function wisp(c, x0, y0, x1, y1, t, rgb, on = 1) {
   }
 }
 
-/* ---------- vườn buổi sáng: trời hồng, mặt trời, đồi xa, hoa cúc ---------- */
+/* ---------- vườn buổi sáng: trời xanh sáng, mặt trời, đồi xa, hoa cúc ----------
+   (23/11/2026, chuẩn 11/2026b) trời hồng cũ làm Miss Loupe (hồng đỏ) chìm vào nền (QUALITY.md §5 "nền tương phản", bài học của SHORT-005):
+   nay trời xanh da trời có tia sáng nhạt, nên Miss Loupe, Crumb (hổ phách) và kiến nâu đều nổi rõ; chữ tím / hồng đỏ có viền kem vẫn đọc được */
+export const SKY = { base: '#8EDCFF', ray: '#B4E9FF' };
 export function morning(c, t, o = {}) {
-  c.fillStyle = C.pink; c.fillRect(-2000, -2000, 5080, 5920);
+  c.fillStyle = SKY.base; c.fillRect(-2000, -2000, 5080, 5920);
   const sx = o.sunX ?? 990, sy = o.sunY ?? 830;                     // mặt trời thấp bên phải, không nằm dưới chữ
-  rays(c, sx, sy, '#FFB3D1', t * .04, 14, 3400);
+  rays(c, sx, sy, SKY.ray, t * .04, 14, 3400);
   circle(c, sx, sy, 150, C.mangoL); circle(c, sx, sy, 118, C.lemon);
   for (let x = -700, i = 0; x < 1900; x += 210, i++) ell(c, x, 1380 + (i % 2) * 18, 190, 150, 0, i % 2 ? C.leaf : '#3CCB7A');   // đồi xa
   for (const [x, y, s] of [[90, 1330, .55], [330, 1360, .45], [990, 1340, .5], [-60, 1300, .5]]) daisy(c, x, y, s, t);   // hoa xa, nhỏ

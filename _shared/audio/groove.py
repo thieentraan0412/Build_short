@@ -34,7 +34,8 @@ quy tắc chống trùng lặp của QUALITY.md §4 từ music.json; `_shared/to
 
 **Điệu riêng của tập** (lượt chống trùng giữa các tập, 11/2026 lượt 2). `SIGNATURE` ghi điệu nào thuộc tập nào: jig 12/8 (001),
 calypso (002), swing (003), diễu hành + second-line (004), valse (005), đồng quê (006), bossa nova (007), disco (008), ska (009),
-samba (010), cha-cha-chá (011), reggae (012), cumbia (013), funk (014), tango (015); video dài: swing trinh thám (LONG-002). Mỗi Short dùng điệu riêng của mình ≥ 20 % thời lượng và không mượn điệu riêng của tập khác; `channel.py` so bảng
+samba (010), cha-cha-chá (011), reggae (012), cumbia (013), funk (014), tango (015), xe trượt tuyết (016), boogie-woogie (017), zydeco (018), doo-wop 12/8 (019), tarantella 6/8 (020);
+video dài: swing trinh thám (LONG-002). Mỗi Short dùng điệu riêng của mình ≥ 20 % thời lượng và không mượn điệu riêng của tập khác; `channel.py` so bảng
 cảnh nhạc với `music-plan.json` của mọi Short khác (soundplan.py ghi, qa.py kiểm). Tập mới: thêm một điệu mới vào `STYLES`.
 Điệu `jig` chia ba mỗi phách của phim (`'swing': 'trip'`), nên hình vẫn nhún đúng phách 120 BPM.
 
@@ -143,6 +144,11 @@ KITS = {
     'star':    {'kick': lambda v: kick(v * .6), 'back': lambda v: brush(v * .9), 'hat': lambda v: shaker(v * .8), 'perc': lambda v: clap(v * .45)},   # chổi 2–4, shaker, vỗ tay nhẹ
     # ---- SHORT-016 (11/2026): xe trượt tuyết ----
     'sleigh':  {'kick': lambda v: kick(v * .75), 'back': lambda v: T.block(74, v * .55), 'hat': lambda v: sleighbell(v), 'perc': lambda v: T.block(84, v * .42)},   # chuông xe trượt, mõ "lộc cộc" vó ngựa
+    # ---- SHORT-017…020 (12/2026): bộ gõ của bốn điệu riêng mới ----
+    'boogie':  {'kick': lambda v: kick(v * .7), 'back': lambda v: brush(v * .95), 'hat': lambda v: shaker(v * .8), 'perc': lambda v: snap(v * .6)},          # chổi 2–4, shaker, búng tay
+    'rub':     {'kick': kick, 'back': lambda v: snare(v * .8), 'hat': lambda v: shaker(v * 1.1), 'perc': lambda v: T.block(81, v * .4)},                     # zydeco: ván giặt (shaker cạo), snare, mõ
+    'doowop':  {'kick': lambda v: kick(v * .55), 'back': lambda v: snap(v * 1.05), 'hat': lambda v: shaker(v * .6), 'perc': None},                         # búng tay 2–4, shaker khẽ
+    'tamb':    {'kick': lambda v: tom(41, v * .95), 'back': lambda v: tom(53, v * .55), 'hat': lambda v: tamb(v * .9), 'perc': lambda v: T.block(83, v * .35)},   # tarantella: trống khung + lục lạc
 }
 KIT_VI = {'toy': 'đồ chơi (vỗ tay, shaker, phách gỗ)', 'pop': 'pop (kick, vỗ tay, hi-hat)', 'march': 'diễu hành (snare, lục lạc)',
           'jazz': 'jazz (búng tay, hi-hat, chổi)', 'latin': 'latin (phách gỗ, shaker)', 'wood': 'gỗ (mõ, shaker)', 'tom': 'trống tom',
@@ -152,7 +158,9 @@ KIT_VI = {'toy': 'đồ chơi (vỗ tay, shaker, phách gỗ)', 'pop': 'pop (kic
           'second': 'kèn đồng diễu phố (snare lệch phách, lục lạc)', 'cha': 'cha-cha-chá (chuông bò, guiro, phách)', 'dub': 'reggae one-drop (kick + rim phách 3)',
           'guira': 'cumbia (tambora, güira cạo, bongo)', 'funk': 'funk (snare nốt ma, hi-hat móc kép, vỗ tay)', 'tango': 'tango (bass marcato, chổi "kéo")',
           'sleuth': 'trinh thám (búng tay 2–4, chổi, mõ nhỏ)',
-          'star': 'đêm sao (chổi trống 2–4, shaker, vỗ tay nhẹ)'}
+          'star': 'đêm sao (chổi trống 2–4, shaker, vỗ tay nhẹ)',
+          'boogie': 'boogie (chổi 2–4, shaker, búng tay)', 'rub': 'zydeco (ván giặt cạo, snare, mõ)',
+          'doowop': 'doo-wop (búng tay 2–4, shaker khẽ)', 'tamb': 'tarantella (trống khung, lục lạc)'}
 ROLE_G = {'kick': .7, 'back': .5, 'hat': .62, 'perc': .45, 'bass': 1.1, 'comp': .42, 'arp': .36, 'lead': .42}
 UNDER = {'kick': .8, 'back': .3, 'comp': .6, 'arp': .65}            # dưới lời: tiếng đệm nhỏ lại, giai điệu im
 # (Musical Storytelling, 11/2026b) dưới câu HÁT (song mode): hợp âm của bài đủ nhịp, đủ độ dài, ở dải cao hơn nốt hát; không arp, không câu đáp
@@ -308,6 +316,25 @@ STYLES = {
                'bass': [(0, .95, 'R', .45), (4, .75, '5', .4), (8, .9, '8', .45), (12, .75, '5', .4)],                # đệm chặn phách lẻ, celesta / glockenspiel rải như bông tuyết
                'comp': [(s, .75, None, .2) for s in (2, 6, 10, 14)],
                'arp': [(s, .5, i, .3) for s, i in zip((0, 4, 8, 12), (0, 2, 1, 3))]},
+    # ---- SHORT-017…020 (12/2026): bốn điệu riêng mới, mỗi tập một điệu (SIGNATURE) ----
+    'boogie': {'swing': True, 'kick': [(0, .85), (8, .75)], 'back': [(4, .8), (12, .8)],                             # boogie-woogie GIỌNG TRƯỞNG (SHORT-017, ong run giữ ấm):
+               'hat': [(s, .55 if s % 4 == 0 else .4) for s in O8], 'perc': [(14, .35)],                           # bass móc đơn đi lên xuống R-3-5-6, "run run" như ong rung cơ,
+               'bass': [(0, .95, 'R', .2), (2, .7, '3', .2), (4, .85, '5', .2), (6, .7, '6', .2),                  # piano chặn hợp âm phách lẻ
+                        (8, .9, '8', .2), (10, .7, '6', .2), (12, .85, '5', .2), (14, .7, '3', .2)],
+               'comp': [(2, .7, None, .1), (6, .75, None, .1), (10, .7, None, .1), (14, .75, None, .1)]},
+    'zydeco': {'kick': [(0, .9), (8, .85)], 'back': [(4, .85), (12, .85)],                                          # zydeco two-step GIỌNG TRƯỞNG (SHORT-018, bông tuyết sáu cánh):
+               'hat': [(s, .55 if s % 4 == 2 else .35) for s in range(16)], 'perc': [(3, .4), (11, .4)],            # "ván giặt" (rubboard) cạo móc kép, accordion nảy phách lẻ,
+               'bass': [(0, .95, 'R', .3), (6, .6, '5', .15), (8, .85, '5', .3), (14, .6, 'R', .12)],              # bass gốc – năm, mõ lệch phách
+               'comp': [(2, .8, None, .08), (6, .8, None, .08), (10, .8, None, .08), (13, .5, None, .05), (14, .8, None, .08)]},
+    'doowop': {'swing': 'trip', 'kick': [(0, .7), (8, .6)], 'back': [(4, .75), (12, .75)],                          # doo-wop 12/8 GIỌNG TRƯỞNG (SHORT-019, đống bọ rùa ngủ):
+               'hat': [(4 * b + k, .45 if k == 0 else .28) for b in range(4) for k in range(3)],                   # piano / vibes gõ hợp âm ba móc đơn mỗi phách ("ru"), búng tay 2–4,
+               'bass': [(0, .9, 'R', .45), (4, .65, '5', .3), (8, .85, '6', .45), (12, .65, '5', .3)],             # bass R-5-6-5 chậm rãi, ấm như chăn
+               'comp': [(4 * b + k, .6 if k == 0 else .45, None, .1) for b in range(4) for k in range(3)]},
+    'tarantella': {'swing': 'trip', 'kick': [(0, 1), (8, .85)], 'back': [(4, .55), (12, .55)],                     # tarantella 6/8 GIỌNG TRƯỞNG (SHORT-020, nhện; tên điệu từ "tarantula"):
+                   'hat': [(4 * b + k, .6 if k == 0 else .45) for b in range(4) for k in range(3)],                # lục lạc rung mọi móc đơn, bass "um-pa" phách 1 và 4 của 6/8,
+                   'perc': [(2, .4), (6, .4), (10, .4), (14, .4)],                                                 # đàn gảy (mandolin: banjo / ukulele) chặn hai móc sau mỗi phách
+                   'bass': [(0, .95, 'R', .3), (4, .75, '5', .25), (8, .9, 'R', .3), (12, .75, '5', .25)],
+                   'comp': [(4 * b + k, .7, None, .07) for b in range(4) for k in (1, 2)]},
 }
 STYLE_VI = {'bounce': 'pop nảy', 'skip': 'shuffle nhảy chân sáo', 'march': 'diễu hành', 'polka': 'polka', 'calypso': 'calypso',
             'swing': 'swing', 'sway': 'nửa nhịp đung đưa', 'gallop': 'phi ngựa (nhịp kép)', 'tiptoe': 'rón rén', 'float': 'rải lơ lửng',
@@ -316,7 +343,8 @@ STYLE_VI = {'bounce': 'pop nảy', 'skip': 'shuffle nhảy chân sáo', 'march':
             'sneak': 'rình rập hài', 'sunny': 'ukulele nắng', 'hop': 'nảy lệch phách', 'twinkle': 'hộp nhạc lấp lánh', 'stab': 'dừng nhịp',
             'lilt': 'lơi 3+3+2', 'jig': 'jig 12/8', 'bossa': 'bossa nova', 'ska': 'ska phách lẻ', 'samba': 'samba lễ hội',
             'disco': 'disco', 'secondline': 'second-line kèn đồng', 'chacha': 'cha-cha-chá', 'reggae': 'reggae one-drop', 'cumbia': 'cumbia',
-            'funk': 'funk', 'tango': 'tango', 'sleuth': 'swing trinh thám', 'starwalk': 'shuffle đêm sao', 'sleigh': 'xe trượt tuyết'}
+            'funk': 'funk', 'tango': 'tango', 'sleuth': 'swing trinh thám', 'starwalk': 'shuffle đêm sao', 'sleigh': 'xe trượt tuyết',
+            'boogie': 'boogie-woogie', 'zydeco': 'zydeco two-step', 'doowop': 'doo-wop 12/8', 'tarantella': 'tarantella 6/8'}
 STYLE_FEEL = {'sway': .5, 'hush': .5, 'gallop': 2.}                  # nhịp cảm nhận = BPM × hệ số
 # ---------- điệu riêng của từng tập (QUALITY.md §4, chống trùng giữa các tập) ----------
 # Một điệu ở đây chỉ được dùng trong đúng tập đó; mỗi Short có ≥ 1 điệu riêng, chiếm ≥ 20 % thời lượng nhạc (qa.py).
@@ -324,7 +352,8 @@ STYLE_FEEL = {'sway': .5, 'hush': .5, 'gallop': 2.}                  # nhịp c�
 SIGNATURE = {'jig': 'short-001', 'calypso': 'short-002', 'swing': 'short-003', 'march': 'short-004', 'secondline': 'short-004',
              'waltz': 'short-005', 'waltzfloat': 'short-005', 'country': 'short-006', 'bossa': 'short-007', 'disco': 'short-008',
              'ska': 'short-009', 'samba': 'short-010', 'chacha': 'short-011', 'reggae': 'short-012', 'cumbia': 'short-013', 'funk': 'short-014',
-             'tango': 'short-015', 'sleuth': 'long-002', 'starwalk': 'long-003', 'sleigh': 'short-016'}
+             'tango': 'short-015', 'sleuth': 'long-002', 'starwalk': 'long-003', 'sleigh': 'short-016',
+             'boogie': 'short-017', 'zydeco': 'short-018', 'doowop': 'short-019', 'tarantella': 'short-020'}
 # ---------- phong cách nhạc (Sound Design Plan) ----------
 MOODS = {'playful': 'Playful Cartoon', 'happy': 'Happy Kids', 'funny': 'Funny Comedy', 'magic': 'Magical Adventure',
          'cute': 'Cute & Sweet', 'bouncy': 'Bouncy Rhythm', 'suspense': 'Suspense & Surprise', 'epic': 'Epic Cartoon'}
@@ -333,7 +362,8 @@ STYLE_MOOD = {'bounce': 'happy', 'skip': 'playful', 'march': 'epic', 'polka': 'f
               'hush': 'suspense', 'waltz': 'cute', 'waltzfloat': 'magic', 'stride': 'funny', 'hero': 'epic', 'quest': 'magic',
               'sneak': 'suspense', 'sunny': 'happy', 'hop': 'bouncy', 'twinkle': 'cute', 'stab': 'suspense', 'lilt': 'magic', 'jingle': 'epic',
               'jig': 'playful', 'bossa': 'cute', 'ska': 'bouncy', 'samba': 'bouncy', 'disco': 'happy', 'secondline': 'funny',
-              'chacha': 'funny', 'reggae': 'playful', 'cumbia': 'bouncy', 'funk': 'funny', 'tango': 'playful', 'sleuth': 'funny', 'starwalk': 'playful'}
+              'chacha': 'funny', 'reggae': 'playful', 'cumbia': 'bouncy', 'funk': 'funny', 'tango': 'playful', 'sleuth': 'funny', 'starwalk': 'playful',
+              'boogie': 'funny', 'zydeco': 'bouncy', 'doowop': 'cute', 'tarantella': 'playful'}
 ARCS = {'open': 'Mở đầu', 'build': 'Diễn biến', 'peak': 'Cao trào', 'end': 'Kết'}
 TRANS = {'fill': 'trống dồn', 'riser': 'riser + chũm chọe ngược', 'pickup': 'nốt mồi của nhạc cụ mới', 'run': 'chuỗi nốt đi xuống',
          'gliss': 'vuốt đàn hạc', 'swell': 'dâng lấp lánh', 'drop': 'còi trượt xuống "bwomp"', 'tail': 'ngân đuôi, cảnh sau vào mềm',
@@ -596,7 +626,8 @@ class Groove:
                     lo, hi = PITCHED[S['bass']][1]; r = place(root, lo, hi)
                     deg = 'R' if under and p[2] == '8' else p[2]                   # dưới lời không nhảy quãng tám (bồi âm rơi vào dải giọng)
                     m = {'R': r, '5': r + 7 if r + 7 <= hi + 2 else r - 5, '8': r + 12 if r + 12 <= hi + 7 else r,
-                         '3': r + iv[1], 'A': place(nroot, lo, hi + 5) + (1 if rng.random() < .5 else -1)}[deg]
+                         '3': r + iv[1], '6': r + (8 if iv[1] == 3 else 9),     # '6' (SHORT-017 boogie): quãng sáu
+                         'A': place(nroot, lo, hi + 5) + (1 if rng.random() < .5 else -1)}[deg]
                     self._note(S['bass'], m, t, ROLE_G['bass'] * E * p[1] * en, p[3] * beat * 2, 0)
             if S['comp'] and 'comp' not in S['no'] and 'comp' in st and not self.avoided(t):
                 for k_, p in enumerate(st['comp']):

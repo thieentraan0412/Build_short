@@ -1,6 +1,6 @@
 {
  "bpm": 120,
- "dur": 44,
+ "dur": 48,
  "secs": [
   {
    "id": "hook",
@@ -15,168 +15,978 @@
   {
    "id": "cold",
    "t0": 3.8,
-   "t1": 10.6
+   "t1": 10.45
   },
   {
    "id": "beetle",
-   "t0": 10.6,
-   "t1": 17.7
+   "t0": 10.45,
+   "t1": 18.1
   },
   {
    "id": "code",
-   "t0": 17.7,
-   "t1": 30.45
+   "t0": 18.1,
+   "t1": 31.45
   },
   {
    "id": "album",
-   "t0": 30.45,
-   "t1": 34.9
+   "t0": 31.45,
+   "t1": 35.9
   },
   {
    "id": "gag",
-   "t0": 34.9,
-   "t1": 44
+   "t0": 35.9,
+   "t1": 48
   }
  ],
  "lines": [
   {
    "id": "L01",
+   "emo": "curious",
    "who": "loupe",
-   "t": 0.1,
-   "dur": 1.163,
-   "card": 1,
-   "text": "Could your tummy glow?"
+   "text": "Could your tummy glow?",
+   "em": [
+    "tummy",
+    "glow"
+   ],
+   "t": 0.13,
+   "dur": 1.424,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 53,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 53,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 50,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.87,
+      "d": 0.25,
+      "m": 53,
+      "syl": 3,
+      "w": 2
+     },
+     {
+      "t": 1.12,
+      "d": 0.5,
+      "m": 58,
+      "syl": 4,
+      "w": 3
+     }
+    ]
+   }
   },
   {
    "id": "L02",
+   "emo": "excited",
+   "emote": false,
    "who": "blink",
-   "t": 1.5,
-   "dur": 0.931,
-   "card": 1,
-   "text": "My tummy can!"
+   "text": "My tummy can!",
+   "em": [
+    "can"
+   ],
+   "pace": 0.85,
+   "why": "tốc độ .85 (bản cũ 1: 4,8 âm tiết/s; giọng Blink nâng 8 nửa cung bằng đổi mẫu nên nói nhanh hơn tốc độ TTS ~37 %); không uốn ngữ điệu (emote: false): bản uốn bị base.en nghe \"My turn we can\" / \"My time again\"",
+   "t": 1.88,
+   "dur": 1.119,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 65,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 65,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 69,
+      "syl": 2,
+      "w": 1
+     },
+     {
+      "t": 0.87,
+      "d": 0.5,
+      "m": 65,
+      "syl": 3,
+      "w": 2
+     }
+    ]
+   }
   },
   {
    "id": "L03",
+   "emo": "excited",
    "who": "loupe",
-   "t": 3.9,
-   "dur": 0.999,
-   "card": 2,
    "text": "Let's zoom in!",
-   "catch": true
+   "em": [
+    "zoom"
+   ],
+   "catch": true,
+   "t": 3.948,
+   "dur": 0.999,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2679,
+      "m": 51,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3879,
+      "d": 0.2679,
+      "m": 53,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.6557,
+      "d": 0.5357,
+      "m": 55,
+      "syl": 2,
+      "w": 2
+     }
+    ]
+   }
   },
   {
    "id": "L04",
+   "emo": "surprised",
    "who": "loupe",
-   "t": 5.35,
-   "dur": 1.712,
-   "card": 3,
-   "text": "Fireflies make cold light!"
+   "text": "Fireflies make cold light!",
+   "em": [
+    "cold",
+    "light"
+   ],
+   "t": 5.287,
+   "dur": 2.18,
+   "tune": {
+    "mode": "sing-talk",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2679,
+      "m": 53,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3879,
+      "d": 0.2679,
+      "m": 53,
+      "syl": 1,
+      "w": 0
+     },
+     {
+      "t": 0.6557,
+      "d": 0.2679,
+      "m": 55,
+      "syl": 2,
+      "w": 1
+     },
+     {
+      "t": 0.9236,
+      "d": 0.2679,
+      "m": 58,
+      "syl": 3,
+      "w": 2
+     },
+     {
+      "t": 1.1914,
+      "d": 0.5357,
+      "m": 58,
+      "syl": 4,
+      "w": 3
+     }
+    ]
+   }
   },
   {
    "id": "L05",
+   "emo": "playful",
+   "emo_k": 1.3,
    "who": "blink",
-   "t": 8.05,
+   "text": "Look! No fire!",
+   "em": [
+    "fire"
+   ],
+   "t": 7.966,
    "dur": 0.876,
-   "card": 4,
-   "text": "Look! No fire!"
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2679,
+      "m": 65,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3879,
+      "d": 0.2679,
+      "m": 60,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.6557,
+      "d": 0.5357,
+      "m": 65,
+      "syl": 2,
+      "w": 2
+     }
+    ]
+   }
   },
   {
    "id": "L06",
+   "emo": "curious",
    "who": "loupe",
-   "t": 10.85,
-   "dur": 1.505,
-   "card": 5,
-   "text": "Is a firefly a fly?"
+   "text": "Is a firefly a fly?",
+   "em": [
+    "firefly",
+    "fly"
+   ],
+   "t": 10.618,
+   "dur": 1.894,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2381,
+      "m": 50,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3581,
+      "d": 0.2381,
+      "m": 50,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.5962,
+      "d": 0.2381,
+      "m": 53,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.8343,
+      "d": 0.2381,
+      "m": 53,
+      "syl": 3,
+      "w": 2
+     },
+     {
+      "t": 1.0724,
+      "d": 0.2381,
+      "m": 55,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 1.3105,
+      "d": 0.4762,
+      "m": 58,
+      "syl": 5,
+      "w": 4
+     }
+    ]
+   }
   },
   {
    "id": "L07",
+   "emo": "playful",
    "who": "loupe",
-   "t": 12.95,
-   "dur": 0.628,
-   "card": 5,
    "text": "Nope!",
-   "catch": true
+   "catch": true,
+   "t": 12.999,
+   "dur": 0.628,
+   "tune": {
+    "mode": "sing-talk",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2381,
+      "m": 53,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3581,
+      "d": 0.4762,
+      "m": 46,
+      "syl": 0,
+      "w": 0
+     }
+    ]
+   }
   },
   {
    "id": "L08",
+   "emo": "proud",
+   "emote": false,
    "who": "blink",
-   "t": 13.7,
-   "dur": 0.962,
-   "card": 6,
-   "text": "I'm a little beetle!"
+   "text": "I'm a little beetle!",
+   "em": [
+    "beetle"
+   ],
+   "pace": 0.8,
+   "why": "tốc độ .8 (bản cũ 1: 6,7 âm tiết/s; ở .7 base.en nghe \"Sewing a little beetle\"); không uốn ngữ điệu (emote: false): uốn \"proud\" (kể cả emo_k .5) thì base.en nghe \"I'm a little bit of\" / \"Beethoven\"",
+   "t": 13.951,
+   "dur": 1.227,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2381,
+      "m": 65,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3581,
+      "d": 0.2381,
+      "m": 67,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.5962,
+      "d": 0.2381,
+      "m": 65,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.8343,
+      "d": 0.2381,
+      "m": 67,
+      "syl": 3,
+      "w": 2
+     },
+     {
+      "t": 1.0724,
+      "d": 0.2381,
+      "m": 70,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 1.3105,
+      "d": 0.4762,
+      "m": 67,
+      "syl": 5,
+      "w": 3
+     }
+    ]
+   }
   },
   {
    "id": "L09",
+   "emo": "excited",
    "who": "loupe",
-   "t": 15,
-   "dur": 1.825,
-   "card": 6,
-   "text": "See? Beetle wing cases!"
+   "text": "See? Beetle wing cases!",
+   "em": [
+    "beetle",
+    "wing",
+    "cases"
+   ],
+   "pace": 0.922,
+   "why": "tốc độ .83 thay .765: ở .765 base.en nghe \"beetle\" thành \"B-roll\" (thử ở .83 và .9: cả hai Whisper nghe đúng)",
+   "t": 15.38,
+   "dur": 1.903,
+   "tune": {
+    "mode": "sing-talk",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2381,
+      "m": 55,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3581,
+      "d": 0.2381,
+      "m": 53,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.5962,
+      "d": 0.2381,
+      "m": 55,
+      "syl": 2,
+      "w": 1
+     },
+     {
+      "t": 0.8343,
+      "d": 0.2381,
+      "m": 53,
+      "syl": 3,
+      "w": 2
+     },
+     {
+      "t": 1.0724,
+      "d": 0.2381,
+      "m": 53,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 1.3105,
+      "d": 0.4762,
+      "m": 48,
+      "syl": 5,
+      "w": 3
+     }
+    ]
+   }
   },
   {
    "id": "L10",
+   "emo": "curious",
    "who": "loupe",
-   "t": 18,
-   "dur": 1.587,
-   "card": 7,
-   "text": "Blink, any more secrets?"
+   "text": "Blink, any more secrets?",
+   "em": [
+    "secrets"
+   ],
+   "t": 18.239,
+   "dur": 1.891,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2586,
+      "m": 53,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3786,
+      "d": 0.2586,
+      "m": 53,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.6372,
+      "d": 0.2586,
+      "m": 55,
+      "syl": 2,
+      "w": 1
+     },
+     {
+      "t": 0.8959,
+      "d": 0.2586,
+      "m": 53,
+      "syl": 3,
+      "w": 2
+     },
+     {
+      "t": 1.1545,
+      "d": 0.2586,
+      "m": 50,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 1.4131,
+      "d": 0.5172,
+      "m": 53,
+      "syl": 5,
+      "w": 3
+     }
+    ]
+   }
   },
   {
    "id": "L11",
+   "emo": "playful",
+   "emote": false,
    "who": "blink",
-   "t": 19.85,
-   "dur": 0.51,
-   "card": 7,
-   "text": "No!"
+   "t": 20.35,
+   "dur": 0.856,
+   "text": "No, no!",
+   "pace": 0.85,
+   "was": "No!",
+   "why": "một chữ \"No!\" có xác suất nhận dạng thấp ở cả hai Whisper (< 0,5); \"No, no!\" rõ hơn, vẫn là thán từ, tốc độ .85 như các câu Blink khác"
   },
   {
    "id": "L12",
+   "emo": "playful",
    "who": "blink",
-   "t": 21.45,
-   "dur": 0.886,
-   "card": 8,
-   "text": "Okay, yes."
+   "t": 21.75,
+   "dur": 1.346,
+   "text": "Oh, okay, yes!",
+   "em": [
+    "oh",
+    "yes"
+   ],
+   "pace": 0.8,
+   "was": "Okay, yes.",
+   "why": "tấm phụ đề 2 từ là quá ngắn (\"okay\" không phải thán từ); thêm \"Oh,\" cho rõ lúc Blink chịu thua; tốc độ .8 như các câu Blink khác"
   },
   {
    "id": "L13",
+   "emo": "surprised",
    "who": "loupe",
-   "t": 22.6,
-   "dur": 2.292,
-   "card": 9,
-   "text": "Some fireflies flash a secret code!"
+   "text": "Some fireflies flash a secret code!",
+   "em": [
+    "flash",
+    "secret",
+    "code"
+   ],
+   "t": 23.411,
+   "dur": 2.809,
+   "tune": {
+    "mode": "sing-talk",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2586,
+      "m": 53,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3786,
+      "d": 0.2586,
+      "m": 53,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.6372,
+      "d": 0.2586,
+      "m": 55,
+      "syl": 2,
+      "w": 1
+     },
+     {
+      "t": 0.8959,
+      "d": 0.2586,
+      "m": 53,
+      "syl": 3,
+      "w": 2
+     },
+     {
+      "t": 1.1545,
+      "d": 0.2586,
+      "m": 53,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 1.4131,
+      "d": 0.2586,
+      "m": 55,
+      "syl": 5,
+      "w": 4
+     },
+     {
+      "t": 1.6717,
+      "d": 0.2586,
+      "m": 53,
+      "syl": 6,
+      "w": 4
+     },
+     {
+      "t": 1.9303,
+      "d": 0.5172,
+      "m": 53,
+      "syl": 7,
+      "w": 5
+     }
+    ]
+   }
   },
   {
    "id": "L14",
+   "emo": "excited",
    "who": "blink",
-   "t": 27,
-   "dur": 0.929,
-   "card": 10,
-   "text": "Light up, everyone!"
+   "text": "Light up, everyone!",
+   "em": [
+    "light"
+   ],
+   "pace": 0.7,
+   "why": "tốc độ .7 (bản cũ 1: 5,8 âm tiết/s; .75 vẫn 4,0); vào phách sớm hơn nửa phách để còn chỗ trước điệp khúc",
+   "t": 26.63,
+   "dur": 1.423,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 58,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 58,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 55,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.87,
+      "d": 0.25,
+      "m": 58,
+      "syl": 3,
+      "w": 2
+     },
+     {
+      "t": 1.12,
+      "d": 0.5,
+      "m": 53,
+      "syl": 4,
+      "w": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "L18",
+   "emo": "happy",
+   "who": "loupe",
+   "text": "Cold light, beetle wings, secret code!",
+   "em": [
+    "cold",
+    "light",
+    "beetle",
+    "wings",
+    "secret",
+    "code"
+   ],
+   "pace": 0.922,
+   "was": "(không có)",
+   "why": "điệp khúc mới gom ba bí mật (chuẩn 11/2026b): trẻ đọc theo được, nhạc cụ chơi giai điệu dưới câu; lần 1 khi cả vườn nháy theo nhịp dế. Tốc độ .83: ở .765 base.en nghe \"beetle wings\" thành \"be it all wings\" và câu dài 3,2 s",
+   "t": 28.38,
+   "dur": 2.616,
+   "tune": {
+    "mode": "sing",
+    "pre": 0.12,
+    "chorus": "glowcode",
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.5,
+      "m": 53,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.62,
+      "d": 0.5,
+      "m": 53,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 1.12,
+      "d": 0.25,
+      "m": 50,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 1.37,
+      "d": 0.25,
+      "m": 50,
+      "syl": 3,
+      "w": 2
+     },
+     {
+      "t": 1.62,
+      "d": 0.5,
+      "m": 53,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 2.12,
+      "d": 0.25,
+      "m": 55,
+      "syl": 5,
+      "w": 4
+     },
+     {
+      "t": 2.37,
+      "d": 0.25,
+      "m": 55,
+      "syl": 6,
+      "w": 4
+     },
+     {
+      "t": 2.62,
+      "d": 0.5,
+      "m": 58,
+      "syl": 7,
+      "w": 5
+     }
+    ]
+   }
   },
   {
    "id": "L15",
+   "emo": "proud",
    "who": "albie",
-   "t": 31.55,
+   "t": 32.55,
    "dur": 2.297,
-   "card": 11,
    "text": "Six legs? In you go!",
+   "em": [
+    "legs"
+   ],
    "catch": true
   },
   {
    "id": "L16",
+   "emo": "curious",
    "who": "loupe",
-   "t": 37.2,
-   "dur": 1.231,
-   "card": 12,
-   "text": "Is it winking at me?"
+   "t": 37.85,
+   "dur": 1.607,
+   "text": "Is it winking at me?",
+   "em": [
+    "winking"
+   ]
+  },
+  {
+   "id": "L19",
+   "emo": "happy",
+   "who": "loupe",
+   "text": "Cold light, beetle wings, secret code!",
+   "em": [
+    "cold",
+    "light",
+    "beetle",
+    "wings",
+    "secret",
+    "code"
+   ],
+   "pace": 0.922,
+   "was": "(không có)",
+   "why": "điệp khúc lần 2 trong 6 s cuối, ngay trước câu hỏi kết (chuẩn 11/2026b); tốc độ .83 như lần 1",
+   "t": 42.38,
+   "dur": 2.616,
+   "tune": {
+    "mode": "sing",
+    "pre": 0.12,
+    "chorus": "glowcode",
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.5,
+      "m": 53,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.62,
+      "d": 0.5,
+      "m": 53,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 1.12,
+      "d": 0.25,
+      "m": 50,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 1.37,
+      "d": 0.25,
+      "m": 50,
+      "syl": 3,
+      "w": 2
+     },
+     {
+      "t": 1.62,
+      "d": 0.5,
+      "m": 53,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 2.12,
+      "d": 0.25,
+      "m": 55,
+      "syl": 5,
+      "w": 4
+     },
+     {
+      "t": 2.37,
+      "d": 0.25,
+      "m": 55,
+      "syl": 6,
+      "w": 4
+     },
+     {
+      "t": 2.62,
+      "d": 0.5,
+      "m": 58,
+      "syl": 7,
+      "w": 5
+     }
+    ]
+   }
   },
   {
    "id": "L17",
+   "emo": "happy",
    "who": "loupe",
-   "t": 40.5,
-   "dur": 1.601,
-   "card": 13,
-   "text": "Can YOU blink a secret code?"
+   "text": "Can YOU blink a secret code?",
+   "say": "Can you blink a secret code?",
+   "em": [
+    "you",
+    "blink",
+    "code"
+   ],
+   "cta": true,
+   "pace": 0.878,
+   "was": "Can YOU blink a secret code? (tốc độ .9)",
+   "why": "câu hỏi kết cho trẻ làm theo; tốc độ .79 (ở .765 câu dài 2,04 s, quá 2 s; ở .83 dài 1,65 s nhưng 4,6 âm tiết/s; ở .79 dài 1,97 s); chữ YOU viết hoa trên phụ đề, TTS đọc chữ thường",
+   "t": 45.38,
+   "dur": 1.968,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 53,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 53,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 55,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.87,
+      "d": 0.25,
+      "m": 53,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.12,
+      "d": 0.25,
+      "m": 50,
+      "syl": 4,
+      "w": 4
+     },
+     {
+      "t": 1.37,
+      "d": 0.25,
+      "m": 55,
+      "syl": 5,
+      "w": 4
+     },
+     {
+      "t": 1.62,
+      "d": 0.5,
+      "m": 58,
+      "syl": 6,
+      "w": 5
+     }
+    ]
+   }
   }
  ],
  "hit": {
@@ -197,8 +1007,8 @@
   "land": 1.15,
   "turn": 1.45,
   "flare": [
-   2.1,
-   2.7
+   2.3,
+   2.85
   ],
   "glint0": 2.45,
   "titleOut": [
@@ -212,148 +1022,583 @@
    3.8
   ],
   "mallowIn": [
-   4.6,
-   5.5
+   4.55,
+   5.45
   ],
   "hold": [
-   5.9,
+   6,
    8
   ],
   "ticks": [
-   6.5,
-   6.9,
-   7.3
+   6.6,
+   7,
+   7.4
   ],
-  "ask": 7.6,
-  "munch": 9.35,
-  "snap1": 9.9,
+  "ask": 7.5,
+  "munch": 9.2,
+  "snap1": 9.75,
   "fly1": [
-   10,
-   10.55
+   9.85,
+   10.4
   ],
-  "stamp1": 10.6,
+  "stamp1": 10.45,
   "bubble": [
-   11.15,
-   11.45
+   10.85,
+   11.15
   ],
   "hush": [
-   12.35,
-   12.95
+   12.5,
+   12.98
   ],
-  "bubblePop": 12.97,
+  "bubblePop": 13,
   "dotIn": [
-   13.3,
-   13.75
+   13.45,
+   13.9
   ],
   "clack": [
-   14.75,
-   15.5,
-   16,
-   16.6
+   15.3,
+   15.95,
+   16.45,
+   17.05
   ],
-  "snap2": 17,
+  "snap2": 17.5,
   "fly2": [
-   17.1,
-   17.65
+   17.6,
+   18.05
   ],
-  "stamp2": 17.7,
-  "away": 19.85,
+  "stamp2": 18.1,
+  "away": 20.35,
   "tattle": [
-   20.5,
-   20.75,
-   21
+   20.95,
+   21.2,
+   21.45
   ],
   "code": [
-   23,
-   23.3,
-   23.9
+   24.15,
+   24.45,
+   25.05
   ],
   "codeLong": 0.5,
   "reply": [
-   25.05,
-   25.5
+   26.3,
+   26.7
   ],
   "wide": [
-   25.2,
-   26
+   26.45,
+   27.25
   ],
   "chirp": [
-   26,
-   30.25
+   27.25,
+   31.3
+  ],
+  "rollo": [
+   27.4,
+   30
+  ],
+  "snap3": 31.35,
+  "zoomIn": [
+   31.45,
+   31.75
+  ],
+  "zoomOut": [
+   31.75,
+   32.1
+  ],
+  "stamp3": 32.25,
+  "slotsDown": [
+   32.1,
+   32.5
+  ],
+  "blinkIn": [
+   32.55,
+   33.15
+  ],
+  "counts": [
+   33,
+   33.2,
+   33.4
+  ],
+  "dive": [
+   33.9,
+   34.35
+  ],
+  "gulp": 34.35,
+  "mini": 34.5,
+  "flip": [
+   35.4,
+   35.9
+  ],
+  "glint1": 36.3,
+  "reply1": [
+   36.65
+  ],
+  "glint2": 37.05,
+  "reply2": [
+   37.4,
+   37.6
+  ],
+  "wink": 39.5,
+  "glint3": [
+   39.55,
+   39.8,
+   40.05
+  ],
+  "reply3": [
+   40.3,
+   40.5,
+   40.7
+  ],
+  "joy": [
+   40.75,
+   41.45
+  ],
+  "recall": 46.55,
+  "lift": 46.65,
+  "loop": [
+   47.45,
+   48
   ],
   "sync": [
-   28,
    28.5,
    29,
    29.5,
-   30
+   30,
+   30.5,
+   31
+  ]
+ },
+ "standard": "2026-11b",
+ "song": {
+  "key": "Bb",
+  "tonic": 10,
+  "film": 120,
+  "parts": [
+   {
+    "t0": 0,
+    "t1": 3.8,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "Bb F"
+   },
+   {
+    "t0": 3.8,
+    "t1": 10.5,
+    "bpm": 112,
+    "beat": 0.535714,
+    "origin": 3.8,
+    "meter": 4,
+    "chords": "Bb Eb F Bb"
+   },
+   {
+    "t0": 10.5,
+    "t1": 18.1,
+    "bpm": 126,
+    "beat": 0.47619,
+    "origin": 10.5,
+    "meter": 4,
+    "chords": "Bb Gm Eb F"
+   },
+   {
+    "t0": 18.1,
+    "t1": 26,
+    "bpm": 116,
+    "beat": 0.517241,
+    "origin": 18.1,
+    "meter": 4,
+    "chords": "Bb Eb Bb F"
+   },
+   {
+    "t0": 26,
+    "t1": 32,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "Bb F Bb Eb"
+   },
+   {
+    "t0": 32,
+    "t1": 42,
+    "bpm": 124,
+    "beat": 0.483871,
+    "origin": 32,
+    "meter": 4,
+    "chords": "Bb Eb F Bb"
+   },
+   {
+    "t0": 42,
+    "t1": 48,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "F Bb Eb F"
+   }
   ],
-  "rollo": [
-   27,
-   29.8
+  "chart": [
+   [
+    0,
+    2,
+    "Bb"
+   ],
+   [
+    2,
+    3.8,
+    "F"
+   ],
+   [
+    3.8,
+    5.943,
+    "Bb"
+   ],
+   [
+    5.943,
+    8.086,
+    "Eb"
+   ],
+   [
+    8.086,
+    10.229,
+    "F"
+   ],
+   [
+    10.229,
+    10.5,
+    "Bb"
+   ],
+   [
+    10.5,
+    12.405,
+    "Bb"
+   ],
+   [
+    12.405,
+    14.31,
+    "Gm"
+   ],
+   [
+    14.31,
+    16.214,
+    "Eb"
+   ],
+   [
+    16.214,
+    18.1,
+    "F"
+   ],
+   [
+    18.1,
+    20.169,
+    "Bb"
+   ],
+   [
+    20.169,
+    22.238,
+    "Eb"
+   ],
+   [
+    22.238,
+    24.307,
+    "Bb"
+   ],
+   [
+    24.307,
+    26,
+    "F"
+   ],
+   [
+    26,
+    28,
+    "Bb"
+   ],
+   [
+    28,
+    30,
+    "F"
+   ],
+   [
+    30,
+    32,
+    "Bb"
+   ],
+   [
+    32,
+    33.935,
+    "Bb"
+   ],
+   [
+    33.935,
+    35.871,
+    "Eb"
+   ],
+   [
+    35.871,
+    37.806,
+    "F"
+   ],
+   [
+    37.806,
+    39.742,
+    "Bb"
+   ],
+   [
+    39.742,
+    41.677,
+    "Bb"
+   ],
+   [
+    41.677,
+    42,
+    "Eb"
+   ],
+   [
+    42,
+    44,
+    "F"
+   ],
+   [
+    44,
+    46,
+    "Bb"
+   ],
+   [
+    46,
+    48,
+    "Eb"
+   ]
   ],
-  "snap3": 30.35,
-  "zoomIn": [
-   30.45,
-   30.75
-  ],
-  "zoomOut": [
-   30.75,
-   31.1
-  ],
-  "stamp3": 31.25,
-  "slotsDown": [
-   31.1,
-   31.5
-  ],
-  "blinkIn": [
-   31.55,
-   32.15
-  ],
-  "counts": [
-   32,
-   32.2,
-   32.4
-  ],
-  "dive": [
-   33.05,
-   33.5
-  ],
-  "gulp": 33.5,
-  "mini": 33.65,
-  "flip": [
-   34.4,
-   34.9
-  ],
-  "glint1": 35.45,
-  "reply1": [
-   35.85
-  ],
-  "glint2": 36.35,
-  "reply2": [
-   36.75,
-   37
-  ],
-  "wink": 38.8,
-  "glint3": [
-   38.85,
-   39.15,
-   39.45
-  ],
-  "reply3": [
-   39.75,
-   40,
-   40.25
-  ],
-  "joy": [
-   40.3,
-   41
-  ],
-  "recall": 42.3,
-  "lift": 42.4,
-  "loop": [
-   43.1,
-   44
+  "motif": [
+   {
+    "b": 0,
+    "d": 1,
+    "s": 7
+   },
+   {
+    "b": 1,
+    "d": 1,
+    "s": 7
+   },
+   {
+    "b": 2,
+    "d": 0.5,
+    "s": 4
+   },
+   {
+    "b": 2.5,
+    "d": 0.5,
+    "s": 4
+   },
+   {
+    "b": 3,
+    "d": 1,
+    "s": 7
+   }
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "t0": 0,
+   "t1": 2.55,
+   "what": "Blink vụt qua sát mặt kính, đuôi nháy chùm, Miss Loupe giật nảy: \"Could your tummy glow?\" — Blink đáp xuống: \"My tummy can!\", đuôi bùng sáng"
+  },
+  {
+   "id": "setup",
+   "t0": 2.55,
+   "t1": 5.287,
+   "what": "Ánh trăng lóe trên vành kính (gài cho gag); ba ô sticker trống; logo lao vào kính; \"Let's zoom in!\""
+  },
+  {
+   "id": "discovery",
+   "t0": 5.287,
+   "t1": 35.9,
+   "what": "Kẹo dẻo không chín trong ánh đèn đuôi: \"Fireflies make cold light!\" \"Look! No fire!\" · \"Is a firefly a fly?\" \"Nope!\": Blink và Dot bật tấm cánh · \"No!… Oh, okay, yes!\": mật mã ngắn-ngắn-dài, đốm xa nháy đáp · cả vườn nháy theo nhịp dế (điệp khúc 1) · sổ: \"Six legs? In you go!\""
+  },
+  {
+   "id": "surprise",
+   "t0": 35.9,
+   "t1": 42.38,
+   "what": "Gag: ánh lóe trên kính, đốm sáng dưới cỏ nháy đáp; \"Is it winking at me?\"; Miss Loupe nháy mắt, kính lóe ba lần, đốm sáng đáp ba lần rồi bay lên vui sướng"
+  },
+  {
+   "id": "payoff",
+   "t0": 42.38,
+   "t1": 45.38,
+   "what": "Điệp khúc lần 2: đốm sáng nhỏ nháy theo ba cụm từ, ba sticker bí mật bật lên (nhạc cụ chơi giai điệu)"
+  },
+  {
+   "id": "cta",
+   "t0": 45.38,
+   "t1": 48,
+   "what": "\"Can YOU blink a secret code?\" (trẻ nháy mắt / bật đèn theo); chữ móc trở lại; đốm sáng mở về khung đầu"
+  }
+ ],
+ "shots": [
+  {
+   "t": 0,
+   "kind": "trung, vườn đêm; Blink vụt qua sát mặt kính, đuôi nháy chùm, máy đẩy theo; chữ móc ở trời",
+   "why": "hành động ở khung 0, Miss Loupe giật nảy"
+  },
+  {
+   "t": 1.15,
+   "kind": "rung nhẹ: Blink đáp xuống mô rêu, quay ra máy",
+   "why": "nhân vật chính ra mắt"
+  },
+  {
+   "t": 2.3,
+   "kind": "đẩy vào: đuôi bùng sáng, cỏ ửng vàng",
+   "why": "\"My tummy can!\": bí ẩn thấy được"
+  },
+  {
+   "t": 3,
+   "kind": "máy lao vào mặt kính, logo",
+   "why": "nhận diện kênh ≤ 0,8 s"
+  },
+  {
+   "t": 3.8,
+   "kind": "kính lớn r 310, trong kính: đèn đuôi",
+   "why": "\"Let's zoom in!\""
+  },
+  {
+   "t": 4.75,
+   "kind": "lia trong kính theo Crumb cầm kẹo dẻo đi vào",
+   "why": "đạo cụ của bí mật 1"
+  },
+  {
+   "t": 6.3,
+   "kind": "phóng trong kính vào kẹo dẻo sát đèn đuôi",
+   "why": "bí mật xảy ra: tíc tắc, kẹo không chín"
+  },
+  {
+   "t": 7.6,
+   "kind": "lia lên mặt Crumb, râu thành dấu hỏi",
+   "why": "phản ứng hài"
+  },
+  {
+   "t": 9.75,
+   "kind": "chụp, sticker 1 bay lên ô",
+   "why": "lấp ô 1"
+  },
+  {
+   "t": 10.85,
+   "kind": "kính lùi xa: bong bóng nghĩ con ruồi",
+   "why": "\"Is a firefly a fly?\""
+  },
+  {
+   "t": 13,
+   "kind": "rung: bong bóng vỡ, \"Nope!\"",
+   "why": "đáp án bật ra sau khoảng lặng"
+  },
+  {
+   "t": 13.649999999999999,
+   "kind": "phóng vào: Dot nhảy vào cạnh Blink",
+   "why": "họ hàng bọ cánh cứng"
+  },
+  {
+   "t": 15.3,
+   "kind": "rung: hai bạn bật tấm cánh, chữ CLACK!",
+   "why": "bí mật 2 xảy ra thành chuyển động"
+  },
+  {
+   "t": 17.5,
+   "kind": "chụp, sticker 2 bay lên ô",
+   "why": "lấp ô 2"
+  },
+  {
+   "t": 18.539,
+   "kind": "phóng vào Blink",
+   "why": "\"Blink, any more secrets?\""
+  },
+  {
+   "t": 20.35,
+   "kind": "rung: Blink quay đi, khoanh tay",
+   "why": "tật chối \"No!\""
+  },
+  {
+   "t": 20.95,
+   "kind": "phóng sát: đuôi tự nháy lộ",
+   "why": "gag tính cách"
+  },
+  {
+   "t": 23.849999999999998,
+   "kind": "Blink bay lên, dải mật mã hiện dưới kính",
+   "why": "bí mật 3: ngắn, ngắn, dài"
+  },
+  {
+   "t": 26.45,
+   "kind": "đốm xa nháy đáp; kính lớn dần phủ khung, lùi ra toàn cảnh",
+   "why": "mật mã có người đáp → cảnh đặc trưng"
+  },
+  {
+   "t": 28.48,
+   "kind": "toàn cảnh: cả vườn nháy theo từng cụm điệp khúc, ô sticker sáng theo",
+   "why": "điệp khúc 1: trẻ đọc theo"
+  },
+  {
+   "t": 30.2,
+   "kind": "máy trôi và đẩy dần, Rollo lăn ngang mặt trăng",
+   "why": "trứng phục sinh"
+  },
+  {
+   "t": 31.45,
+   "kind": "chụp → match cut qua sticker → trang sổ",
+   "why": "chuyển cảnh kính → sổ có chuyển động nối"
+  },
+  {
+   "t": 33.9,
+   "kind": "Albie đếm chân Blink bay quanh; đẩy nhẹ: Blink lao vào trang đúng \"go!\"",
+   "why": "câu cửa miệng có hành động"
+  },
+  {
+   "t": 35.4,
+   "kind": "lật trang về vườn đêm",
+   "why": "mở gag"
+  },
+  {
+   "t": 36.3,
+   "kind": "ánh trăng lóe trên vành kính, đốm sáng dưới cỏ nháy đáp",
+   "why": "gag (đạo cụ đã gài ở móc và mỗi cú chụp)"
+  },
+  {
+   "t": 37.85,
+   "kind": "đẩy vào Miss Loupe nghiêng về đốm sáng",
+   "why": "\"Is it winking at me?\""
+  },
+  {
+   "t": 39.5,
+   "kind": "lùi ra: Miss Loupe nháy mắt, kính lóe ba lần",
+   "why": "gag được đáp"
+  },
+  {
+   "t": 40.75,
+   "kind": "đốm sáng bay vòng lên vui sướng",
+   "why": "kết gag"
+  },
+  {
+   "t": 42.480000000000004,
+   "kind": "đốm sáng nháy theo ba cụm, ba sticker bật lên trên trời",
+   "why": "điệp khúc lần 2"
+  },
+  {
+   "t": 45.38,
+   "kind": "đẩy chậm vào Miss Loupe hỏi; chữ móc trở lại",
+   "why": "CTA"
+  },
+  {
+   "t": 47.45,
+   "kind": "đốm sáng phình thành vòng tròn, mở về khung đầu",
+   "why": "vòng lặp liền"
+  }
+ ],
+ "secret": {
+  "kw": [
+   "cold",
+   "light",
+   "beetle",
+   "secret",
+   "code"
   ]
  }
 }

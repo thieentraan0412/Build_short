@@ -1,106 +1,496 @@
 {
  "bpm": 120,
- "dur": 22,
+ "dur": 25,
  "secs": [
   {
    "id": "camp",
    "t0": 0,
-   "t1": 11.98
+   "t1": 12.75
   },
   {
    "id": "album",
-   "t0": 11.98,
-   "t1": 16.35
+   "t0": 12.75,
+   "t1": 16.6
   },
   {
    "id": "gag",
-   "t0": 16.35,
-   "t1": 22
+   "t0": 16.6,
+   "t1": 25
   }
  ],
  "lines": [
   {
    "id": "L01",
+   "emo": "curious",
    "who": "loupe",
-   "t": 0.1,
+   "text": "Could you glow without getting hot?",
+   "em": [
+    "glow",
+    "hot"
+   ],
+   "t": 0.13,
    "dur": 2.326,
-   "card": 1,
-   "text": "Could you glow without getting hot?"
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 51,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 51,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 53,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.87,
+      "d": 0.25,
+      "m": 51,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.12,
+      "d": 0.25,
+      "m": 48,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 1.37,
+      "d": 0.25,
+      "m": 51,
+      "syl": 5,
+      "w": 4
+     },
+     {
+      "t": 1.62,
+      "d": 0.25,
+      "m": 53,
+      "syl": 6,
+      "w": 4
+     },
+     {
+      "t": 1.87,
+      "d": 0.5,
+      "m": 56,
+      "syl": 7,
+      "w": 5
+     }
+    ]
+   }
   },
   {
    "id": "L02",
+   "emo": "playful",
    "who": "blink",
-   "t": 2.5,
-   "dur": 0.73,
-   "card": 1,
-   "text": "Watch this!",
-   "pace": 1
+   "t": 2.68,
+   "dur": 0.914,
+   "text": "Watch me shine!",
+   "em": [
+    "shine"
+   ],
+   "pace": 1,
+   "was": "Watch this!",
+   "why": "tấm phụ đề 2 từ không phải thán từ (qa_musical \"Số từ mỗi tấm\"); \"Watch me glow!\" bị base.en nghe \"Watch me go\" (giọng Blink +8 nửa cung), \"Watch me shine!\" qua cả hai Whisper; khoe rồi lại chối \"I'm not glowing!\" ở gag"
   },
   {
    "id": "L03",
+   "emo": "excited",
    "who": "loupe",
-   "t": 3.9,
-   "dur": 0.999,
-   "card": 2,
    "text": "Let's zoom in!",
-   "catch": true
+   "em": [
+    "zoom"
+   ],
+   "catch": true,
+   "t": 3.949,
+   "dur": 0.999,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2344,
+      "m": 49,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3544,
+      "d": 0.2344,
+      "m": 51,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.5888,
+      "d": 0.4688,
+      "m": 53,
+      "syl": 2,
+      "w": 2
+     }
+    ]
+   }
   },
   {
    "id": "L04",
+   "emo": "surprised",
    "who": "loupe",
-   "t": 5.6,
+   "text": "Tiny bits mix together and make light!",
+   "em": [
+    "mix",
+    "light"
+   ],
+   "t": 5.648,
    "dur": 2.751,
-   "card": 2,
-   "text": "Tiny bits mix together and make light!"
+   "tune": {
+    "mode": "sing-talk",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2679,
+      "m": 51,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3879,
+      "d": 0.2679,
+      "m": 51,
+      "syl": 1,
+      "w": 0
+     },
+     {
+      "t": 0.6557,
+      "d": 0.2679,
+      "m": 53,
+      "syl": 2,
+      "w": 1
+     },
+     {
+      "t": 0.9236,
+      "d": 0.2679,
+      "m": 51,
+      "syl": 3,
+      "w": 2
+     },
+     {
+      "t": 1.1914,
+      "d": 0.2679,
+      "m": 48,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 1.4593,
+      "d": 0.2679,
+      "m": 46,
+      "syl": 5,
+      "w": 3
+     },
+     {
+      "t": 1.7271,
+      "d": 0.2679,
+      "m": 48,
+      "syl": 6,
+      "w": 3
+     },
+     {
+      "t": 1.995,
+      "d": 0.2679,
+      "m": 53,
+      "syl": 7,
+      "w": 4
+     },
+     {
+      "t": 2.2629,
+      "d": 0.2679,
+      "m": 51,
+      "syl": 8,
+      "w": 5
+     },
+     {
+      "t": 2.5307,
+      "d": 0.5357,
+      "m": 48,
+      "syl": 9,
+      "w": 6
+     }
+    ]
+   }
   },
   {
    "id": "L05",
+   "emo": "excited",
    "who": "loupe",
-   "t": 9,
-   "dur": 2.025,
-   "card": 3,
-   "text": "Light with almost no heat!"
+   "text": "Mix, pop, glow! Almost no heat!",
+   "em": [
+    "mix",
+    "pop",
+    "glow",
+    "heat"
+   ],
+   "say": "Mix, pop, glow, almost no heat!",
+   "was": "Light with almost no heat!",
+   "why": "thành điệp khúc 6 từ: \"mix, pop, glow\" là ba nhịp của bí mật thấy được trong buồng sáng (trộn → tia sáng → bừng sáng), \"almost no heat\" giữ đúng chữ \"minimal heat\" của nguồn (FACTS.md §2, không nói \"no heat at all\"); nhắc lại ở gag để trẻ đọc theo",
+   "t": 8.88,
+   "dur": 2.733,
+   "tune": {
+    "mode": "sing",
+    "pre": 0.12,
+    "chorus": "glow",
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.5,
+      "m": 44,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.62,
+      "d": 0.5,
+      "m": 48,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 1.12,
+      "d": 0.5,
+      "m": 51,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 1.62,
+      "d": 0.25,
+      "m": 53,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.87,
+      "d": 0.25,
+      "m": 51,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 2.12,
+      "d": 0.25,
+      "m": 51,
+      "syl": 5,
+      "w": 4
+     },
+     {
+      "t": 2.37,
+      "d": 0.75,
+      "m": 44,
+      "syl": 6,
+      "w": 5
+     }
+    ]
+   }
   },
   {
    "id": "L06",
+   "emo": "proud",
    "who": "albie",
-   "t": 13,
+   "t": 13.75,
    "dur": 2.297,
-   "card": 4,
    "text": "Six legs? In you go!",
+   "em": [
+    "legs"
+   ],
    "catch": true
   },
   {
    "id": "L07",
+   "emo": "happy",
    "who": "loupe",
-   "t": 16.5,
+   "t": 16.57,
    "dur": 1.728,
-   "card": 5,
-   "text": "You're so bright, Blink!"
+   "text": "You're so bright, Blink!",
+   "em": [
+    "bright"
+   ]
   },
   {
    "id": "L08",
+   "emo": "playful",
    "who": "blink",
-   "t": 18.4,
-   "dur": 0.909,
-   "card": 5,
+   "t": 18.51,
+   "dur": 1.15,
    "text": "I'm not glowing!",
-   "pace": 1
+   "em": [
+    "not"
+   ],
+   "pace": 0.8,
+   "why": "tốc độ .8 (ở 1,0 là 4,8 âm tiết/s, ở .85 là 4,1: nhanh với trẻ 4–8 tuổi; .8 vẫn qua cả hai Whisper); nhấn \"not\" (chỗ chối) thay \"glowing\": ở cuối câu cao độ đi xuống, từ nhấn chỉ +0,1 nửa cung"
+  },
+  {
+   "id": "L10",
+   "emo": "happy",
+   "who": "loupe",
+   "text": "Mix, pop, glow! Almost no heat!",
+   "em": [
+    "mix",
+    "pop",
+    "glow",
+    "heat"
+   ],
+   "say": "Mix, pop, glow, almost no heat!",
+   "t": 19.88,
+   "dur": 2.733,
+   "tune": {
+    "mode": "sing",
+    "pre": 0.12,
+    "chorus": "glow",
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.5,
+      "m": 44,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.62,
+      "d": 0.5,
+      "m": 48,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 1.12,
+      "d": 0.5,
+      "m": 51,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 1.62,
+      "d": 0.25,
+      "m": 53,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.87,
+      "d": 0.25,
+      "m": 51,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 2.12,
+      "d": 0.25,
+      "m": 51,
+      "syl": 5,
+      "w": 4
+     },
+     {
+      "t": 2.37,
+      "d": 0.75,
+      "m": 44,
+      "syl": 6,
+      "w": 5
+     }
+    ]
+   }
   },
   {
    "id": "L09",
+   "emo": "happy",
    "who": "loupe",
-   "t": 20.2,
-   "dur": 1.131,
-   "card": 6,
    "text": "What would YOU light up?",
-   "pace": 1
+   "say": "What would you light up?",
+   "em": [
+    "you",
+    "light"
+   ],
+   "cta": true,
+   "pace": 0.76,
+   "was": "What would YOU light up? (tốc độ .9)",
+   "why": "câu hỏi kết cho trẻ trả lời to; tốc độ .684 (ở .765 là 4,2 âm tiết/s, quá 4,0), vẫn ≤ 2 s; `say` chữ thường để Kokoro không đánh vần YOU",
+   "t": 22.88,
+   "dur": 1.561,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 51,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 51,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 53,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.87,
+      "d": 0.25,
+      "m": 51,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.12,
+      "d": 0.5,
+      "m": 56,
+      "syl": 4,
+      "w": 4
+     }
+    ]
+   }
   }
  ],
  "hit": {
   "words": [
    0,
    0.12
+  ],
+  "titleOut": [
+   2.3,
+   2.65
   ],
   "frost": [
    0.7,
@@ -113,95 +503,433 @@
   ],
   "giggle0": 1.35,
   "flare": [
-   3.2,
-   3.8
-  ],
-  "titleOut": [
-   2.55,
-   2.9
+   3.06,
+   3.66
   ],
   "raise": [
-   3.85,
-   4.4
+   3.95,
+   4.5
   ],
   "zoom": [
-   4.95,
-   5.45
+   4.968,
+   5.468
   ],
   "dive": [
-   5.45,
-   6
+   5.468,
+   6.018
   ],
   "pops": [
-   6.35,
-   6.8,
-   7.2,
+   6.308,
+   6.722,
+   7.067,
+   7.343,
    7.55,
-   7.85,
-   8.08,
-   8.27,
-   8.42
+   7.688,
+   8.9,
+   9.4
   ],
-  "bloom": 8.6,
+  "bloom": 9.88,
   "therm": [
-   8.75,
-   9.2
+   10.16,
+   10.61
   ],
-  "tick": 10.25,
+  "tick": 11.11,
   "out": [
-   10.95,
-   11.45
+   11.713,
+   12.213
   ],
   "wink": [
-   11.4,
-   11.7
+   12.163,
+   12.463
   ],
-  "snap": 11.88,
+  "snap": 12.65,
   "zoomIn": [
-   11.98,
-   12.28
+   12.75,
+   13.05
   ],
   "zoomOut": [
-   12.28,
-   12.62
+   13.05,
+   13.4
   ],
-  "stamp": 12.78,
+  "stamp": 13.55,
   "blinkIn": [
-   13,
-   13.6
+   13.5,
+   14.1
   ],
   "counts": [
-   13.25,
-   13.5,
-   13.75
+   13.8,
+   14.15,
+   14.5
   ],
+  "gulp": 15.47,
   "dive2": [
-   14.75,
-   15.15
+   15.07,
+   15.47
   ],
-  "gulp": 15.15,
-  "mini": 15.35,
+  "mini": 15.67,
   "flip": [
-   15.85,
-   16.35
+   16.15,
+   16.6
   ],
   "shy": [
-   17.5,
-   17.85
+   17.55,
+   17.9
   ],
   "blaze": [
-   18.6,
-   19.75
+   18.85,
+   19.86
   ],
-  "squint": 18.75,
-  "recall": 21.3,
+  "squint": 19,
+  "ch2": [
+   19.9,
+   20.4,
+   20.88
+  ],
+  "warm2": [
+   19.66,
+   20.08
+  ],
+  "frost2": [
+   21.41,
+   22.31
+  ],
+  "recall": 24.25,
   "warm": [
-   21.3,
-   21.6
+   24.25,
+   24.55
   ],
   "loop": [
-   21.45,
-   22
+   24.45,
+   25
+  ]
+ },
+ "standard": "2026-11b",
+ "song": {
+  "key": "Ab",
+  "tonic": 8,
+  "film": 120,
+  "parts": [
+   {
+    "t0": 0,
+    "t1": 3.6,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "Ab Db"
+   },
+   {
+    "t0": 3.6,
+    "t1": 5.5,
+    "bpm": 128,
+    "beat": 0.46875,
+    "origin": 3.6,
+    "meter": 4,
+    "chords": "Db Ab"
+   },
+   {
+    "t0": 5.5,
+    "t1": 8.8,
+    "bpm": 112,
+    "beat": 0.535714,
+    "origin": 5.5,
+    "meter": 4,
+    "chords": "Ab Fm Db Eb"
+   },
+   {
+    "t0": 8.8,
+    "t1": 12.65,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "Ab Eb Db Eb"
+   },
+   {
+    "t0": 12.65,
+    "t1": 19.85,
+    "bpm": 116,
+    "beat": 0.517241,
+    "origin": 12.65,
+    "meter": 4,
+    "chords": "Db Ab"
+   },
+   {
+    "t0": 19.85,
+    "t1": 25,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "Eb Ab Eb Db"
+   }
+  ],
+  "chart": [
+   [
+    0,
+    2,
+    "Ab"
+   ],
+   [
+    2,
+    3.6,
+    "Db"
+   ],
+   [
+    3.6,
+    5.475,
+    "Db"
+   ],
+   [
+    5.475,
+    5.5,
+    "Ab"
+   ],
+   [
+    5.5,
+    7.643,
+    "Ab"
+   ],
+   [
+    7.643,
+    8.8,
+    "Fm"
+   ],
+   [
+    8.8,
+    10,
+    "Ab"
+   ],
+   [
+    10,
+    12,
+    "Eb"
+   ],
+   [
+    12,
+    12.65,
+    "Db"
+   ],
+   [
+    12.65,
+    14.719,
+    "Db"
+   ],
+   [
+    14.719,
+    16.788,
+    "Ab"
+   ],
+   [
+    16.788,
+    18.857,
+    "Db"
+   ],
+   [
+    18.857,
+    19.85,
+    "Ab"
+   ],
+   [
+    19.85,
+    20,
+    "Eb"
+   ],
+   [
+    20,
+    22,
+    "Ab"
+   ],
+   [
+    22,
+    24,
+    "Eb"
+   ],
+   [
+    24,
+    25,
+    "Db"
+   ]
+  ],
+  "motif": [
+   {
+    "b": 0,
+    "d": 1,
+    "s": 0
+   },
+   {
+    "b": 1,
+    "d": 1,
+    "s": 4
+   },
+   {
+    "b": 2,
+    "d": 1,
+    "s": 7
+   },
+   {
+    "b": 3,
+    "d": 0.5,
+    "s": 9
+   },
+   {
+    "b": 3.5,
+    "d": 0.5,
+    "s": 7
+   },
+   {
+    "b": 4,
+    "d": 0.5,
+    "s": 7
+   },
+   {
+    "b": 4.5,
+    "d": 1.5,
+    "s": 0
+   }
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "t0": 0,
+   "t1": 2.9,
+   "what": "Đêm lạnh: Miss Loupe run cầm cập, hơ tay bên \"lửa trại\" Blink, băng mọc trên tay, cô giật nảy: \"Could you glow without getting hot?\" — Blink: \"Watch me shine!\""
+  },
+  {
+   "id": "setup",
+   "t0": 2.9,
+   "t1": 5.648,
+   "what": "Đuôi Blink bùng sáng rực cả trại, tay Miss Loupe vẫn đóng băng; \"Let's zoom in!\", kính lớn lao vào trong đèn đuôi"
+  },
+  {
+   "id": "discovery",
+   "t0": 5.648,
+   "t1": 12.65,
+   "what": "Trong buồng sáng: giọt vàng, bong bóng xanh, cánh quạt hồng gặp nhau, \"pop!\" nhanh dần: \"Tiny bits mix together and make light!\" · điệp khúc 1 \"Mix, pop, glow! Almost no heat!\": buồng sáng bừng lên, nhiệt kế chỉ nhích một nấc; Blink nháy mắt"
+  },
+  {
+   "id": "surprise",
+   "t0": 12.65,
+   "t1": 19.88,
+   "what": "Sticker; Albie đếm chân: \"Six legs? In you go!\", Blink lao vào trang · gag: \"You're so bright, Blink!\" — Blink ngượng che mặt, chối \"I'm not glowing!\" đúng lúc đuôi bùng chói cả trại, Miss Loupe nheo mắt"
+  },
+  {
+   "id": "payoff",
+   "t0": 19.88,
+   "t1": 22.88,
+   "what": "Điệp khúc 2: Miss Loupe lại hơ tay, đuôi Blink nháy đúng \"Mix, pop, glow!\", tay vẫn lấp lánh băng ở \"almost no heat\" (trẻ đọc theo), nhạc chơi giai điệu"
+  },
+  {
+   "id": "cta",
+   "t0": 22.88,
+   "t1": 25,
+   "what": "\"What would YOU light up?\" Miss Loupe quay ra hỏi; chữ móc trở lại; cô lại chìa tay hơ, vòng sáng mở về khung đầu"
+  }
+ ],
+ "shots": [
+  {
+   "t": 0,
+   "kind": "trung, vòng sỏi lửa trại; máy đặt cao, chữ móc ở giữa phía trên, Miss Loupe hơ tay",
+   "why": "hành động ở khung 0, chữ móc nảy"
+  },
+  {
+   "t": 1.2,
+   "kind": "rung máy, đẩy nhanh: băng mọc, Miss Loupe giật nảy \"BRRR!\"",
+   "why": "nhân vật phản ứng bằng hành động"
+  },
+  {
+   "t": 3.06,
+   "kind": "đuôi Blink bùng sáng rực cả trại, máy đẩy vào",
+   "why": "\"Watch me shine!\": bí ẩn (sáng mà không ấm?)"
+  },
+  {
+   "t": 4.968,
+   "kind": "kính lớn bật về phía máy",
+   "why": "\"Let's zoom in!\": vào bí mật"
+  },
+  {
+   "t": 5.468,
+   "kind": "trong kính: phóng vào đèn đuôi, xuyên vào buồng sáng",
+   "why": "bí mật ở bên trong đèn đuôi"
+  },
+  {
+   "t": 7.067,
+   "kind": "buồng sáng: các tia \"pop!\" nhanh dần, chữ POP!",
+   "why": "bí mật 1 xảy ra thành chuyển động"
+  },
+  {
+   "t": 9.88,
+   "kind": "rung nhẹ: buồng sáng bừng lên ở chữ \"glow\", chữ GLOW!",
+   "why": "điệp khúc 1: mix → pop → glow"
+  },
+  {
+   "t": 10.16,
+   "kind": "lia trong kính sang phải: nhiệt kế trượt vào, run, chỉ nhích một nấc ở \"heat\"",
+   "why": "bí mật 2: gần như không nóng"
+  },
+  {
+   "t": 11.713,
+   "kind": "kính lùi ra khỏi đèn đuôi, Blink nháy mắt",
+   "why": "nhịp \"ồ\""
+  },
+  {
+   "t": 12.75,
+   "kind": "chụp → match cut qua sticker → trang sổ",
+   "why": "chuyển cảnh kính → sổ có chuyển động nối"
+  },
+  {
+   "t": 14.15,
+   "kind": "Blink bay vào, Albie đếm chân bằng trang giấy",
+   "why": "câu cửa miệng có hành động"
+  },
+  {
+   "t": 15.07,
+   "kind": "đẩy nhẹ: Blink lao vào trang đúng \"go!\", trang gợn sáng",
+   "why": "\"In you go!\""
+  },
+  {
+   "t": 16.15,
+   "kind": "lật trang về trại, máy trôi về phía Blink",
+   "why": "mở gag"
+  },
+  {
+   "t": 17.55,
+   "kind": "đẩy vào Blink ngượng che mặt",
+   "why": "gag: Blink bị khen"
+  },
+  {
+   "t": 18.85,
+   "kind": "rung máy, BRIGHT!: đuôi bùng chói cả trại",
+   "why": "bất ngờ: chối \"I'm not glowing!\" mà đuôi lại bùng sáng"
+  },
+  {
+   "t": 19.98,
+   "kind": "lùi ra thấy cả hai: Miss Loupe hơ tay, đuôi nháy theo \"Mix, pop, glow!\"",
+   "why": "điệp khúc 2: trẻ đọc theo, nhạc chơi giai điệu"
+  },
+  {
+   "t": 21.61,
+   "kind": "đẩy vào đôi tay: lấp lánh băng ở \"almost no heat\", Miss Loupe bật cười",
+   "why": "nhắc lại bí mật bằng hình (đuôi sáng mà tay vẫn lạnh)"
+  },
+  {
+   "t": 22.88,
+   "kind": "lia trái, đẩy vào Miss Loupe quay ra hỏi",
+   "why": "câu hỏi kết cho trẻ trả lời to"
+  },
+  {
+   "t": 24.45,
+   "kind": "chữ móc đã trở lại; vòng sáng nở từ đuôi Blink mở ra khung đầu",
+   "why": "vòng lặp liền"
+  }
+ ],
+ "secret": {
+  "kw": [
+   "mix",
+   "light",
+   "glow",
+   "heat"
   ]
  }
 }

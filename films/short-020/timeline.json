@@ -1,0 +1,1238 @@
+{
+ "bpm": 120,
+ "dur": 46,
+ "secs": [
+  {
+   "id": "hook",
+   "t0": 0,
+   "t1": 3
+  },
+  {
+   "id": "title",
+   "t0": 3,
+   "t1": 3.8
+  },
+  {
+   "id": "legs",
+   "t0": 3.8,
+   "t1": 14
+  },
+  {
+   "id": "body",
+   "t0": 14,
+   "t1": 18.15
+  },
+  {
+   "id": "chorus",
+   "t0": 18.15,
+   "t1": 21.7
+  },
+  {
+   "id": "eyes",
+   "t0": 21.7,
+   "t1": 27.25
+  },
+  {
+   "id": "album",
+   "t0": 27.25,
+   "t1": 31.65
+  },
+  {
+   "id": "gag",
+   "t0": 31.65,
+   "t1": 46
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "emo": "curious",
+   "emo_k": 1.4,
+   "who": "spindle",
+   "t": 0.3,
+   "dur": 1.847,
+   "pace": 0.72,
+   "text": "Is a spider a bug?",
+   "em": [
+    "spider",
+    "bug"
+   ],
+   "why": "tốc độ chuẩn của Spindle (.95) đọc 5,8 âm tiết/s (> 4,0 cho trẻ 4–8 tuổi): .684, cả hai Whisper đúng"
+  },
+  {
+   "id": "L02",
+   "emo": "excited",
+   "who": "loupe",
+   "text": "Let's zoom in!",
+   "em": [
+    "zoom"
+   ],
+   "catch": true,
+   "t": 3.918,
+   "dur": 0.999,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2381,
+      "m": 48,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3581,
+      "d": 0.2381,
+      "m": 50,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.5962,
+      "d": 0.4762,
+      "m": 52,
+      "syl": 2,
+      "w": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "L03",
+   "emo": "excited",
+   "who": "dot",
+   "pace": 0.8,
+   "text": "One, two, three, four, five, six, seven, eight legs!",
+   "say": "One... two... three... four... five... six... seven... eight legs!",
+   "em": [
+    "eight",
+    "legs"
+   ],
+   "why": "đếm chậm, mỗi số một nhịp (QUALITY.md §9.7: mỗi số ≥ 0,35 s; dấu phẩy cho các số cách nhau 0,28–0,36 s, dấu \"...\" cho 0,36–0,52 s), hình bật số theo mốc từ thật",
+   "t": 5.347,
+   "dur": 4.314,
+   "tune": {
+    "mode": "sing-talk",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.3571,
+      "m": 55,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.4771,
+      "d": 0.3571,
+      "m": 57,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.8343,
+      "d": 0.3571,
+      "m": 59,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 1.1914,
+      "d": 0.3571,
+      "m": 60,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.5486,
+      "d": 0.3571,
+      "m": 62,
+      "syl": 4,
+      "w": 4
+     },
+     {
+      "t": 1.9057,
+      "d": 0.3571,
+      "m": 64,
+      "syl": 5,
+      "w": 5
+     },
+     {
+      "t": 2.2629,
+      "d": 0.2381,
+      "m": 62,
+      "syl": 6,
+      "w": 6
+     },
+     {
+      "t": 2.501,
+      "d": 0.119,
+      "m": 62,
+      "syl": 7,
+      "w": 6
+     },
+     {
+      "t": 2.62,
+      "d": 0.2381,
+      "m": 64,
+      "syl": 8,
+      "w": 7
+     },
+     {
+      "t": 2.8581,
+      "d": 0.4762,
+      "m": 62,
+      "syl": 9,
+      "w": 8
+     }
+    ]
+   }
+  },
+  {
+   "id": "L04",
+   "emo": "calm",
+   "who": "loupe",
+   "text": "Bugs have six legs. Spiders have eight!",
+   "em": [
+    "six",
+    "eight"
+   ],
+   "t": 9.87,
+   "dur": 3.476,
+   "tune": {
+    "mode": "sing-talk",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2381,
+      "m": 50,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3581,
+      "d": 0.2381,
+      "m": 50,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.5962,
+      "d": 0.2381,
+      "m": 47,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.8343,
+      "d": 0.4762,
+      "m": 50,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.5486,
+      "d": 0.2381,
+      "m": 50,
+      "syl": 4,
+      "w": 4
+     },
+     {
+      "t": 1.7867,
+      "d": 0.2381,
+      "m": 52,
+      "syl": 5,
+      "w": 4
+     },
+     {
+      "t": 2.0248,
+      "d": 0.2381,
+      "m": 48,
+      "syl": 6,
+      "w": 5
+     },
+     {
+      "t": 2.2629,
+      "d": 0.7143,
+      "m": 50,
+      "syl": 7,
+      "w": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "L05",
+   "emo": "calm",
+   "who": "loupe",
+   "text": "Bugs have three body parts. Spiders have two!",
+   "em": [
+    "three",
+    "parts",
+    "two"
+   ],
+   "t": 13.539,
+   "dur": 3.952,
+   "tune": {
+    "mode": "sing-talk",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2586,
+      "m": 47,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3786,
+      "d": 0.2586,
+      "m": 47,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.6372,
+      "d": 0.2586,
+      "m": 50,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.8959,
+      "d": 0.2586,
+      "m": 50,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.1545,
+      "d": 0.2586,
+      "m": 52,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 1.4131,
+      "d": 0.5172,
+      "m": 50,
+      "syl": 5,
+      "w": 4
+     },
+     {
+      "t": 2.189,
+      "d": 0.2586,
+      "m": 52,
+      "syl": 6,
+      "w": 5
+     },
+     {
+      "t": 2.4476,
+      "d": 0.2586,
+      "m": 50,
+      "syl": 7,
+      "w": 5
+     },
+     {
+      "t": 2.7062,
+      "d": 0.2586,
+      "m": 52,
+      "syl": 8,
+      "w": 6
+     },
+     {
+      "t": 2.9648,
+      "d": 0.7759,
+      "m": 48,
+      "syl": 9,
+      "w": 7
+     }
+    ]
+   }
+  },
+  {
+   "id": "L06",
+   "emo": "happy",
+   "who": "loupe",
+   "text": "Eight legs, two parts? Not a bug!",
+   "em": [
+    "eight",
+    "two",
+    "bug"
+   ],
+   "t": 18.08,
+   "dur": 2.855,
+   "tune": {
+    "mode": "sing",
+    "pre": 0.12,
+    "chorus": "eightlegs",
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2419,
+      "m": 62,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3619,
+      "d": 0.4839,
+      "m": 62,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 1.0877,
+      "d": 0.2419,
+      "m": 60,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 1.3297,
+      "d": 0.4839,
+      "m": 57,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 2.0555,
+      "d": 0.2419,
+      "m": 59,
+      "syl": 4,
+      "w": 4
+     },
+     {
+      "t": 2.2974,
+      "d": 0.2419,
+      "m": 57,
+      "syl": 5,
+      "w": 5
+     },
+     {
+      "t": 2.5394,
+      "d": 0.4839,
+      "m": 55,
+      "syl": 6,
+      "w": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "L07",
+   "emo": "surprised",
+   "who": "loupe",
+   "text": "Wow! Eight of me!",
+   "em": [
+    "eight"
+   ],
+   "t": 22.384,
+   "dur": 1.504,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.5357,
+      "m": 55,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.9236,
+      "d": 0.2679,
+      "m": 50,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 1.1914,
+      "d": 0.2679,
+      "m": 52,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 1.4593,
+      "d": 0.5357,
+      "m": 50,
+      "syl": 3,
+      "w": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "L08",
+   "emo": "curious",
+   "who": "loupe",
+   "text": "Many spiders have eight eyes!",
+   "em": [
+    "eight",
+    "eyes"
+   ],
+   "t": 24.794,
+   "dur": 2.195,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2679,
+      "m": 50,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3879,
+      "d": 0.2679,
+      "m": 50,
+      "syl": 1,
+      "w": 0
+     },
+     {
+      "t": 0.6557,
+      "d": 0.2679,
+      "m": 47,
+      "syl": 2,
+      "w": 1
+     },
+     {
+      "t": 0.9236,
+      "d": 0.2679,
+      "m": 50,
+      "syl": 3,
+      "w": 1
+     },
+     {
+      "t": 1.1914,
+      "d": 0.2679,
+      "m": 52,
+      "syl": 4,
+      "w": 2
+     },
+     {
+      "t": 1.4593,
+      "d": 0.2679,
+      "m": 50,
+      "syl": 5,
+      "w": 3
+     },
+     {
+      "t": 1.7271,
+      "d": 0.8036,
+      "m": 55,
+      "syl": 6,
+      "w": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "L09",
+   "emo": "proud",
+   "who": "albie",
+   "t": 29.45,
+   "dur": 1.62,
+   "text": "BZZT! Not a bug!",
+   "say": "Buzz! Not a bug!",
+   "asr": "Buzz! Not a bug!",
+   "em": [
+    "not"
+   ],
+   "catch": true,
+   "why": "Kokoro đánh vần \"BZZT\"/\"Bzzt\" thành B-Z-Z-T (2,65 s, base.en nghe \"BeZT\", small.en nghe \"B-Z-Z-T\"): đọc \"Buzz!\" (cả hai Whisper đúng, 1,62 s), tiếng còi \"bzzt\" là tiếng động; phụ đề giữ câu cửa miệng của kênh"
+  },
+  {
+   "id": "L14",
+   "emo": "excited",
+   "who": "dot",
+   "t": 32.25,
+   "dur": 1.533,
+   "pace": 0.889,
+   "text": "Wow! A silk sticker!",
+   "em": [
+    "silk"
+   ],
+   "was": "Wow, a silk sticker!",
+   "why": "gag dài 4,4 s không lời: Dot reo lên lúc Spindle dệt xong; \"Wow,\" ở .72–.765 base.en nghe \"stick area\", \"Wow!\" ở .8 cả hai Whisper đúng"
+  },
+  {
+   "id": "L10",
+   "emo": "happy",
+   "emo_k": 0.5,
+   "who": "spindle",
+   "t": 35.4,
+   "dur": 1.741,
+   "pace": 0.72,
+   "text": "Is it my turn yet?",
+   "why": "tốc độ chuẩn đọc 5,2 âm tiết/s: .684; emo playful nâng giọng Spindle lên 183 Hz (gần Miss Loupe 2 nửa cung): happy, uốn nhẹ .5; bỏ từ nhấn (từ nhấn của câu hỏi không nổi)"
+  },
+  {
+   "id": "L11",
+   "emo": "playful",
+   "who": "loupe",
+   "t": 37.35,
+   "dur": 0.628,
+   "text": "Nope!",
+   "catch": true
+  },
+  {
+   "id": "L12",
+   "emo": "happy",
+   "who": "loupe",
+   "text": "Eight legs, two parts? Not a bug!",
+   "em": [
+    "eight",
+    "two",
+    "bug"
+   ],
+   "t": 40.122,
+   "dur": 2.855,
+   "tune": {
+    "mode": "sing",
+    "pre": 0.12,
+    "chorus": "eightlegs",
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2419,
+      "m": 62,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3619,
+      "d": 0.4839,
+      "m": 62,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 1.0877,
+      "d": 0.2419,
+      "m": 60,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 1.3297,
+      "d": 0.4839,
+      "m": 57,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 2.0555,
+      "d": 0.2419,
+      "m": 59,
+      "syl": 4,
+      "w": 4
+     },
+     {
+      "t": 2.2974,
+      "d": 0.2419,
+      "m": 57,
+      "syl": 5,
+      "w": 5
+     },
+     {
+      "t": 2.5394,
+      "d": 0.4839,
+      "m": 55,
+      "syl": 6,
+      "w": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "L13",
+   "emo": "happy",
+   "who": "loupe",
+   "t": 43.15,
+   "dur": 1.891,
+   "pace": 0.9223,
+   "text": "Spider legs, six or eight?",
+   "em": [
+    "legs",
+    "eight"
+   ],
+   "cta": true,
+   "was": "Spider legs... six or eight?",
+   "why": "dấu \"...\" làm câu dài 2,5 s (> 2 s) và base.en nghe thừa \"and\" ở đầu câu; bỏ dấu, đọc .83 (ở .81 base.en nghe thừa \"A\" ở đầu câu; .83 cả hai Whisper đúng, 1,89 s)"
+  }
+ ],
+ "hit": {
+  "words": [
+   0,
+   0.12
+  ],
+  "spring": [
+   0,
+   1.1
+  ],
+  "startle": [
+   0.12,
+   0.62
+  ],
+  "dotPeek": [
+   1,
+   1.4
+  ],
+  "twirl": [
+   1.75,
+   2.3
+  ],
+  "puzzle": [
+   2.2,
+   2.9
+  ],
+  "titleOut": [
+   2.55,
+   2.85
+  ],
+  "slots": 2.75,
+  "raise": 2.7,
+  "sting": [
+   3,
+   3.8
+  ],
+  "sixUp": 10.55,
+  "eightUp": 12.79,
+  "snap1": 13.45,
+  "fly1": [
+   13.5,
+   13.95
+  ],
+  "stamp1": 14,
+  "snap2": 17.6,
+  "fly2": [
+   17.65,
+   18.1
+  ],
+  "stamp2": 18.15,
+  "back": [
+   18.15,
+   18.55
+  ],
+  "lensUp": 21.15,
+  "drop2": [
+   21.7,
+   22.25
+  ],
+  "snap3": 27.15,
+  "zoomIn": [
+   27.25,
+   27.55
+  ],
+  "zoomOut": [
+   27.55,
+   27.9
+  ],
+  "stamp3": 28,
+  "hopIn": [
+   28.15,
+   28.65
+  ],
+  "bzzt": 29.53,
+  "yoyo": [
+   29.53,
+   30.73
+  ],
+  "flip": [
+   31.2,
+   31.65
+  ],
+  "weave": [
+   31.8,
+   33.2
+  ],
+  "sneak": [
+   33.2,
+   33.7
+  ],
+  "gulp": 33.9,
+  "chew": [
+   33.9,
+   34.5
+  ],
+  "spit": 34.55,
+  "flyLens": [
+   34.6,
+   35.05
+  ],
+  "splat": 35.05,
+  "peel": [
+   37.35,
+   37.85
+  ],
+  "giggle": 38.2,
+  "swing": [
+   38.65,
+   39.8
+  ],
+  "wiggle": [
+   43.15,
+   45.241
+  ],
+  "zipUp": [
+   45.15,
+   45.5
+  ],
+  "recall": 45.4,
+  "dropBack": [
+   45.5,
+   46
+  ],
+  "loop": [
+   45.5,
+   46
+  ],
+  "spindle": true,
+  "rollo": [
+   [
+    18.8,
+    20.8
+   ],
+   [
+    37.8,
+    39.9
+   ],
+   [
+    43.2,
+    44.9
+   ]
+  ]
+ },
+ "standard": "2026-11b",
+ "song": {
+  "key": "G",
+  "tonic": 7,
+  "film": 120,
+  "parts": [
+   {
+    "t0": 0,
+    "t1": 3.8,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "G D7"
+   },
+   {
+    "t0": 3.8,
+    "t1": 13.4,
+    "bpm": 126,
+    "beat": 0.47619,
+    "origin": 3.8,
+    "meter": 4,
+    "chords": "G C D7 G"
+   },
+   {
+    "t0": 13.4,
+    "t1": 18.2,
+    "bpm": 116,
+    "beat": 0.517241,
+    "origin": 13.4,
+    "meter": 4,
+    "chords": "G C D7 G"
+   },
+   {
+    "t0": 18.2,
+    "t1": 21.7,
+    "bpm": 124,
+    "beat": 0.483871,
+    "origin": 18.2,
+    "meter": 4,
+    "chords": "D7 G"
+   },
+   {
+    "t0": 21.7,
+    "t1": 27.4,
+    "bpm": 112,
+    "beat": 0.535714,
+    "origin": 21.7,
+    "meter": 4,
+    "chords": "G G C D7"
+   },
+   {
+    "t0": 27.4,
+    "t1": 40,
+    "bpm": 132,
+    "beat": 0.454545,
+    "origin": 27.4,
+    "meter": 4,
+    "chords": "C D7 G G"
+   },
+   {
+    "t0": 40,
+    "t1": 46,
+    "bpm": 124,
+    "beat": 0.483871,
+    "origin": 40,
+    "meter": 4,
+    "chords": "D7 G"
+   }
+  ],
+  "chart": [
+   [
+    0,
+    2,
+    "G"
+   ],
+   [
+    2,
+    3.8,
+    "D7"
+   ],
+   [
+    3.8,
+    5.705,
+    "G"
+   ],
+   [
+    5.705,
+    7.61,
+    "C"
+   ],
+   [
+    7.61,
+    9.514,
+    "D7"
+   ],
+   [
+    9.514,
+    11.419,
+    "G"
+   ],
+   [
+    11.419,
+    13.324,
+    "G"
+   ],
+   [
+    13.324,
+    13.4,
+    "C"
+   ],
+   [
+    13.4,
+    15.469,
+    "G"
+   ],
+   [
+    15.469,
+    17.538,
+    "C"
+   ],
+   [
+    17.538,
+    18.2,
+    "D7"
+   ],
+   [
+    18.2,
+    20.135,
+    "D7"
+   ],
+   [
+    20.135,
+    21.7,
+    "G"
+   ],
+   [
+    21.7,
+    23.843,
+    "G"
+   ],
+   [
+    23.843,
+    25.986,
+    "G"
+   ],
+   [
+    25.986,
+    27.4,
+    "C"
+   ],
+   [
+    27.4,
+    29.218,
+    "C"
+   ],
+   [
+    29.218,
+    31.036,
+    "D7"
+   ],
+   [
+    31.036,
+    32.855,
+    "G"
+   ],
+   [
+    32.855,
+    34.673,
+    "G"
+   ],
+   [
+    34.673,
+    36.491,
+    "C"
+   ],
+   [
+    36.491,
+    38.309,
+    "D7"
+   ],
+   [
+    38.309,
+    40,
+    "G"
+   ],
+   [
+    40,
+    41.935,
+    "D7"
+   ],
+   [
+    41.935,
+    43.871,
+    "G"
+   ],
+   [
+    43.871,
+    45.806,
+    "D7"
+   ],
+   [
+    45.806,
+    46,
+    "G"
+   ]
+  ],
+  "motif": [
+   {
+    "b": 0,
+    "d": 0.5,
+    "s": 7
+   },
+   {
+    "b": 0.5,
+    "d": 1,
+    "s": 7
+   },
+   {
+    "b": 1.5,
+    "d": 0.5,
+    "s": 5
+   },
+   {
+    "b": 2,
+    "d": 1,
+    "s": 2
+   }
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "t0": 0,
+   "t1": 2.55,
+   "what": "Spindle lộn ngược trên sợi tơ trước kính: \"Is a spider a bug?\"; Miss Loupe giật mình nhảy lùi, Dot ló ra, Spindle xoay chỉ vào sổ"
+  },
+  {
+   "id": "setup",
+   "t0": 2.55,
+   "t1": 5.347,
+   "what": "Ba ô sticker trống; logo lao vào kính; \"Let's zoom in!\": Spindle đứng trên bàn, Dot cạnh chân"
+  },
+  {
+   "id": "discovery",
+   "t0": 5.347,
+   "t1": 31.65,
+   "what": "Dot đếm 8 chân · 6 chân và 8 chân · 3 phần thân và 2 phần thân · điệp khúc 1 · tám Miss Loupe trong tám mắt · sổ: \"BZZT! Not a bug!\""
+  },
+  {
+   "id": "surprise",
+   "t0": 31.65,
+   "t1": 40.122,
+   "what": "Spindle dệt sticker bằng tơ, lén dán vào sổ; Albie đớp rồi nhổ \"PTOO!\", sticker dính lên kính; \"Is it my turn yet?\" — \"Nope!\""
+  },
+  {
+   "id": "payoff",
+   "t0": 40.122,
+   "t1": 43.15,
+   "what": "Điệp khúc lần 2: hai dữ kiện thành câu điệp khúc để nhớ (nhạc cụ chơi giai điệu), ba sticker bật lên"
+  },
+  {
+   "id": "cta",
+   "t0": 43.15,
+   "t1": 46,
+   "what": "\"Spider legs... six or eight?\": Spindle vẫy tám chân; kéo tơ vọt lên rồi thả xuống lại, chữ móc trở lại (khung đầu)"
+  }
+ ],
+ "shots": [
+  {
+   "t": 0,
+   "kind": "trung, bàn của Albie, máy đẩy vào; Spindle nảy trên sợi tơ trước kính",
+   "why": "hành động ở khung 0: nhân vật mới lộn ngược, chữ móc nảy"
+  },
+  {
+   "t": 0.12,
+   "kind": "rung nhẹ, Miss Loupe nhảy lùi",
+   "why": "phản ứng bằng hành động trong 1 s đầu"
+  },
+  {
+   "t": 1.75,
+   "kind": "đẩy vào Spindle xoay trên tơ, chỉ chân về trang sổ",
+   "why": "bí ẩn chưa giải: cô muốn vào sổ"
+  },
+  {
+   "t": 3,
+   "kind": "logo lao vào kính → kính lớn trên bàn",
+   "why": "nhận diện kênh ≤ 0,8 s, vào thẳng bí mật 1"
+  },
+  {
+   "t": 5,
+   "kind": "đẩy vào chân trái của Spindle, Dot bắt đầu đếm",
+   "why": "người nói (Dot) trên hình, bí mật bắt đầu \"xảy ra\""
+  },
+  {
+   "t": 7,
+   "kind": "lia trong kính theo Dot nhảy sang chân bên phải",
+   "why": "kính không đứng quá 3 s trong lúc đếm"
+  },
+  {
+   "t": 9,
+   "kind": "lùi ra, chữ 8 LEGS!",
+   "why": "chốt số chân vừa đếm"
+  },
+  {
+   "t": 11,
+   "kind": "lia sang Dot giơ 6 chân (số 6), chữ 6 vs 8",
+   "why": "so sánh 6 và 8 bằng hình"
+  },
+  {
+   "t": 13.45,
+   "kind": "chụp, sticker 1 bay lên ô",
+   "why": "lấp ô 1 \"8 LEGS\""
+  },
+  {
+   "t": 13.2,
+   "kind": "kính đặt hai bạn cạnh nhau, đẩy vào Dot",
+   "why": "ba số 1-2-3 bật trên thân Dot"
+  },
+  {
+   "t": 15.2,
+   "kind": "lia sang Spindle",
+   "why": "hai số 1-2 bật trên thân Spindle"
+  },
+  {
+   "t": 18.15,
+   "kind": "chụp, sticker 2 bay lên ô; về bàn rộng",
+   "why": "điệp khúc lần 1: cả nhóm nhún, ô 1, 2 nảy theo lời"
+  },
+  {
+   "t": 19.2,
+   "kind": "đẩy nhẹ vào nhóm đang nhảy",
+   "why": "giữ nhịp đổi hình trong điệp khúc"
+  },
+  {
+   "t": 21.7,
+   "kind": "Spindle thả xuống ngay trước kính lớn",
+   "why": "mở cảnh đặc trưng"
+  },
+  {
+   "t": 22,
+   "kind": "lao vào mặt Spindle: tám mắt, tám Miss Loupe",
+   "why": "khoảnh khắc wow: cảnh đặc trưng"
+  },
+  {
+   "t": 24.2,
+   "kind": "lia trong kính dọc hàng mắt, mắt chớp lần lượt",
+   "why": "\"many spiders have eight eyes\": đếm được tám mắt"
+  },
+  {
+   "t": 27.25,
+   "kind": "chụp → match cut qua sticker → trang sổ",
+   "why": "chuyển cảnh kính → sổ có chuyển động nối"
+  },
+  {
+   "t": 28.15,
+   "kind": "Spindle thả xuống trang, đẩy vào Albie",
+   "why": "\"BZZT! Not a bug!\" nói trong lúc có hành động"
+  },
+  {
+   "t": 31.2,
+   "kind": "lật trang về bàn, Spindle dệt tơ",
+   "why": "mở gag: đạo cụ là sticker bằng tơ"
+  },
+  {
+   "t": 33.9,
+   "kind": "đẩy vào Albie đớp, nhai, nhổ",
+   "why": "gag: \"PTOO!\""
+  },
+  {
+   "t": 35.05,
+   "kind": "rung, sticker dính lên kính của Miss Loupe",
+   "why": "bất ngờ buồn cười"
+  },
+  {
+   "t": 37.3,
+   "kind": "đẩy vào Miss Loupe bóc sticker, dấu X",
+   "why": "\"Nope!\": câu trả lời của cả tập"
+  },
+  {
+   "t": 38.65,
+   "kind": "lùi ra: Spindle đu tơ vào giữa nhóm",
+   "why": "dẫn vào điệp khúc cuối"
+  },
+  {
+   "t": 40,
+   "kind": "cả nhóm nhảy, ba sticker bật lên",
+   "why": "điệp khúc lần 2: trẻ đọc theo"
+  },
+  {
+   "t": 42.8,
+   "kind": "đẩy vào Spindle vẫy tám chân",
+   "why": "CTA: trẻ đếm và trả lời to"
+  },
+  {
+   "t": 45.15,
+   "kind": "Spindle vọt lên khỏi khung, thả xuống lại; chữ móc trở lại",
+   "why": "vòng lặp liền về khung đầu"
+  }
+ ],
+ "secret": {
+  "kw": [
+   "eight",
+   "legs",
+   "two",
+   "parts",
+   "eyes",
+   "spider",
+   "spiders"
+  ]
+ }
+}

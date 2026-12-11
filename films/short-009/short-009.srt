@@ -1,31 +1,39 @@
 1
-00:00:00,100 --> 00:00:03,752
-Which one is a fly? Me! I'm a firefly!
+00:00:02,350 --> 00:00:04,250
+Me, me! I'm a firefly!
 
 2
-00:00:03,760 --> 00:00:06,349
-Nope! Let's zoom in!
+00:00:04,380 --> 00:00:05,189
+Nope!
 
 3
-00:00:06,500 --> 00:00:09,029
-A fly has two wings.
+00:00:05,209 --> 00:00:06,409
+Let's zoom in!
 
 4
-00:00:09,100 --> 00:00:12,112
-Blink has wing cases on top!
+00:00:06,716 --> 00:00:08,616
+A fly has two wings.
 
 5
-00:00:12,200 --> 00:00:14,000
-So I'm a beetle!
+00:00:08,859 --> 00:00:11,339
+Blink has wing cases on top!
 
 6
-00:00:14,600 --> 00:00:17,497
-Six legs? In you go!
+00:00:11,490 --> 00:00:12,970
+So I'm a beetle!
 
 7
-00:00:19,300 --> 00:00:21,474
-Nice try, Fizz!
+00:00:13,130 --> 00:00:15,530
+Count the wings to find the fly!
 
 8
-00:00:21,500 --> 00:00:23,700
-How many wings does a fly have?
+00:00:16,450 --> 00:00:18,950
+Six legs? In you go!
+
+9
+00:00:20,280 --> 00:00:22,680
+Count the wings to find the fly!
+
+10
+00:00:22,858 --> 00:00:24,700
+How many wings on a fly?

@@ -1,27 +1,39 @@
 1
-00:00:00,100 --> 00:00:04,349
-What if your socks could taste your snack? Let's zoom in!
+00:00:02,900 --> 00:00:04,100
+Let's zoom in!
 
 2
-00:00:04,400 --> 00:00:08,683
-Its feet have tiny taste spots. It's sweet!
+00:00:04,458 --> 00:00:06,878
+Its feet have tiny taste spots.
 
 3
-00:00:08,750 --> 00:00:11,656
-So out comes its curly straw!
+00:00:07,630 --> 00:00:09,190
+Sweet on the feet?
 
 4
-00:00:11,750 --> 00:00:13,550
-Wow!
+00:00:09,410 --> 00:00:10,830
+Out comes the straw!
 
 5
-00:00:14,600 --> 00:00:17,497
-Six legs? In you go!
+00:00:11,750 --> 00:00:12,950
+Wow!
 
 6
-00:00:17,850 --> 00:00:20,168
-Not my pages!
+00:00:14,600 --> 00:00:17,100
+Six legs? In you go!
 
 7
-00:00:20,450 --> 00:00:22,000
+00:00:17,620 --> 00:00:19,440
+Not my pages!
+
+8
+00:00:19,630 --> 00:00:21,190
+Sweet on the feet?
+
+9
+00:00:21,410 --> 00:00:22,830
+Out comes the straw!
+
+10
+00:00:23,380 --> 00:00:24,700
 What would YOUR feet taste?

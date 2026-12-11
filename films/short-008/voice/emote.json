@@ -1,0 +1,29 @@
+{
+ "L02": {
+  "emo": "playful",
+  "k": 1.1,
+  "range_before": 10.2,
+  "range_after": 14.5,
+  "median_hz": 300.8,
+  "em_words": 1,
+  "version": 1
+ },
+ "L06": {
+  "emo": "proud",
+  "k": 0.5,
+  "range_before": 8.2,
+  "range_after": 10.0,
+  "median_hz": 80.9,
+  "em_words": 1,
+  "version": 1
+ },
+ "L08": {
+  "emo": "playful",
+  "k": 1.1,
+  "range_before": 10.7,
+  "range_after": 8.5,
+  "median_hz": 270.4,
+  "em_words": 1,
+  "version": 1
+ }
+}

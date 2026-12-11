@@ -1,6 +1,7 @@
 // SHORT-005 · poster Shorts 9:16 và thumbnail YouTube 16:9 (cùng một concept, hai bố cục).
 // Concept: "Chạm, chạm!": Crumb và chị kiến mặt đối mặt trên cành cây, hai đầu râu chạm nhau lóe sáng, tim nhỏ bay lên (mây mùi chỉ có trong kính, nên không đưa lên ảnh bìa).
-// Khác ảnh bìa SHORT-004 (Crumb vác vụn bánh, "ANTENNA NOSES?!"). Rig dùng chung, khối phẳng, không viền, không gradient.
+// Khác ảnh bìa SHORT-004 (Crumb vác vụn bánh, "ANTENNA NOSES?!"). Rig dùng chung; từ 23/11/2026 nhân vật v2 (LOOK.v = 2 của film.js, index.html
+// nạp film.js trước), trời xanh như phim.
 import { C, popText, TAU } from '/_shared/kit.js';
 import { drawChar } from '/_shared/characters/stage.js';
 import { BY } from '/_shared/characters/cast/index.js';

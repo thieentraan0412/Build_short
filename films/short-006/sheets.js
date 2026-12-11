@@ -22,12 +22,12 @@ export function modelSheet(c) {
   [[540, 0], [680, .3], [820, -.3]].forEach(([x, sq]) => dropBall(c, x, 660, 50, sq));
   label(c, 'CRUMB · holds the drop (hug), carries it overhead (up), leans in to tap', 40, 830, 26, C.honeyD, 'left');
   const F = [['hug the drop', 'excited', [[-.22, -1.42, .78], [.22, -1.42, .8]], 0], ['overhead', 'surprised', [[-.62, -2.45, .2], [.62, -2.45, .2]], 0], ['leans in: tap!', 'curious', [[-.4, -1.0, .45], [.42, -1.05, .45]], .38]];
-  F.forEach(([n, e, [L, R], lean], i) => { const x = 180 + i * 320; cell(c, x - 150, 860, 300, 420, C.mintL); drawChar(c, BY.crumb, { x: x - 20, y: 1220, k: 110, yaw: 1, lean, expr: e, pose: { carry: null, reach: lean ? 1 : .5, armL: L, armR: R }, showFx: false });
+  F.forEach(([n, e, [L, R], lean], i) => { const x = 180 + i * 320; cell(c, x - 150, 860, 300, 420, C.mintL); drawChar(c, BY.crumb, { x: x - 20 - (lean ? 60 : 0), y: 1190 + (lean ? 0 : 30), k: lean ? 95 : 110, yaw: 1, lean, expr: e, pose: { carry: null, reach: lean ? 1 : .5, armL: L, armR: R }, showFx: false });
     if (i < 2) { const d = rigPt(x - 20, 1220, 110, 1, 0, i ? [0, -2.85, .2] : [0, -1.42, 1.02]); dropBall(c, d[0], d[1], 40); }
     label(c, n, x, 1255, 22); });
   cell(c, 1460, 130, 440, 1150, C.mintL);
   drawChar(c, BY.loupe, { x: 1680, y: 1000, h: 380, expr: 'laugh', showFx: false }); label(c, 'Miss Loupe', 1680, 1060, 22);
-  drawChar(c, BY.albie, { x: 1680, y: 1240, h: 150, expr: 'happy', showFx: false }); label(c, 'Albie', 1680, 1265, 22);
+  drawChar(c, BY.albie, { x: 1680, y: 1215, h: 140, expr: 'happy', showFx: false }); label(c, 'Albie', 1680, 1258, 22);
 }
 
 export function storyboard(c, W, H, off) {

@@ -1,5 +1,7 @@
 # SHORT-004 · Soundtrack Timeline
 
+> **Cập nhật 23/11/2026 (dựng lại theo chuẩn 11/2026b, như SHORT-016):** phần dưới đây mô tả bản 52 s. Nhạc nay là bài hát "Ant Parade" (Fa trưởng, 7 phần 112–124 BPM, cảnh nhanh nhất 132): 14/18 câu đọc vào phách (80 % số từ), điệp khúc "Sniff with antennae, follow the trail!" ×2 (xylophone chơi giai điệu), diễu hành + second-line là điệu riêng của tập, mọi cảnh giọng trưởng (bỏ các đoạn thám tử rình rập Rê thứ, rón rén, nửa nhịp 96–104 BPM), nhạc hiệu 0,8 s, lớp nền / năng lượng theo cảnh. Phim 48 s. Bảng hiện hành: [`SOUND-PLAN.md`](SOUND-PLAN.md) (sinh từ `out/music.json`, `events.json`, `out/scenes.json`), [`TREATMENT.md`](TREATMENT.md) mục 7, 8, A và H.
+
 ## Lượt chống trùng giữa các tập (11/2026, lượt 2) · bản hiện hành
 
 Điệu riêng của tập: **diễu hành + second-line** (ban kèn diễu phố New Orleans), chiếm 27 % thời lượng.

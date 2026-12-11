@@ -1,209 +1,239 @@
-# SHORT-009 · Is a Firefly a Fly? Nope! 🪲 — Treatment
+# SHORT-009 · Is a Firefly a Fly? Nope! 🪲 — Treatment (chuẩn 11/2026b)
 
-**Tựa đăng YouTube:** *Is a Firefly a Fly? Nope! 🪲 | Big Secrets of Tiny Bugs* (tiếng Việt tham khảo: *Đom đóm là ruồi? Không phải!*)
+> Dựng lại theo chuẩn của SHORT-016 ([`Task.md`](../../Task.md) 23/11/2026: "update từ short 1 đến short 10 theo short 16"), như SHORT-011…013 và SHORT-001…008. Khung: [`_shared/TREATMENT-TEMPLATE.md`](../../_shared/TREATMENT-TEMPLATE.md); quy tắc: [`_shared/QUALITY.md`](../../_shared/QUALITY.md) §1–§10. Giữ câu chuyện "Ai là ruồi?" (Fizz con ruồi vừa đáp xuống cạnh Blink lúc hoàng hôn, Blink tưởng mình là ruồi vì tên có chữ "fly"), cảnh đặc trưng (kính lớn **đếm cánh**: ruồi 1, 2; tấm cánh của Blink 1, 2 rồi cánh mỏng 3, 4), gag (Fizz bắt chước, nhấc cánh như tấm cánh, gồng đuôi cho sáng, chỉ ra một tia "xì") và vòng lặp (Fizz bay một vòng, đáp về đúng khung đầu) của bản 24 s. Bản treatment cũ (10/11/2026) nằm trong lịch sử git.
 
-**Thông số:**
-- Bản **B** của tuần 3, SERIES-001 *Secret Senses*, lên sóng Thứ Sáu 04/12/2026. Hạn dựng xong: 27/11 (kế hoạch nâng cấp §8).
-- Short dọc 1080×1920, 30 fps, **24 giây**, lưới phim 4/4 ở 120 BPM (12 ô nhịp, mỗi ô 2 s). Khung bản B là 15–25 s.
-- Tiếng Anh cho lời, chữ trên hình và phụ đề. Khán giả 4–8 tuổi.
+**Tựa đăng YouTube:** *Is a Firefly a Fly? Nope! 🪲 | Big Secrets of Tiny Bugs* · **Loại:** bản B (25,0 s) · **Ngày đăng:** Thứ Sáu 04/12/2026 (bản B tuần 3, SERIES-001 *Secret Senses*)
+**Căn cứ:** đề cương ([`DE-CUONG-CAC-BO.md`](../../DE-CUONG-CAC-BO.md), SHORT-009), dữ kiện và nguồn [`FACTS.md`](FACTS.md) (thêm §6 cho điệp khúc, không thêm dữ kiện mới), SHORT-007 (đồng diễn tấm cánh của Blink và Dot, bong bóng nghĩ con ruồi tưởng tượng), SHORT-008 (đèn đuôi).
+**Made for Kids:** không kêu gọi bình luận, đăng ký, like, share trong phim.
 
-**Căn cứ:**
-- Đề cương: [DE-CUONG-CAC-BO.md](../../DE-CUONG-CAC-BO.md), SHORT-009.
-- Khung bản B: [kế hoạch §4.3](../../KE-HOACH-PHAT-TRIEN-KENH.md) và [kế hoạch nâng cấp §4](../../PHAN-TICH-SHORTS/KE-HOACH-NANG-CAP.md#4-bản-b-2024-s).
-- Ghi chú 009 của kế hoạch nâng cấp (§7): *"Móc trong đề cương chỉ có chữ → cho con ruồi và Blink đứng cạnh nhau, ruồi đáp xuống. Ruồi là đạo cụ của gag, nên phải có từ móc. Hai nhân vật phải khác nhau rõ ở hình."*
-- Bộ tiêu chí kênh: [`_shared/QUALITY.md`](../../_shared/QUALITY.md), gồm các mục *(11/2026)* và *(SDP)*.
-- Dữ kiện và nguồn: [FACTS.md](FACTS.md).
+## 1. Đánh giá ý tưởng
 
-**Fizz ra mắt.** Fizz (ruồi) là khách mời của tập 9 Mùa 1 ([KE-HOACH §2.3](../../KE-HOACH-PHAT-TRIEN-KENH.md)); đề cương cho Fizz "lướt qua, giới thiệu trước tập 9". Rig được thiết kế trong tập này và thêm vào thư viện nhân vật ([`_shared/characters/cast/fizz.js`](../../_shared/characters/cast/fizz.js), nhóm khách mời `GUESTS`, không đổi 13 nhân vật định kỳ). Fizz khác hẳn Blink ở hình: thân xanh than có sọc xám, hai vòm mắt kép đỏ to, **đúng hai cánh trong** và hai núm thăng bằng tí hon; Blink bạc hà, tròn, có đèn đuôi vàng và tấm cánh.
-
-**Không trùng với SHORT-007.** Ở 007, "Is a firefly a fly?" là bí mật 2: bong bóng nghĩ có con ruồi tưởng tượng, rồi Blink và Dot cùng bật tấm cánh như một màn đồng diễn. Tập này:
-- có **con ruồi thật** (Fizz) đứng cạnh Blink từ khung 0;
-- câu móc khác: *"Which one is a fly?"*, một câu đố trẻ nhìn mà đoán;
-- bí mật là **đếm cánh**: ruồi 2, Blink 4 (2 tấm cánh trên + 2 cánh mỏng bên dưới), không phải màn đồng diễn;
-- bối cảnh hoàng hôn trên một chiếc lá to cạnh bông hướng dương (007 và 008 là đêm), màu nhạc khác.
-
-## 1. Ba cấu trúc đã cân nhắc
+- **Bí mật khoa học** (đúng phạm vi nguồn): ruồi thật có **một đôi cánh** (hai cánh); Blink có **tấm cánh trùm lên hai cánh mỏng**, như bọ cánh cứng (FACTS.md §1–§2: "single pair of wings", "front pair of wings are hardened into wing-cases", "Fireflies are beetles"). Đếm cánh là cách phân biệt ruồi thật với các loài có chữ "fly" trong tên (FACTS.md §6: "The possession of a single pair of wings distinguishes most true flies…").
+- **Vì sao trẻ 4–8 tuổi tò mò:** câu móc là một câu đố trẻ nhìn mà đoán ("Which one is a fly?"); câu đoán sai của Blink ("I'm a firefly!") là cái bẫy chính trẻ cũng mắc; đáp án là một trò đếm trẻ làm theo được.
+- **Khoảnh khắc wow:** trong kính r ≈ 310 px, Fizz xoè cánh, số **1, 2** bật đúng chữ "two", "wings"; kính lia sang Blink, tấm cánh bật lên (**1, 2**) đúng chữ "wing", "cases", rồi hai cánh mỏng mở ra (**3, 4**) ở "on", "top"; Blink vỡ lẽ, chữ BEETLE!; điệp khúc 1, kính lia về Fizz vỗ hai cánh.
+- **Không trùng:** 007 cho thấy tấm cánh như một màn đồng diễn với Dot và con ruồi chỉ là bong bóng nghĩ; tập này có **con ruồi thật** (Fizz) đứng cạnh Blink từ khung 0, bí mật là **đếm cánh** (2 so với 4). Bối cảnh hoàng hôn trên chiếc lá to cạnh hoa hướng dương (007, 008 là đêm). Nhạc: ska "bài đếm số theo phách lẻ" (điệu riêng `ska` của tập).
+- **Ba cấu trúc đã cân nhắc (lượt dựng lại):**
 
 | | Cấu trúc | Ưu | Nhược |
 |---|---|---|---|
-| A | **Đúng dàn ý đề cương:** *"Is a firefly a fly?"*, kính soi lớp cánh cứng, gag một con ruồi bay qua ngơ ngác, vòng lặp ruồi bay vòng về | Bám kế hoạch | Móc chỉ có chữ (ghi chú 008/009 của kế hoạch nâng cấp). Câu móc và lời giải gần như lặp lại bí mật 2 của 007, ra mắt trước đó bốn ngày |
-| B | **Albie phân loại:** trang sổ chia "Flies" và "Beetles", sticker Blink bị dán nhầm trang | Là cầu nối sang SERIES-002 (bài học phân loại) | Móc là một trang sổ đứng yên; kính nhỏ; không có con ruồi thật cho gag |
-| C | **"Ai là ruồi?":** khung 0 Fizz vừa đáp xuống cạnh Blink trên một chiếc lá lúc hoàng hôn. *"Which one is a fly?"* Blink giơ tay nhận: *"Me! I'm a firefly!"* Khựng. Miss Loupe nhảy vào: *"Nope!"* Kính lớn **đếm cánh**: cánh Fizz "1, 2"; tấm cánh của Blink bật lên "1, 2", hai cánh mỏng mở ra "3, 4". Blink vỡ lẽ: *"So I'm a beetle!"* Sổ: Blink lao vào trang đúng chữ "go!". Gag: Fizz bắt chước, nhấc cánh như tấm cánh, gồng đuôi cho sáng, chỉ ra một tia "xì". *"Nice try, Fizz!"* Câu hỏi: *"How many wings does a fly have?"*, Fizz vỗ hai cánh, bay một vòng, đáp về đúng khung đầu | Móc bằng hình và là câu đố trẻ trả lời được. Có "Nope!" đúng chỗ sau một câu đoán sai. Bí mật là trò đếm, thấy được bằng mắt. Con ruồi của gag có từ khung 0. Câu hỏi cuối có đáp án chắc chắn để trẻ hô to ("Two!") | Phải thiết kế rig Fizz và cảnh đếm cánh trong kính |
+| A | Giữ nguyên bản 24 s, chỉ thêm `tune`, đổi cảnh đếm 104 BPM, khoảng khựng hồi hộp và gag rình rập Si thứ sang giọng trưởng | Ít rủi ro | Không có điệp khúc ×2; câu hỏi kết ở .765 dài 2,29 s (quá 2 s); hai câu của Blink 5 âm tiết/s |
+| B | Thêm điệp khúc "Two wings, a fly! Wing cases, a beetle!" sau "So I'm a beetle!" và ở cuối | Gói cả hai nửa của bí mật | Thử TTS: 3,3–3,6 s mỗi lần (giới hạn 3,4 s), hai lần + câu hỏi kết vượt 25 s |
+| C | **Điệp khúc 7 từ "Count the wings to find the fly!"** (giai điệu leo từng bậc như đếm): lần 1 trong kính sau "So I'm a beetle!", kính lia về Fizz vỗ hai cánh; lần 2 thay câu "Nice try, Fizz!" làm lời kết của gag: Fizz giả làm bọ cánh cứng không được, Miss Loupe chỉ Fizz, Fizz vỗ đúng hai cánh, số 1, 2 bật trên cánh | Điệp khúc là chính cách phân biệt của nguồn, là một việc trẻ làm được; lần 2 vừa kết gag vừa nối sang câu hỏi kết ("How many wings on a fly?" → "Two!"); 2,25 s mỗi lần nên phim vẫn 25 s | Mất câu "Nice try, Fizz!"; gag gọn lại (nhấc cánh → gồng → "xì" trong 0,8 s) |
 
-**Chọn C.**
-- Giữ của đề cương: nhân vật (Miss Loupe, Blink, Fizz), "Nope!", lời giải "đom đóm là bọ cánh cứng", gag con ruồi ngơ ngác, vòng lặp con ruồi bay vòng về.
-- Áp dụng ghi chú 009: ruồi và Blink đứng cạnh nhau ở khung 0, ruồi đáp xuống; hai nhân vật khác nhau rõ ở hình.
+  **Chọn C.** 24 → 25 s.
+- **Rủi ro và cách xử lý:** Blink (+8 nửa cung) đọc chậm .68–.75 thì Kokoro thêm tiếng thở đầu câu, small.en nghe "To me, I'm a firefly" → "Me, me! I'm a firefly!" (Blink giành nhận) ở .68 qua cả hai Whisper, 3,9 âm tiết/s; "So I'm a beetle!" ở .68 bị base.en nghe "obedient" → .7. Câu hỏi kết cũ dài 2,29 s ở .765 → câu gọn "How many wings on a fly?" ở .72 (1,95 s, 3,9 âm tiết/s). Khung hoàng hôn: trời dải cam hồng, nhân vật sáng (xanh than, bạc hà, hồng), chữ có viền tối. Số đếm nhỏ phải đứng ≥ 1,6 s (readcheck).
 
-## 2. Logline và mạch truyện
+## 2. Hook tối ưu (0–3 s)
 
-**Logline:** Lúc hoàng hôn, Fizz con ruồi đáp xuống cạnh Blink. Blink tưởng mình cũng là ruồi vì tên có chữ "fly". Kính lớn của Miss Loupe đếm cánh: ruồi có hai cánh, còn Blink có tấm cánh trùm lên hai cánh mỏng, như mọi bọ cánh cứng.
-
-- **Mở (0–3,4 s):**
-  - Khung 0: Fizz vừa đáp xuống chiếc lá cạnh Blink, cánh còn rung. Chữ WHO'S / THE FLY?! đủ ở khung 0.
-  - *"Which one is a fly?"* (lời dẫn, Miss Loupe chưa vào hình).
-  - 1–2 s: Fizz cọ hai chân trước; Blink bắt chước cọ theo, cả hai nhún vo ve.
-  - Blink giơ chân nhận: *"Me! I'm a firefly!"*
-- **Khựng và "Nope!":** một nhịp lặng ngắn; Miss Loupe bật vào từ bên trái: *"Nope!"* Blink xìu xuống.
-- **Giữa (lời giải):**
-  - *"Let's zoom in!"* Miss Loupe bật về phía máy, kính lớn r ≈ 310 px.
-  - Trong kính, Fizz xoè cánh: số "1", "2" bật lên trên hai cánh. *"A fly has two wings."*
-  - Kính lia sang Blink: tấm cánh bật lên "1, 2", hai cánh mỏng mở ra "3, 4". *"Blink has wing cases on top!"*
-  - Blink tròn mắt, rồi tự hào: *"So I'm a beetle!"*
-- **Kết:**
-  - Kính "chụp" Blink đang mở tấm cánh → sticker "Beetle!" vào sổ.
-  - Albie: *"Six legs? In you go!"*, đếm chân Blink bằng trang giấy, "đớp" đúng chữ "go!" khi Blink lao vào trang.
-  - Trang sổ lật về chiếc lá. Fizz bắt chước Blink: nhấc hai cánh lên như tấm cánh, gồng đuôi cho sáng, chỉ ra một tia "xì" nhỏ xíu. *"Nice try, Fizz!"* Fizz nhún vai, cọ hai chân trước.
-  - Miss Loupe hỏi người xem: *"How many wings does a fly have?"* Fizz vỗ hai cánh, bay một vòng quanh hoa hướng dương, đáp xuống cạnh Blink đúng như khung đầu (vòng lặp).
-
-**Thông điệp:** một bài học thấy được: tên có chữ "fly" chưa chắc là ruồi; đếm cánh để biết. Ruồi có hai cánh; Blink có tấm cánh trùm lên hai cánh mỏng, nên Blink là bọ cánh cứng.
-
-## 3. Benchmark
-
-| Tác phẩm | Học | Không lấy |
-|---|---|---|
-| SHORT-006, 007, 008 của chính kênh | Khung bản B, kính lớn có máy trôi, `albumGulp()`, phụ đề ở `SAFE.subY`; Blink và quầng sáng đuôi | Bong bóng nghĩ, màn đồng diễn với Dot, câu "See? Beetle wing cases!", vườn đêm, lửa trại |
-| Trò "đếm cùng bé" trong phim mầm non | Số bật lên trên từng vật, mỗi số một tiếng ding cao dần | Nhân vật, hình, nhạc, lời |
-
-## 4. Danh sách cảnh
-
-Thời gian là bản cuối (lời đo trên giọng thật, khớp trong `timeline.js`). Mỗi 3–5 s có một chuyện mới.
-
-| # | Thời gian | Khung hình | Máy quay | Chuyện xảy ra | Chuyện mới |
-|---|---|---|---|---|---|
-| 1 | 0:00–0:03,4 | Trung, trên chiếc lá | Đẩy vào; rung nhẹ khi Fizz đáp | Fizz đáp cạnh Blink; chữ WHO'S / THE FLY?!; cọ chân, vo ve; "Me! I'm a firefly!" | Hành động ở khung 0, câu đố, câu đoán sai |
-| 2 | 0:03,4–0:05,0 | Trung | Khoá | Khựng; Miss Loupe bật vào: "Nope!"; Blink xìu | "Nope!" sau câu đoán sai |
-| 3 | 0:05,0–0:06,3 | Trung | Đẩy nhẹ | "Let's zoom in!" | Giơ kính |
-| 4 | 0:06,3–0:09,3 | **Kính lớn** trên Fizz | Kính trôi | Fizz xoè cánh, "1", "2": "A fly has two wings." | Đếm cánh ruồi |
-| 5 | 0:09,3–0:12,0 | Kính lớn lia sang Blink | Kính lia | Tấm cánh bật "1, 2", cánh mỏng mở "3, 4": "Blink has wing cases on top!" | **Khoảnh khắc wow** |
-| 6 | 0:12,0–0:13,4 | Kính lớn | Đẩy vào Blink | "So I'm a beetle!" | Nhân vật vỡ lẽ |
-| 7 | 0:13,4–0:14,4 | — | Lao xuyên mặt kính | Kính "chụp" → sticker → trang sổ | Chuyển cảnh qua kính |
-| 8 | 0:14,4–0:18,0 | Toàn, trang sổ | Khoá, đẩy nhẹ khi Blink lao vào | Albie: "Six legs? In you go!"; Blink lao vào trang đúng "go!" | Câu cửa miệng có hành động |
-| 9 | 0:18,0–0:18,5 | — | Lật trang | Trang sổ lật về chiếc lá | Chuyển cảnh |
-| 10 | 0:18,5–0:21,3 | Trung, chiếc lá | Đẩy vào Fizz | Fizz bắt chước: nhấc cánh, gồng đuôi, "xì"; "Nice try, Fizz!" | Gag |
-| 11 | 0:21,3–0:24,0 | Trung → khung đầu | Về bố cục khung 1 | "How many wings does a fly have?"; chữ móc trở lại; Fizz bay một vòng, đáp về đúng khung đầu | Câu hỏi cho trẻ, vòng lặp |
-
-## 5. Lời thoại
-
-| # | Ai | Lời | Người nói trên hình | Ghi chú |
-|---|---|---|---|---|
-| L01 | Miss Loupe | Which one is a fly? | Không (lời dẫn trong 3 s đầu, được phép) | Câu đố trẻ nhìn mà đoán |
-| L02 | Blink | Me! I'm a firefly! | Có | Câu đoán sai hợp tính cách: Blink tự tin, vội |
-| L03 | Miss Loupe | Nope! | Có (vừa bật vào) | Câu cửa miệng, sau khoảng lặng ≤ 1 s |
-| L04 | Miss Loupe | Let's zoom in! | Có | Câu cửa miệng |
-| L05 | Miss Loupe | A fly has two wings. | Có, cầm kính lớn | Đúng nguồn: "a single pair of wings" |
-| L06 | Miss Loupe | Blink has wing cases on top! | Có, cầm kính lớn | Nói về **Blink**, không khẳng định cho mọi con đom đóm (FACTS §2) |
-| L07 | Blink | So I'm a beetle! | Có | Lời giải, do chính Blink nói |
-| L08 | Albie | Six legs? In you go! | Có | Câu cửa miệng, có hành động |
-| L09 | Miss Loupe | Nice try, Fizz! | Có | Gag |
-| L10 | Miss Loupe | How many wings does a fly have? | Có | Câu hỏi kết; trẻ trả lời to "Two!" |
-
-**Tốc độ:** bản B đọc chậm hơn tập A 15 % (`PACE = .85`); câu cửa miệng giữ tốc độ chuẩn; câu của Blink và câu hỏi cuối giữ tốc độ chuẩn (`pace: 1`).
-
-## 6. Nhạc, tiếng động, chữ
-
-- **Màu nhạc riêng: "Sunset Counting Song"** (Rê trưởng, lần đầu kênh dùng): bài đếm số vui lúc hoàng hôn. **Mỗi số đếm là một nốt marimba cao dần**; Fizz có mô-típ kazoo "vè vè" riêng, Blink có glockenspiel. Dựng theo Sound Design Plan (`plan=True`). Bảng: [SOUND-PLAN.md](SOUND-PLAN.md); chi tiết: [MUSIC.md](MUSIC.md).
-  - **Điệu riêng của tập (11/2026 lượt 2, chống trùng giữa các tập): ska.** Không dùng điệu riêng của tập khác; cảnh sổ, gag và cao trào phối theo điệu của tập. Chi tiết: [MUSIC.md](MUSIC.md), [SOUND-PLAN.md](SOUND-PLAN.md), [`PHAN-TICH-SHORTS/NHAC-NEN-KENH.md`](../../PHAN-TICH-SHORTS/NHAC-NEN-KENH.md).
-- **Tiếng động riêng:** ruồi vo ve và đáp, cọ chân "sột sột", Blink nhận "ta-da" nhỏ, "Nope!" bật vào, đếm "ding" cao dần, tấm cánh bật "clack", cánh mỏng mở "vút", Fizz gồng "ưm" rồi tia "xì", Fizz bay một vòng. Bảng cue: [SOUND.md](SOUND.md).
-- **Chữ trên hình:** WHO'S / THE FLY?! (móc), số đếm 1 2 và 1 2 3 4, sticker "Beetle!", FIZZ!
-
-## 7. Ghi chú sản xuất
-
-- **Hook 0–3 s:** 0–1 s Fizz đáp, máy đẩy vào, chữ móc nảy có tiếng, nhạc chạy từ giây 0; 1–2 s Fizz cọ chân, Blink bắt chước, cả hai nhún (phản ứng bằng hành động); 2–3 s Blink nhận "Me! I'm a firefly!", câu đoán sai để lại câu hỏi.
-- **Khoảnh khắc wow:** kính lớn r ≈ 310 px; số đếm bật lên trên từng cánh, mỗi số một nốt cao dần; tấm cánh của Blink bật lên thành chuyển động có tiếng.
-- **Người nói có trên hình** từ giây 3 (Miss Loupe bật vào đúng câu "Nope!").
-- **Đạo cụ của gag gài trước:** Fizz có từ khung 0 và cọ chân, bắt chước Blink ngay trong móc.
-- **Vùng an toàn:** phụ đề ở `SAFE.subY`, tâm 495; mặt nhân vật trên 1250 px khi có phụ đề.
-- **Giọng:** Miss Loupe `af_heart`, Albie `bm_lewis`, Blink `bf_lily` +8. Fizz không lời.
-- **Thời gian thật của lời** (`voice/dur.json`): L01 1,56 s · L02 1,15 · L03 0,63 · L04 1,00 · L05 1,93 · L06 2,41 · L07 0,95 · L08 2,30 · L09 1,57 · L10 1,90.
-- **Đổi chữ để Whisper nghe đúng:** "Me! I'm a firefly!" bị `small.en` nghe thành "fireside". Thử năm cách nói cùng giọng; giữ chữ hiện trên hình và phụ đề, chỉ đưa vào TTS cách viết "fire-fly" (`say` trong `timeline.js`): qua cả hai model. Chín câu còn lại đúng ngay lần đầu.
-- **Sửa trong quá trình (soi khung tĩnh trước khi render):**
-  - Số đếm trên cánh Blink chồng lên nhau, "4" bị cắt mép kính → giảm độ phóng lúc đếm (cả hai cánh mỏng nằm trong kính), số của tấm cánh đặt ở hai vai, số của cánh mỏng ở hai đầu cánh.
-  - Kính của Miss Loupe chạm mép trái ở cảnh gag → Miss Loupe đứng vào trong 35 px.
-  - Hoa hướng dương chạm chữ móc → hạ thấp, lệch trái.
-  - Readcheck: "BEETLE!" hiện chưa đủ lâu → hiện sớm 0,4 s (ngay trước câu của Blink).
-  - `qa.py` báo lời "Nope!" bị tiếng động lấn (9,6 dB): tiếng Miss Loupe đáp và tiếng Blink xìu rơi đúng chữ → Miss Loupe đáp sớm hơn 0,09 s, trước chữ; tiếng xìu dời ra sau chữ, bỏ còi trượt (đã có trombone "wah-wah"). Đo lại: lời hơn nhạc + tiếng động thấp nhất 14,0 dB.
-  - Tấm phụ đề cuối tắt trước khung nối vòng lặp (`DUR − 0,3`), để khung cuối khớp khung đầu.
-- **Kiểm tra cuối (10/11/2026):**
-  - Whisper `small.en` và `base.en`: 10/10 câu đúng trên cả hai model.
-  - Readcheck: 10/10 chữ đủ thời gian đọc.
-  - −14,1 LUFS, đỉnh thật −2,9 dBTP, 24,0 s.
-  - `_shared/qa.py`: **50/50 đạt, 0 cảnh báo, 0 chưa đạt**, gồm cả 8 mục Sound Design Plan.
-
-## 8. Báo cáo giao
-
-### Bảng `qa.py` (`out/qa.json`)
-
-| Nhóm | Mục | Kết quả | Giá trị |
+| Nhịp | Hình | Lời / chữ | Tiếng |
 |---|---|---|---|
-| 1 Hook | Lời đầu tiên | ĐẠT | 0.10 s |
-| 1 Hook | Chuyển động trong giây đầu | ĐẠT | 5.45 |
-| 1 Hook | Chuyển động 1–2,5 s | ĐẠT | 2.18 |
-| 1 Hook | Nhạc ngay từ giây 0 | ĐẠT | -18 dBFS (0–0,5 s) |
-| 1 Hook | Tiếng động ở khung đầu | ĐẠT | 5 tiếng ≤ 0,3 s |
-| 1 Hook | Mật độ tiếng động 0–3 s | ĐẠT | 10 |
-| 1 Hook | Cảnh tựa / logo | ĐẠT | không có |
-| 2 Giữ chân | Đoạn hình đứng yên ≥ 2,5 s | ĐẠT | không có |
-| 2 Giữ chân | Khoảng "chết" (không lời, không tiếng động) ≥ 1,8 s | ĐẠT | không có |
-| 2 Giữ chân | Độ dài trung bình mỗi cảnh | ĐẠT | 8.0 s (3 cảnh, 8 chuyển cảnh mạnh) |
-| 2 Giữ chân | Tốc độ lời | ĐẠT | 1.79 từ/s (43 từ) |
-| 2 Giữ chân | Đoạn không lời dài | ĐẠT | không có |
-| 2 Giữ chân | Hình gần đứng yên kéo dài (kể cả khi có lời) | ĐẠT | không có |
-| 2 Giữ chân | Câu cửa miệng có hành động | ĐẠT | 14.6 s: 2.71 |
-| 4 Âm thanh | Độ to | ĐẠT | -14.1 LUFS |
-| 4 Âm thanh | Đỉnh thật | ĐẠT | -2.9 dBTP |
-| 4 Âm thanh | Lời rõ hơn nhạc + tiếng động | ĐẠT | thấp nhất 14.0 dB (L06) |
-| 4 Âm thanh | Mật độ tiếng động | ĐẠT | 20.4 cue / 10 s (49 cue) |
-| 4 Âm thanh | Tiếng động không lạm dụng, không lấn lời | ĐẠT | dày nhất 7 cue / 1 s (sau 3 s); lời hơn tiếng động thấp nhất 16.6 dB (L05) |
-| 4 Âm thanh | Độ chói (năng lượng > 6 kHz) | ĐẠT | 3.2 % |
-| 4 Âm thanh | Tiếng tụt đột ngột | ĐẠT | 0 |
-| 4 Âm thanh | Lỗ im của nhạc nền | ĐẠT | 0 giây dưới −45 dB |
-| 4 Âm thanh | Âm lượng nhạc đổi theo cảnh | ĐẠT | 18 dB giữa giây to nhất và nhỏ nhất |
-| 4 Âm thanh | Nhạc đổi theo cảnh: đoạn dài nhất cùng một kiểu | ĐẠT | 3.8 s (gag · Fizz bắt chước, 17.6–21.4 s); 11 cảnh nhạc |
-| 4 Âm thanh | Số điệu nhạc khác nhau | ĐẠT | 9: bounce, gallop, hero, hop, quest, skip, sneak, stride, sunny |
-| 4 Âm thanh | Hai cảnh nhạc kề nhau khác rõ | ĐẠT | mọi cặp khác nhau ≥ 2 điểm |
-| 4 Âm thanh | Câu đáp của nhạc giữa các câu thoại | ĐẠT | 7 câu đáp (2 tự động, 5 viết tay) |
-| Sound Design Plan | Phong cách nhạc theo cảnh | ĐẠT | 6: Bouncy Rhythm, Epic Cartoon, Funny Comedy, Happy Kids, Magical Adventure, Playful Cartoon |
-| Sound Design Plan | Nhạc cụ hát chính luân phiên | ĐẠT | 9 nhạc cụ; nhiều nhất flute 1/9 cảnh |
-| Sound Design Plan | Luân phiên họ nhạc cụ | ĐẠT | 12: bộ gõ, chuông, dàn dây, dây pizzicato, kèn gỗ, kèn đồng, marimba, nhạc cụ hoạt hình, piano, ukulele, xylophone, đàn hạc |
-| Sound Design Plan | BPM đổi theo nội dung | ĐẠT | 8 mức: 100, 104, 108, 112, 116, 120, 126, 132 (chênh 32) |
-| Sound Design Plan | Không lặp một bản nhạc | ĐẠT | điệu dùng nhiều nhất: bounce 1/9 cảnh |
-| Sound Design Plan | Mở đầu · diễn biến · cao trào · kết | ĐẠT | open 0.0–5.8 s, build 5.8–11.8 s, peak 11.8–13.4 s, end 14.3–24.0 s |
-| Sound Design Plan | Chuyển cảnh âm thanh mềm, đa dạng | ĐẠT | 10 chỗ chuyển: fill ×3, tail ×2, swell ×1, viết tay ×4 |
-| Sound Design Plan | Bảng Sound Design Plan | ĐẠT | SOUND-PLAN.md 11/11 cảnh |
-| 4 Âm thanh | Nhạc có nhịp liền | ĐẠT | 100% số giây có ≥ 3 nốt (trung vị 7 nốt/s) |
-| 5 Hình ảnh | Khung trống / đen | ĐẠT | 0 khung |
-| 5 Hình ảnh | Khung hình và tốc độ | ĐẠT | 1080×1920, 30 fps |
-| 5 Hình ảnh | Vùng giao diện Shorts | ĐẠT | không chạm |
-| 5 Hình ảnh | Phụ đề che mặt nhân vật | ĐẠT | không có |
-| 3 Nội dung | Người nói có trên hình | ĐẠT | mọi câu sau 3 s |
-| 5 Hình ảnh | Chớp sáng mạnh | ĐẠT | tối đa 1 lần/giây |
-| 5 Hình ảnh | Độ rực màu | ĐẠT | 0.65 |
-| 6 Xem lại | Khung cuối nối khung đầu | ĐẠT | chênh 4.7/255 |
-| 6 Xem lại | Câu hỏi kết cho trẻ | ĐẠT | "How many wings does a fly have?" ở 21.5 s |
-| 6 Xem lại | Cảnh cuối gợi lại câu móc | ĐẠT | có (chữ móc trở lại) |
-| 6 Xem lại | Vòng lặp của bản B | ĐẠT | có |
-| 7 Giọng | Cao độ từng nhân vật | ĐẠT | loupe 214 Hz, blink 331 Hz, albie 97 Hz |
-| 7 Giọng | Các giọng khác nhau rõ | ĐẠT | gần nhất 7.5 nửa cung |
-| 7 Giọng | Giọng trẻ em: blink | ĐẠT | 331 Hz |
+| 0–1 s gây chú ý | khung 0: Fizz vừa đáp xuống chiếc lá cạnh Blink, cánh còn rung, máy rung nhẹ khi chạm lá; Fizz cọ hai chân trước | chữ WHO'S / THE FLY?! ở giữa phía trên (`hookStack`, tâm y 640), mặt Fizz và Blink ở dưới chữ (máy đặt thấp, y ≈ 1030–1080) | nhạc ska từ giây 0, chữ nảy "boing · pop", tiếng đáp + vo ve |
+| 1–2 s nhân vật phản ứng | Blink bắt chước cọ chân theo Fizz, nhún; máy đẩy vào | câu móc "Which one is a fly?" đọc vào phách (tune half-sing, nảy lên Rê cao ở "FLY") | cọ chân "sột sột", boing, kazoo "vè vè" của Fizz |
+| 2–3 s bí ẩn chưa giải | chữ móc thu lại (2,05–2,35 s); Blink giơ chân hai lần đúng "Me," "me!", đuôi bùng sáng ở "firefly"; máy lia sang Blink | Blink: *Me, me! I'm a firefly!* (bắt đầu 2,35 s, phụ đề hiện từ chữ đầu) | chữ thu "vút", ta-da nhỏ lấp lánh |
 
-### Checklist thủ công (`_shared/QUALITY.md`)
+Không phụ đề khi chữ móc trên hình (`cardsOf` hide 0–2,35 s). Câu của Blink bắt đầu đúng lúc chữ móc rời đi để phụ đề hiện đúng lúc nói (lần dựng đầu câu bắt đầu 1,9 s, phụ đề trễ 0,75 s).
 
-- [x] 0–1 s gây chú ý: Fizz đáp xuống, máy đẩy vào, chữ móc nảy có tiếng. 1–2 s nhân vật phản ứng: Fizz cọ chân, Blink bắt chước, cả hai nhún. 2–3 s bí ẩn: Blink nhận vơ "Me! I'm a firefly!".
-- [x] Mỗi 3–5 s có chuyện mới (bảng cảnh, mục 4).
-- [x] Có gag và bất ngờ: "Nope!" sau câu đoán sai, Fizz gồng đuôi chỉ ra một tia "xì". Nhân vật đúng tính cách: Blink tự tin rồi xìu, Miss Loupe vui vẻ, Fizz hay bắt chước.
-- [x] Nội dung đúng `FACTS.md` (ruồi "a single pair of wings"; lời chỉ nói về tấm cánh của Blink, không nói "hard", không khẳng định cho mọi con đom đóm); hợp 4–8 tuổi.
-- [x] Có bài học thấy được: đếm cánh để biết; tên có chữ "fly" chưa chắc là ruồi.
-- [x] Biểu cảm đọc được ở cỡ điện thoại; Fizz và Blink khác nhau rõ ở hình (bảng nhân vật).
-- [x] Nhạc đổi theo cảnh (11 cảnh nhạc, 6 phong cách, BPM 100–132); màu "Sunset Counting Song" khác các tập trước.
-- [ ] **Nghe lại cả phim**: mình không nghe trực tiếp được. Nhạc đã kiểm bằng số đo (nhịp liền, câu đáp, Sound Design Plan 8/8); cảm nhận khi nghe cần chủ kênh nghe lại.
-- [x] *(SDP)* `SOUND-PLAN.md` đủ 11 cảnh; mở đầu, diễn biến, cao trào, kết khác nhau; không cảnh nào lặp bản nhạc của cảnh khác.
-- [x] Kết có điểm nhấn (Fizz bay một vòng) và nối về đầu: Fizz đáp về đúng khung đầu.
-- [x] Không kêu gọi bình luận hay đăng ký; câu hỏi kết có đáp án trẻ hô to ("Two!").
-- [x] Tựa móc nảy ở khung đầu có tiếng; Fizz và Blink phản ứng trong giây đầu.
-- [x] Chuyển cảnh kính → sổ: "chụp" và match cut qua sticker.
-- [x] Cảnh cuối gợi lại câu móc: chữ móc trở lại, Fizz đáp xuống cạnh Blink như khung đầu.
-- [x] Mỗi nhân vật có lời một giọng riêng; Blink có giọng trẻ em; Fizz không lời.
-- [x] *(11/2026)* Kính lớn r ≈ 310 px; bí mật xảy ra thành chuyển động (cánh xoè, tấm cánh bật, cánh mỏng mở, số bật lên có tiếng); kính không đứng quá 3 s.
-- [x] *(11/2026)* "Six legs? In you go!" có hành động (Albie đếm chân, "đớp" đúng "go!" khi Blink lao vào trang).
-- [x] *(11/2026)* Người nói có trên hình từ giây 3 (Miss Loupe bật vào đúng "Nope!"); đạo cụ của gag (Fizz) có từ khung 0.
-- [x] *(11/2026)* Phụ đề, chữ và mặt nhân vật ngoài vùng giao diện Shorts; phụ đề không che mặt; nền hoàng hôn tương phản với Fizz xanh than và Blink bạc hà.
+## 3. Kịch bản hoàn chỉnh (6 nhịp)
+
+| Nhịp | Thời gian | Chuyện xảy ra | Lời (ai nói) |
+|---|---|---|---|
+| Hook | 0–2,65 s | Fizz đáp, cọ chân; Blink bắt chước; chữ móc rời đi | Miss Loupe (ngoài hình, chủ ý: chưa bật vào): *Which one is a fly?* |
+| Setup | 2,65–6,72 s | Blink giành nhận, đuôi bùng sáng; Miss Loupe bật vào từ trái đúng "Nope!", Blink xìu; giơ kính, kính lớn bật về phía máy | Blink: *Me, me! I'm a firefly!* · Miss Loupe: *Nope!* · *Let's zoom in!* |
+| Discovery | 6,72–15,45 s | Trong kính: Fizz xoè cánh, số 1, 2; lia sang Blink: tấm cánh bật (1, 2), cánh mỏng mở (3, 4); Blink vỡ lẽ, BEETLE!; điệp khúc 1: kính lia về Fizz, Fizz vỗ hai cánh ở "wings", nhún chào ở "fly", Blink ngoài kính cười chỉ sang | Miss Loupe: *A fly has two wings.* · *Blink has wing cases on top!* · Blink: *So I'm a beetle!* · Miss Loupe: *Count the wings to find the fly!* |
+| Surprise | 15,45–20,28 s | Chụp → sticker "Beetle! wing cases"; Albie đếm chân, Blink lao vào trang đúng "go!"; lật về chiếc lá: Fizz bắt chước, nhấc cánh như tấm cánh, gồng đuôi cho sáng… chỉ ra một tia "xì" (FIZZ!), Blink khúc khích (đạo cụ của gag: Fizz và đèn đuôi của Blink, có từ khung 0) | Albie: *Six legs? In you go!* |
+| Payoff | 20,28–22,86 s | Điệp khúc 2: Miss Loupe chỉ Fizz; Fizz vỗ đúng hai cánh, số 1, 2 bật trên cánh, nhún chào; Blink vỗ tay theo | Miss Loupe: *Count the wings to find the fly!* |
+| CTA | 22,86–25 s | Miss Loupe quay ra hỏi; Fizz vỗ hai cánh, cất cánh bay một vòng; chữ móc trở lại; Miss Loupe nhảy ra trái; Fizz đáp về đúng khung đầu | Miss Loupe: *How many wings on a fly?* (trẻ đáp "Two!") |
+
+Khai báo đúng các mốc này trong `BEATS` của `timeline.js`. **Thông điệp:** tên có chữ "fly" chưa chắc là ruồi; đếm cánh để biết. Ruồi có hai cánh; Blink có tấm cánh trùm lên hai cánh mỏng, nên Blink là bọ cánh cứng.
+
+## 4. Storyboard chi tiết theo timeline
+
+Khớp với `SHOTS` trong `timeline.js` (18 cú); mỗi 2–4 s một thay đổi có mục đích.
+
+| # | Thời gian | Khung hình | Máy quay | Chuyện xảy ra | Vì sao |
+|---|---|---|---|---|---|
+| 1 | 0,0 | trung, chiếc lá lúc hoàng hôn | máy thấp (cy 1060), z 1,8, rung khi Fizz chạm lá | Fizz vừa đáp cạnh Blink, chữ móc nảy | hành động ở khung 0 |
+| 2 | 0,85 | trung | đẩy vào z 1,9 | Blink bắt chước Fizz cọ chân | phản ứng bằng hành động |
+| 3 | 2,4 | trung | lia sang Blink z 1,94 | Blink giơ chân hai lần, đuôi bùng sáng | câu đoán sai: bí ẩn |
+| 4 | 3,96 | trung | lùi ra z 1,68, rung ở "Nope!" | Miss Loupe bật vào từ trái | câu đoán sai bị bác |
+| 5 | 6,23 | kính lớn bật lên | — | "Let's zoom in!" | vào bí mật |
+| 6 | 7,6 | trong kính, phóng ×1,45 | máy trôi | Fizz xoè hai cánh, số 1, 2 | bí mật 1: đếm cánh ruồi |
+| 7 | 8,74 | trong kính | lia sang Blink (×1,0) | đến lượt Blink | so sánh |
+| 8 | 9,39 | trong kính | rung nhẹ | tấm cánh bật (1, 2), cánh mỏng mở (3, 4) | bí mật 2 |
+| 9 | 11,39 | trong kính, phóng ×1,45 vào mặt Blink | — | Blink vỡ lẽ, chữ BEETLE! | "So I'm a beetle!" |
+| 10 | 13,23 | trong kính | lia về Fizz (×1,25) | Fizz vỗ hai cánh, số 1, 2; Blink ngoài kính cười chỉ sang | điệp khúc 1 |
+| 11 | 15,55 | chụp → sticker → trang sổ | lao xuyên kính, lùi ra | match cut | chuyển cảnh có chuyển động nối |
+| 12 | 16,8 | sổ | — | Blink bay vào, Albie đếm chân | câu cửa miệng có hành động |
+| 13 | 17,77 | sổ | đẩy nhẹ | Blink lao vào trang đúng "go!" | "In you go!" |
+| 14 | 19,0 | lật trang về chiếc lá | đẩy vào Fizz (z 1,94) | Fizz nhấc cánh như tấm cánh, gồng đuôi | mở gag |
+| 15 | 20,08 | trung | rung, FIZZ! | tia "xì" | bất ngờ |
+| 16 | 20,58 | trung, cả ba | lùi ra z 1,64 | Miss Loupe chỉ Fizz, Fizz vỗ hai cánh, số 1, 2 | điệp khúc 2 |
+| 17 | 22,86 | trung | đẩy vào Miss Loupe, máy ngẩng theo Fizz cất cánh | câu hỏi kết | trẻ trả lời to |
+| 18 | 24,05 | trung | về khung đầu | chữ móc trở lại, Fizz đáp | vòng lặp liền |
+
+**Không làm** (lỗi đã gặp ở SHORT-010…015): cận cảnh đứng một khung lâu; một bố cục kính dài không đổi (ở đây kính đổi độ phóng và lia 6 lần trong 9 s); đoạn giải thích chỉ có lời.
+
+## 5. Chuyển động và góc quay
+
+- **Máy:** 3 s đầu đặt thấp (cy 1060) để chữ móc nằm trên trời và mặt dưới chữ; đẩy vào khi Blink bắt chước, lia sang Blink khi giành nhận, lùi ra khi Miss Loupe bật vào, rung ở "Nope!". Gag: đẩy vào Fizz (z 1,94), rung ở tia "xì", lùi ra cho điệp khúc 2 (z 1,64), đẩy vào Miss Loupe ở câu hỏi, ngẩng theo Fizz cất cánh, về đúng máy của khung đầu.
+- **Kính:** r ≈ 310 px, trôi nhẹ; độ phóng / lia ghi vào `loupe(…, { mag, pan })`: ×1,1 → ×1,45 (cánh Fizz) → lia sang Blink ×1,0 → ×1,45 mặt Blink → lia về Fizz ×1,25 (điệp khúc 1).
+- **Nhân vật:** luôn vui (`LOOK.cheer`, nhân vật v2). Miss Loupe đổi biểu cảm theo màu câu (`tune.mode`: điệp khúc phấn khích, câu móc / câu hỏi vui, giải thích giảng giải); "Nope!" cười. Fizz: vỗ cánh đúng chữ "wings" (khép rồi mở) và nhún chào ở "fly" ở cả hai lần điệp khúc. Blink: giơ chân hai lần đúng "Me, me!", xìu sau "Nope!", chỉ sang Fizz ở điệp khúc 1, vỗ tay ở điệp khúc 2.
+- **Chuyển cảnh:** kính bật về phía máy ("zoom": riser + còi); chụp → match cut qua sticker ("chụp" + đàn hạc vuốt); lật trang (giấy + đàn hạc); vòng bay của Fizz nối về khung đầu (vo ve).
+
+## 6. Text và phụ đề
+
+- **Chữ trên hình:** chữ móc WHO'S / THE FLY?! (`hookStack`, tâm y 640, trở lại ở 24,05 s đúng chỗ, đúng cỡ); số đếm 1–4 trong kính và 1, 2 trên cánh Fizz ở điệp khúc 2 (≥ 1,7 s mỗi số); BEETLE! (từ 10,55 s tới cú chụp); sticker "Beetle! wing cases" (2,8 s); FIZZ! (1,96 s). Mọi chữ có viền tối hoặc nền đặc.
+- **Phụ đề:** `cardsOf` ≤ 7 từ, mỗi tấm một câu, chữ hiện theo mốc từ thật; **từ nhấn** (`em`) bằng màu và cỡ (`subtitleEm`); từ khoá của bí mật (`SECRET.kw`): wings, fly, cases, beetle. Tấm 1 từ duy nhất là "Nope!" (thán từ).
+- **Vùng an toàn Shorts:** phụ đề ở `SAFE.subY`, tâm x 500 (tấm hai dòng rộng nhất vẫn dừng trước cột nút phải); `safezone.mjs`: 0 đoạn trong vùng che.
+
+## 7. Voiceover (lời đọc theo phách)
+
+Giữ giọng của từng nhân vật ([`voices.js`](../../_shared/voices.js)). **Không nhân vật nào hát** (QUALITY.md §8.3): mọi câu là giọng TTS gốc; 72 % số từ đọc vào phách của bài (`tune`). **Miss Loupe như SHORT-015** (§9.10): `af_heart`, lời dẫn .765, câu cửa miệng .9, không uốn ngữ điệu, không vang phòng.
+
+| Câu | Ai | Lời | Màu | Phách (`tune.at`, `tune.notes`) | Điệp khúc | Nhấn | Ghi chú |
+|---|---|---|---|---|---|---|---|
+| L01 | Miss Loupe | Which one is a fly? | half-sing | 0,25 s · `5 5 6 5 1'` | | fly | câu đố, nảy lên Rê cao; lời dẫn ngoài hình có chủ ý (cô bật vào ở "Nope!") |
+| L02 | Blink | Me, me! I'm a firefly! | nói (.68) | | | me, firefly | giơ chân hai lần |
+| L03 | Miss Loupe | Nope! | nói (.9, câu cửa miệng) | | | | |
+| L04 | Miss Loupe | Let's zoom in! | half-sing (.9) | `CATCH_TUNE.zoom`, phần B + 3 phách ("in" phách 1 trên Mi thứ) | | zoom | |
+| L05 | Miss Loupe | A fly has two wings. | sing-talk | phần C + 1 phách · `3 5 5 6 5` | | two, wings | số 1, 2 bật ở "two", "wings" |
+| L06 | Miss Loupe | Blink has wing cases on top! | sing-talk | phần D + ½ phách · `5 5 6 5 3 5 1'` | | wing, cases, top | tấm cánh ở "wing cases", cánh mỏng ở "on top" |
+| L07 | Blink | So I'm a beetle! | nói (.7) | | | beetle | vỡ lẽ, tự hào |
+| L11 | Miss Loupe | Count the wings to find the fly! | sing | phần E (phách 1) · `1 2 3 4 5 6 5` chấm dôi | **×1** | count, wings, fly | trumpet chơi giai điệu |
+| L08 | Albie | Six legs? In you go! | nói (câu cửa miệng) | | | legs | giữ file giọng cũ |
+| L12 | Miss Loupe | Count the wings to find the fly! | sing | phần G (phách 1), cùng nốt | **×2** | count, wings, fly | thay "Nice try, Fizz!" |
+| L10 | Miss Loupe | How many wings on a fly? | half-sing (.72) | phần G + 5,5 phách · `5 6 5 6 5 5 2'` | | wings, fly | CTA, dừng trên La → Rê ở khung đầu |
+
+Tốc độ (QUALITY.md §9.7): câu nói ≤ 3,5–4,0 âm tiết/s trên đoạn có tiếng (đo bằng cách của `vocal_qc.py` trước khi dựng: L02 3,9 · L07 3,8 · L10 3,9 · điệp khúc 3,2).
+
+## 8. SFX và nhạc nền
+
+Phác theo cảnh (bảng đủ ở mục H và `SOUND-PLAN.md`): Fizz đáp "thụp + plip", vo ve tới; cọ chân "sột sột"; Blink giành nhận "ta-da" nhỏ lấp lánh; Miss Loupe bật vào "zip" + đáp "boing"; Blink xìu "phù" + trombone "wah-wah"; kính "zoom"; Fizz xoè cánh vo ve (dải cao dưới lời); mỗi số đếm một "ding" cao dần + nốt marimba (chuỗi `count`); tấm cánh "cạch"; cánh mỏng mở "vút" lấp lánh; vỡ lẽ lấp lánh + chữ BEETLE! bật; điệp khúc: lấp lánh mở, Fizz vỗ cánh "phạch" đúng "wings" (chuỗi `flaps1` / `flaps2`), nhún "boing" ở "fly"; chụp → sticker → sổ (tiếng của kênh); Albie đếm (chuỗi `albiecount`); lao vào trang "ực"; lật trang; Fizz gồng "ưm", tia "xì" + tuba "bwomp", Blink khúc khích; câu hỏi: máy đẩy (dải trầm), vo ve vòng bay (dải cao), chữ móc trở lại, Miss Loupe nhảy ra "vút".
+
+## 9. CTA
+
+**"How many wings on a fly?"** (L10, 1,95 s, bắt đầu 22,86 s, trong 4 s cuối): câu hỏi cho trẻ trả lời to ("Two!"), gắn với bí mật (từ khoá wings, fly), Fizz vỗ đúng hai cánh khi hỏi. Không comment / subscribe / like / share.
+
+## 10. Checklist trước khi xuất bản
+
+- [x] `sh films/short-009/build.sh` chạy trọn; `qa.py` không còn CHƯA ĐẠT; mọi CẢNH BÁO đã sửa hoặc ghi lý do (xem báo cáo giao)
+- [x] Checklist thủ công cuối [`QUALITY.md`](../../_shared/QUALITY.md) và §8.5 (báo cáo giao)
+- [ ] Final Audio Checklist (mục F): chủ kênh cần nghe
+- [x] Dữ kiện đúng `FACTS.md`; điệp khúc giữ đúng phạm vi ("most true flies", không nói "con nào hai cánh cũng là ruồi")
+
+## A. Music Direction
+
+- **Phong cách tổng thể:** Funny Educational Song + Bouncy & Catchy: một bài đếm số theo phách lẻ (ska), mỗi cảnh một màu.
+- **Giọng (key):** Rê trưởng · **BPM** theo phần: 120 (móc) · 126 ("Nope!", zoom) · 112 (đếm cánh ruồi) · 116 (tấm cánh; sổ và gag) · 128 (hai lần điệp khúc, câu hỏi kết) · **Điệu riêng của tập** (`SIGNATURE`): `ska` (móc và hai lần điệp khúc, 34 % thời lượng; cảnh đếm cánh ruồi đổi sang nảy `hop` để ska không quá 40 % số cảnh).
+- **Nhạc cụ chính:** kazoo (giọng Fizz), xylophone, vibraphone, đàn hạc + celesta, trumpet (giai điệu điệp khúc), accordion, sáo; marimba đếm số; ukulele, piano chặn phách lẻ; tuba, trombone cho các cú hài.
+- **Cảm xúc âm nhạc theo phần:** mở đầu tò mò, buồn cười (ska + kazoo) · diễn biến vui, rõ, kỳ diệu (đếm cánh, tấm cánh) · cao trào phấn khích (điệp khúc 1, ska 128) · gag buồn cười (đi bộ hài, tuba) · kết đọc theo và mời gọi (điệp khúc 2, phi ngựa + sáo).
+- **Bài hát của tập** (`SONG`): "Sunset Counting Ska", 7 phần (A 0 s · B 3,9 s · C 6,3 s · D 8,72 s · E 13,25 s · F 15,45 s · G 20,4 s). **Motif:** `1:.75 2:.25 3:.75 4:.25 5:.75 6:.25 5:1.5` (= giai điệu điệp khúc: leo từng bậc như đếm 1, 2, 3…; không trùng tập nào). **Điệp khúc:** "Count the wings to find the fly!", ×2 (13,13 s và 20,28 s, lần 2 trong 6 s cuối), trumpet chơi giai điệu dưới câu; `G.theme` dùng đúng các bậc của điệp khúc (kazoo của Fizz nhại lại ở gag).
+
+## B. Music Timeline *(sinh tự động: `SOUND-PLAN.md`)*
+
+Xem [`SOUND-PLAN.md`](SOUND-PLAN.md), mục Music Timeline.
+
+## C. Sing-along Dialogue
+
+Bản phác ở mục 7; bản cuối *(sinh tự động)* trong `SOUND-PLAN.md`. Nhịp đọc theo đồng dao: "COUNT the WINGS to FIND the FLY!" (bốn trọng âm, nhịp chấm dôi), mỗi chữ một bậc đi lên, "fly" ngân chờ câu trả lời; trẻ có thể đếm bằng ngón tay theo nhịp.
+
+## D. AI Music Generation Prompts *(sinh tự động: `SOUND-PLAN.md`)*
+
+Xem `SOUND-PLAN.md`. Chỉ để tham khảo: nhạc trong phim tổng hợp bằng code; không có giọng hát.
+
+## E. Sound Effects Timeline *(sinh tự động: `SOUND-PLAN.md`)*
+
+Xem `SOUND-PLAN.md` (từ `events.json`, 60 sự kiện).
+
+## F. Final Audio Checklist
+
+- [ ] Nhạc có sinh động không? · [ ] Có thay đổi theo cảnh không? · [ ] Lời thoại có giai điệu không?
+- [ ] Có đoạn nhạc dễ nhớ không? · [ ] Lời có rõ, vào phách không? · [ ] Nhạc nền có lấn át giọng không?
+- [ ] SFX có khớp hành động không? · [ ] Âm nhạc có tạo cảm xúc và giữ chân người xem không?
+
+(Chủ kênh nghe và đánh dấu; số đo tương ứng ở báo cáo giao.)
+
+## G. Vocal & Musical QC
+
+- **Trước khi dựng:** từ khó: "firefly" (Blink +8 nửa cung, small.en từng nghe "fireside" khi đọc nhanh), "beetle" (base.en nghe "obedient" ở .68), "wings", "cases" (âm cuối /z/), "fly" cuối câu hỏi. Câu có dấu câu giữa câu: L02 ("Me, me!" ngắt rồi "I'm a firefly!"). Màu từng câu theo nhịp kể chuyện ở mục 7. Đã thử TTS và đo tốc độ, Whisper cho mọi câu mới trước khi viết `timeline.js`.
+- **Sau khi dựng:** [`VOCAL-QC.md`](VOCAL-QC.md) (A–G); kết luận ở báo cáo giao.
+
+## H. Thiết kế âm thanh theo cảnh, 4 lớp
+
+| Cảnh | Năng lượng | Voice (câu · `emo`) | Music | SFX (hành động → tiếng) | Ambient |
+|---|---|---|---|---|---|
+| hook 0–3,9 | high | L01 curious · L02 excited (Blink, uốn ngữ điệu) | ska 120, kazoo | Fizz đáp, vo ve, cọ chân, nhún, ta-da nhỏ, chữ thu | bãi cỏ hoàng hôn (`meadow`) |
+| nope 3,9–6,3 | normal | L03 playful · L04 excited | pop nảy 126, xylophone | Miss Loupe bật vào / đáp, xì hơi, kính giơ, zoom | meadow |
+| count 6,3–8,72 | calm | L05 happy | nảy 112, vibraphone, bongo | Fizz xoè cánh (vo ve dải cao), số đếm 1, 2 | meadow |
+| cases 8,72–13,25 | normal | L06 surprised · L07 proud (Blink) | phiêu lưu 116, đàn hạc | lia, tấm cánh "cạch", cánh mỏng "vút", số 1–4, lấp lánh, BEETLE! | meadow |
+| chorus1 13,25–15,55 | peak | L11 happy (điệp khúc) | ska 128, trumpet | lia về Fizz, Fizz vỗ cánh ×2, nhún, chụp | meadow |
+| album 15,55–19,25 | normal | L08 proud (Albie) | shuffle 116, accordion | sticker, Albie đếm, lao vào trang, lật trang | phòng giấy (`paper_room`) |
+| gag 19,25–20,4 | high | — | đi bộ hài 116, kazoo (nhại chủ đề), piano stride | Fizz nhấc cánh, gồng, "xì", Blink khúc khích | meadow |
+| chorus2 20,4–22,76 | peak | L12 happy (điệp khúc) | ska 128, trumpet (reprise) | Fizz vỗ cánh ×2, nhún | meadow |
+| cta 22,76–25 | normal | L10 happy | phi ngựa 128, sáo | máy đẩy, Fizz cất cánh vo ve, chữ móc trở lại, Miss Loupe nhảy ra | meadow |
+
+"Sợ hãi" không có trong tập; chỗ bất ngờ (tia "xì") là bất ngờ vui. Bảng cuối *(sinh tự động)* trong `SOUND-PLAN.md`.
+
+## Ghi chú sản xuất · Báo cáo giao
+
+**Kết quả (26/11/2026):** [short-009.mp4](short-009.mp4) (1080×1920, 30 fps, 25,0 s, −13,9 LUFS, đỉnh −2,7 dBTP), phụ đề [short-009.srt](short-009.srt), ảnh bìa [poster-shorts-9x16.jpg](poster-shorts-9x16.jpg) và [thumbnail-16x9.jpg](thumbnail-16x9.jpg), [storyboard.jpg](storyboard.jpg), [modelsheet.jpg](modelsheet.jpg) (vẽ lại bằng mã mới, nhân vật v2; `build.sh` vẽ cả hai), [SOUND-PLAN.md](SOUND-PLAN.md), [VOCAL-QC.md](VOCAL-QC.md). Dựng lại bằng `sh films/short-009/build.sh`.
+
+**Ghi chú sản xuất (lượt 11/2026b):**
+- **Giọng:** `voice_regen.py --adopt` trước khi sửa `timeline.js`: 6 câu không đổi giữ file cũ (L01, L03, L04, L05, L06, L08). Tạo mới: L02 (Blink "Me, me! I'm a firefly!", .68), L07 (Blink .7), L10 (câu hỏi kết mới, .72), L11 / L12 (điệp khúc, .765). Bỏ L09 "Nice try, Fizz!" (xoá `voice/L09.wav`). Mọi câu qua cả hai Whisper; `emote.py` uốn ngữ điệu L02, L07 (Blink) và L08 (Albie), cả hai Whisper vẫn nghe đúng. Thử trước khi viết timeline (đo tốc độ đúng cách của `vocal_qc.py`): điệp khúc "Two wings, a fly! Wing cases, a beetle!" 3,3–3,6 s (bỏ); Blink "Me! I'm a firefly!" ở .7–.75 bị small.en nghe "To me, I'm a firefly", "It's me!" ở .7–.72 bị nghe "If it's me" → "Me, me!" ở .68 qua cả hai; "So I'm a beetle!" ở .68 bị base.en nghe "obedient" → .7.
+- **Hình:** nhân vật v1 → v2, mặt luôn vui. Chữ móc ở giữa phía trên (`hookStack`, tâm y 640), máy 3 s đầu đặt thấp (cy 1060). Số đếm bật đúng chữ (mốc từ thật của câu). Điệp khúc 1 lúc đầu cho kính lùi ra thấy cả hai (×0,78): Fizz và Blink quá nhỏ, sáu số chen nhau, số "1" của Fizz bị mép kính cắt → kính lia về Fizz (×1,25), Blink ngoài kính chỉ sang, chỉ còn số của Fizz. Gag: máy lùi ra rất ít ở điệp khúc 2 (z 1,64) để nhân vật đủ to ở cỡ điện thoại. Sticker trên sổ "wing cases on top" → "wing cases" (cảnh sổ ngắn hơn, chữ phải đứng đủ lâu để đọc).
+- **Lần dựng 1 (89 đạt · 4 cảnh báo):** ska ở 4/9 cảnh (> 40 %) → cảnh đếm cánh ruồi đổi sang nảy `hop` + bongo (ska còn 34 % thời lượng); cảnh gag trùng công thức "bí mật 3 · ong không nói được" của SHORT-001 (stride + kazoo + pizzicato + bộ gõ hài) → đệm piano stride; phụ đề câu Blink trễ 0,75 s (chữ móc che tới 2,65 s mà câu bắt đầu 1,9 s) → chữ móc rời đi 2,05–2,35 s, câu Blink bắt đầu 2,35 s, mọi mốc sau dời theo (phần B đổi vòng hợp âm "G Em" để "in" của "Let's zoom in!" rơi phách 1 trên Mi thứ); L07 → L11 đúng 200 ms → điệp khúc 1 vào muộn hơn (240 ms).
+- **Lần dựng 2 (90 đạt · 3 cảnh báo):** nhịp hook (`BEATS`) kết thúc 2,9 s nên phụ đề câu Blink tính là "trong lúc chữ móc trên hình" → hook kết thúc 2,65 s (chữ móc đã đi), câu giành nhận thuộc nhịp setup; duck dưới câu nói 7,0 dB (các câu nói nằm sát câu theo phách, khoảng trống kề bên 0,2 s) → nhạc dải giọng lùi sâu hơn riêng dưới câu nói (độ sâu .66 → .88; `LEVEL` dưới câu bị bước lấp lỗ im bù mất một nửa, như SHORT-008) → 8,1 dB, nhạc đệm dưới lời vẫn 7,3 dB; tiếng Miss Loupe nhảy ra sớm 0,2 s so với đoạn chuyển động mạnh nhất → dời 0,15 s.
+- **Lần dựng cuối (`build.sh` chạy trọn): 93 đạt · 0 cảnh báo · 0 chưa đạt.**
+
+### Bảng `qa.py` (`out/qa.json`, lần chạy `build.sh` cuối)
+
+**93 đạt · 0 cảnh báo · 0 chưa đạt.**
+
+| Nhóm | Đạt | Số đo chính |
+|---|---|---|
+| 1 Hook | 7/7 | lời đầu 0,13 s; chuyển động giây đầu 3,78, 1–2,5 s 3,30 |
+| 2 Giữ chân | 7/7 | không khoảng chết; tốc độ lời 2,16 từ/s (54 từ) |
+| 3 Nội dung | 1/1 | người nói có trên hình (L01 ngoài hình có chủ ý: Miss Loupe bật vào ở "Nope!") |
+| 4 Âm thanh | 17/17 | −13,9 LUFS, đỉnh −2,7 dBTP; lời rõ thấp nhất 14,9 dB (L08); nhạc đệm dưới lời 7,3 dB, 3,4 nốt đệm / giây lời; chủ đề của tập 1 lần (kazoo của Fizz ở gag); 0 giây lỗ im |
+| Sound Design Plan | 12/12 | 5 phong cách, 5 mức BPM 112–128 (chênh 16), ska 34 % thời lượng, không trùng cảnh nhạc của Short khác |
+| 5 Hình ảnh | 7/7 | 1080×1920, 30 fps; mặt vui mọi khung; phụ đề không che mặt; vùng giao diện 0 đoạn |
+| 6 Xem lại | 4/4 | câu hỏi kết; chữ móc trở lại; vòng lặp liền |
+| 7 Giọng | 3/3 | |
+| 8a Chuẩn mới · Hình | 6/6 | 18 cú `SHOTS`, khoảng dài nhất 2,3 s; nhịp đổi hình đo được dài nhất 1,2 s, 18/18 cú đo thấy |
+| 8b Chuẩn mới · Chữ và lời | 5/5 | phụ đề ≤ 7 từ, từ nhấn; CTA "How many wings on a fly?" 1,95 s trong 4 s cuối |
+| 8c Chuẩn mới · Bài hát | 5/5 | không ai hát; 72 % số từ vào phách; Miss Loupe 204 Hz (+0,1 nửa cung so với SHORT-015), dải ngữ điệu 7,9; điệp khúc ×2 (13,1 s, 20,3 s); motif 2 lần |
+| 8d Chuẩn mới · Âm thanh | 2/2 | duck 8,1 dB dưới câu nói, 7,3 dB dưới câu theo phách; SFX không lặp máy móc |
+| 9 Vocal QC | 12/12 | 0 LỖI · 0 CẦN NGHE |
+| 10 Âm thanh theo cảnh | 5/5 | LRA 4,4 LU; cao trào – cảnh êm +4,2 LU (−12,4 / −16,6 LUFS); 100 % điểm chuyển động mạnh có tiếng; nền ở mọi cảnh; khoảng nghỉ giữa các câu đủ |
+
+Không còn CẢNH BÁO nào cần ghi lý do.
+
+### VOCAL-QC.md (mục A và G)
+
+- **A. Bảng lỗi:** 11 câu · 0 lỗi đã xác nhận · 0 chỗ cần nghe.
+- **G. Final Quality Checklist:** 12/12 tiêu chí đo được ĐẠT. Phần chỉ nghe được (giai điệu tự nhiên, giọng không robot, giọng nghe như chính nhân vật, phụ đề khớp lời khi nghe): **chủ kênh cần nghe**; tôi không nghe được bằng tai, chỉ có số đo. Nên nghe kỹ: Blink nay chậm hơn (.68 / .7) và có uốn ngữ điệu theo cảm xúc; Albie "Six legs? In you go!" giữ file giọng cũ nhưng nay được uốn ngữ điệu.
+
+### Thiết kế âm thanh theo cảnh (4 lớp) · LRA
+
+Bảng 4 lớp *(sinh tự động)*: [`SOUND-PLAN.md`](SOUND-PLAN.md), mục "Thiết kế âm thanh theo cảnh (4 lớp)" (phác ở mục H trên). LRA 4,4 LU; cao trào (điệp khúc 1, 2) − cảnh êm (đếm cánh ruồi) +4,2 LU; 100 % điểm chuyển động mạnh có tiếng (±0,2 s); nền `meadow` / `paper_room` ở mọi cảnh. `speech_guard` không phải hạ câu nào.
+
+### Checklist thủ công (`_shared/QUALITY.md` cuối file, §8.5, §9.5, §10)
+
+Đã kiểm bằng khung tĩnh và số đo; mục ghi *(chủ kênh)* cần nghe / xem trước khi đăng.
+- [x] 0–1 s gây chú ý (Fizz đáp, chữ móc nảy) · 1–2 s Blink bắt chước · 2–3 s câu đoán sai "Me, me! I'm a firefly!"
+- [x] Mỗi 3–5 s có chuyện mới (18 cú, khoảng dài nhất 2,3 s)
+- [x] Gag: Fizz bắt chước, tia "xì" (đạo cụ có từ khung 0); nhân vật đúng tính cách
+- [x] Nội dung đúng `FACTS.md` (thêm §6 cho điệp khúc, giữ "most true flies"), hợp 4–8 tuổi, không đáng sợ
+- [x] Thông điệp thấy được: đếm cánh (2 so với 4)
+- [x] Biểu cảm đọc được ở cỡ điện thoại; không che, không cắt mép (`safezone.mjs`: 0 đoạn trong vùng che)
+- [ ] *(chủ kênh)* Xem lướt cả phim: mọi mặt vui; nhạc tươi từ đầu đến cuối
+- [ ] *(chủ kênh)* Nhạc đổi theo cảnh, điệu ska nghe ra ngay, không giống tập trước; dưới lời vẫn có đệm
+- [x] Kết có điểm nhấn và nối về đầu (Fizz bay một vòng, đáp về khung đầu)
+- [x] Không kêu gọi bình luận / đăng ký; câu hỏi kết là câu trẻ trả lời to ("Two!")
+- [x] Tựa móc nảy ở khung đầu có tiếng; chuyển cảnh kính → sổ có chụp + match cut; chữ móc trở lại
+- [x] Khoảnh khắc bí mật to (kính r ≈ 310 px), bí mật xảy ra thành chuyển động; "Six legs? In you go!" có hành động; cảnh sổ 3,7 s
+- [ ] *(chủ kênh, §8.5)* Nghe lại: lời đọc vào phách; điệp khúc trẻ đọc theo được ở lần nghe thứ hai; giọng Miss Loupe như SHORT-015 (số đo: 204 Hz, dải 7,9 nửa cung)
+- [x] *(§8.5)* Chữ móc to, giữa phía trên; CTA cụ thể, không gián đoạn câu chuyện; không kiến thức nào bị đổi để vào nhịp
+- [ ] *(chủ kênh, §10)* Cảnh êm và cao trào nghe khác nhau; nền đúng bối cảnh; mỗi hành động có tiếng đúng lúc (số đo: 100 %)
+- [ ] *(chủ kênh)* Final Audio Checklist (mục F)
+- **Cần chủ kênh quyết:** bản cũ dùng nhân vật v1 và có câu "Nice try, Fizz!"; bản này là v2, câu đó thay bằng điệp khúc lần 2.

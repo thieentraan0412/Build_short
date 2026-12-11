@@ -1,0 +1,105 @@
+[
+ {
+  "id": "L01",
+  "text": "Could you sleep in a pile of friends?",
+  "voice": "af_heart",
+  "speed": 0.765,
+  "kw": [
+   "sleep",
+   "pile",
+   "friends"
+  ]
+ },
+ {
+  "id": "L02",
+  "text": "Let's zoom in!",
+  "voice": "af_heart",
+  "speed": 0.9,
+  "kw": [
+   "zoom"
+  ]
+ },
+ {
+  "id": "L03",
+  "text": "Some ladybugs nap in a big pile!",
+  "voice": "af_heart",
+  "speed": 0.765,
+  "kw": [
+   "ladybugs",
+   "nap",
+   "pile"
+  ]
+ },
+ {
+  "id": "L04",
+  "text": "Together, they keep safe from the cold!",
+  "voice": "af_heart",
+  "speed": 0.765,
+  "kw": [
+   "together",
+   "safe",
+   "cold"
+  ]
+ },
+ {
+  "id": "L05",
+  "text": "Pile up! Nap all winter!",
+  "voice": "af_heart",
+  "speed": 0.765,
+  "kw": [
+   "pile",
+   "nap",
+   "winter"
+  ]
+ },
+ {
+  "id": "L06",
+  "text": "Forty-one! Forty-two! And...",
+  "voice": "bf_isabella",
+  "speed": 0.72,
+  "pitch": 3.5,
+  "asr": "Forty-one... forty-two... and...",
+  "kw": [
+   "forty-two"
+  ],
+  "emo": "calm",
+  "emo_k": 0.9,
+  "home": 60
+ },
+ {
+  "id": "L07",
+  "text": "Pile up! Nap all winter!",
+  "voice": "af_heart",
+  "speed": 0.765,
+  "kw": [
+   "pile",
+   "nap",
+   "winter"
+  ]
+ },
+ {
+  "id": "L08",
+  "text": "Can you count this pile?",
+  "voice": "af_heart",
+  "speed": 0.765,
+  "asr": "Can YOU count this pile?",
+  "kw": [
+   "you",
+   "count",
+   "pile"
+  ]
+ },
+ {
+  "id": "L09",
+  "text": "One, two, three...",
+  "voice": "bf_isabella",
+  "speed": 0.72,
+  "pitch": 3.5,
+  "kw": [
+   "one"
+  ],
+  "emo": "startled",
+  "emo_k": 0.9,
+  "home": 60
+ }
+]

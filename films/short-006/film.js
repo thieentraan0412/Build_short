@@ -1,21 +1,35 @@
 // SHORT-006 · Ants Run a Tiny Cow Farm?! — mọi khung hình là hàm thuần của t. Phim phát vòng lặp: khung cuối mở về khung đầu.
 // Tập đầu tiên theo lượt nâng cấp 11/2026 (PHAN-TICH-SHORTS/KE-HOACH-NANG-CAP.md): kính lớn, câu cửa miệng có hành động,
 // người nói có trên hình, phụ đề ở vùng an toàn (SAFE.subY).
+// (23/11/2026, chuẩn 11/2026b theo SHORT-016, QUALITY.md §8) nhân vật v2 + mặt luôn vui; chữ móc ở giữa phía trên (hookStack), mặt Crumb
+// đứng dưới chữ; kính lớn ghi độ phóng / lia trong kính (loupe … { mag, pan }); điệp khúc 1 trong kính: hai cú gõ đúng "Tap, tap!" làm
+// giọt ngọt "POP!" (kính lùi ra thấy cả râu lẫn đuôi rệp); điệp khúc 2 trên chiếc lá: Crumb gõ chú rệp lần nữa, đốm bò hiện lại, Miss Loupe
+// vỗ tay theo; câu hỏi kết: máy lia trái, đẩy vào Miss Loupe.
+import { LOOK } from '/_shared/characters/look.js';
 import { C, REC, circle, ell, rrect, ground, popText, subFont, clamp, lerp, seg, back, eo, TAU } from '/_shared/kit.js';
 import { drawChar } from '/_shared/characters/stage.js';
 import { BY } from '/_shared/characters/cast/index.js';
 import { star } from '/_shared/characters/face.js';
-import { makeTalk, blinkAt, ex, rigPt, look, toScreen, loupe, zoomIn, ARM, albieAt, badge, shadow, subtitle, LENS_UP, hookTitle, stickerMatchCut, snapFlash, SAFE } from '/_shared/episode.js';
+import { makeTalk, blinkAt, ex, rigPt, look, toScreen, loupe, zoomIn, ARM, albieAt, badge, shadow, subtitle, LENS_UP, hookTitle, hookStack, stickerMatchCut, snapFlash, SAFE } from '/_shared/episode.js';
 import { sky, bush, leaf, leafY, aphid, aphidRear, dropTear, dropBall, heart, tapLines, ripples } from './props.js';
 import { LINES, CARDS, DUR, HIT } from './timeline.js';
 import { track, ss, ei } from '/core/lib.js';
+LOOK.v = 2;
+LOOK.cheer = true;   // (11/2026) mặt nhân vật luôn vui tươi (QUALITY.md §5, stage.js cheerExpr)
 
 const K = keys => track(keys);
 const T = makeTalk(LINES);
 export const setEnv = T.setEnv;
 const talkAt = T.talkAt;
+const line = id => LINES.find(l => l.id === id);
 const pulse = (t, list, a = .12, b = .1) => list.reduce((s, h) => s + Math.sin(Math.PI * seg(t, h - a, h + b)), 0);   // 0→1→0 quanh mỗi mốc
 const arc = (a, b, u, h) => [lerp(a[0], b[0], u), lerp(a[1], b[1], u) - h * 4 * u * (1 - u)];                   // đường bay parabol
+const decay = (t, list, k = 6) => list.reduce((s, h) => s + (t >= h ? Math.exp(-(t - h) * k) : 0), 0);
+// (19/11/2026) không ai hát: màu biểu cảm của Miss Loupe lấy từ tune.mode của câu nói theo phách
+const lineAt = t => LINES.find(l => t >= l.t && t < l.t + l.dur + .1);
+const singExpr = t => { const l = lineAt(t); if (!l || l.who !== 'loupe') return null; const m = (l.tune || {}).mode || 'speak'; return m === 'sing' ? 'excited' : m === 'half-sing' ? 'happy' : m === 'sing-talk' ? 'explaining' : null; };
+const L9 = line('L09'), L8 = line('L08');
+const CH2 = t => ss(seg(t, L9.t - .2, L9.t + .4)) * (1 - ss(seg(t, L8.t - .3, L8.t + .2)));   // điệp khúc 2 (0→1→0)
 
 /* ---------- Crumb: kiến con hổ phách. lean: nghiêng cả người về trước (gõ râu lên trán rệp) ---------- */
 const FEET = [[-.4, 0, .3], [-.48, 0, -.1], [.4, 0, .3], [.48, 0, -.1]];
@@ -42,7 +56,7 @@ const dropOnCrumb = (x, y, k, yaw, lean, lift, hug) => {
   return [lerp(top[0], chest[0], hug), lerp(top[1], chest[1], hug)];
 };
 
-/* ================= CHIẾC LÁ: móc → kính lớn → "bò tí hon" → nhịp "ồ" (một cảnh liền) =================
+/* ================= CHIẾC LÁ: móc → kính lớn → điệp khúc 1 → nhịp "ồ" (một cảnh liền) =================
    Crumb (trái) quay sang phải; chú rệp to quay mặt về phía Crumb (dir −1), đuôi bên phải: giọt ngọt phồng ở đó, không bị Crumb che.
    Miss Loupe đứng bên trái, mặt xa cột nút của Shorts. */
 const CY = 1.0;
@@ -54,11 +68,13 @@ const LS = { x: 225, r: 100 };                                    // chỗ Miss 
 const lsLens = () => [LS.x, leafY(LS.x) - LENS_UP * LS.r];
 export const BASE = { cx: 560, cy: 951, z: 1.25 };
 function stemCam(t) {
-  const [cx, cy, z] = K([[-1, [585, 951, 1.19]], [HIT.crash[0], [585, 951, 1.19]], [HIT.crash[1], [590, 945, 1.31]], [HIT.catch0 - .1, [588, 947, 1.29]], [HIT.catch0 + .12, [580, 930, 1.4]], [HIT.hug0[1] + .1, [585, 942, 1.31]], [2.6, [585, 948, 1.28]], [HIT.lensIn[0], [560, 951, 1.25]],
+  // (11/2026b) 3 s đầu: chữ móc ở trời (y ≈ 480–925), mặt Crumb dưới chữ; Crumb quay ra "My pet does!" thì máy đẩy nhẹ vào Crumb
+  const [cx, cy, z] = K([[-1, [585, 951, 1.19]], [HIT.crash[0], [585, 951, 1.19]], [HIT.crash[1], [590, 945, 1.31]], [HIT.catch0 - .1, [588, 947, 1.29]], [HIT.catch0 + .12, [580, 930, 1.4]],
+    [HIT.hug0[1] + .1, [585, 942, 1.31]], [HIT.turn0, [560, 948, 1.32]], [line('L02').t + .8, [540, 952, 1.36]], [HIT.lensIn[0] + .2, [560, 951, 1.25]],
     [HIT.zoom[0], [560, 951, 1.25]], [HIT.snap, [575, 945, 1.32]], [HIT.snap + 1, [575, 945, 1.32]]])(t);
   return { cx, cy, z };
 }
-const TAPS = [HIT.tap0, ...HIT.taps];
+const TAPS = [HIT.tap0, ...HIT.taps, ...HIT.chTaps];
 // Crumb trong cảnh chính
 function crumbState(t) {
   const s = { x: CR.x, yaw: CY, reach: .55, lean: 0, hop: 0, q: 0, arms: ARMS.rest, hug: 1, E: null };
@@ -73,7 +89,7 @@ function crumbState(t) {
     s.hug = t < HIT.merge ? 0 : hugK; s.arms = t < HIT.hug2[0] ? mixArms(ARMS.rest, ARMS.up, upK) : mixArms(ARMS.up, ARMS.hug, hugK);
   }
   s.hop = .3 * Math.sin(Math.PI * seg(t, HIT.catch0 - .1, HIT.catch0 + .3)) + .12 * Math.abs(Math.sin((t - HIT.hug0[0]) * 9)) * (t > HIT.hug0[0] && t < HIT.turn0 ? 1 : 0) + .14 * Math.sin(Math.PI * seg(t, HIT.merge - .1, HIT.merge + .25))
-    + .1 * Math.sin(Math.PI * seg(t, HIT.aww[0], HIT.aww[0] + .3));
+    + .1 * Math.sin(Math.PI * seg(t, HIT.aww[0], HIT.aww[0] + .3)) + .12 * Math.sin(Math.PI * seg(t, line('L02').t + .05, line('L02').t + .4));
   const toCam = ss(seg(t, HIT.turn0, HIT.turn0 + .3)) * (1 - ss(seg(t, HIT.turnBack, HIT.turnBack + .3)));
   s.yaw = lerp(CY, .22, toCam) + (t > HIT.hug0[0] && t < HIT.turn0 ? .3 * Math.sin((t - HIT.hug0[0]) * 9) * (1 - seg(t, HIT.hug0[0], HIT.turn0)) : 0);
   if (t < .35) s.E = crumbE('happy', t, { look: [.8, -.3] });
@@ -81,7 +97,8 @@ function crumbState(t) {
   else if (t < HIT.turn0) s.E = crumbE('excited', t, { look: [.3, -.5] });
   else if (t < HIT.turnBack) s.E = crumbE('excited', t, { look: [0, 0] });
   else if (t < HIT.gulp[1] + .1) s.E = crumbE('happy', t, { closed: 1, mouth: 'o' });
-  else if (t < HIT.pop - .1) s.E = crumbE('curious', t, { look: [.75, -.1] });
+  else if (t < HIT.chTaps[0] - .2) s.E = crumbE('curious', t, { look: [.75, -.1] });
+  else if (t < HIT.pop - .1) s.E = crumbE('excited', t, { look: [.8, -.2] });
   else if (t < HIT.merge + .3) s.E = crumbE('surprised', t, { look: [.7, -.8] });
   else if (t < HIT.aww[0]) s.E = crumbE('laugh', t, { look: [.6, -.1] });
   else if (t < HIT.aww[1] + .2) s.E = crumbE('happy', t, { closed: 1 });
@@ -101,24 +118,31 @@ function crumbDrop(t, cs) {
     return { x: lerp(hold[0], mouth[0], g), y: lerp(hold[1], mouth[1], g), r: 34 * (1 - g), sq: .3 * Math.sin(Math.PI * seg(t, HIT.catch0, HIT.catch0 + .2)), rot: 0 };
   }
   if (t < HIT.pop) return null;
-  if (t < HIT.merge) {                                            // giọt thứ hai: "pop!" ở đuôi, bay vòng qua lưng rệp
+  if (t < HIT.merge) {                                            // giọt thứ hai: "POP!" ở đuôi, bay vòng qua lưng rệp
     const u = seg(t, HIT.pop, HIT.merge), p = arc([REAR[0] + 8, REAR[1] - 6], hold, u, 300);
     return { x: p[0], y: p[1], r: 40, sq: -.25 * Math.sin(Math.PI * u), rot: -u * 3 };
   }
   return { x: hold[0], y: hold[1], r: 40, sq: .3 * Math.sin(Math.PI * seg(t, HIT.merge, HIT.merge + .2)), rot: 0 };
 }
+const COWS1 = t => ss(seg(t, HIT.cow[0], HIT.cow[1])) * (1 - ss(seg(t, HIT.cowOff[0], HIT.cowOff[1])));
+const COWS2 = t => ss(seg(t, HIT.cow2[0], HIT.cow2[1])) * (1 - ss(seg(t, HIT.cow2Off[0], HIT.cow2Off[1])));
 function aphidState(t, gag = false) {
-  const tap = Math.min(1, pulse(t, gag ? [] : TAPS, .08, .2)), gig = gag ? 0 : Math.sin(Math.PI * seg(t, HIT.giggle[0], HIT.giggle[1])) * Math.abs(Math.sin(t * 22));
-  let eye = blinkAt(t, .2) ? 'happy' : 'open', look = [.5, -.6];
   if (gag) {
+    // gag: giọt ngọt nảy trúng lưng và về lưng; điệp khúc 2: râu Crumb gõ (mắt cười, nhún), khúc khích, đốm bò
     const hitB = Math.sin(Math.PI * seg(t, HIT.bounce[0] - .02, HIT.bounce[0] + .3)), home = Math.sin(Math.PI * seg(t, HIT.home - .02, HIT.home + .3));
+    const tap = Math.min(1, pulse(t, HIT.ch2Taps, .08, .2)), gig = Math.sin(Math.PI * seg(t, HIT.ch2Taps[1] + .25, HIT.ch2Taps[1] + 1.0)) * Math.abs(Math.sin(t * 22));
+    const cow = COWS2(t);
+    let eye = blinkAt(t, .2) ? 'happy' : 'open', look = [.5, -.6];
     if (hitB > .05 || home > .05) eye = 'wide';
-    else if (t > HIT.home + .3) { eye = blinkAt(t, .2) ? 'happy' : 'open'; look = [.2, -.9]; }
-    return { sq: .9 * hitB + .5 * home, eye, look, cow: 0 };
+    else if (tap > .2 || gig > .1 || cow > .3) eye = 'happy';
+    else if (t > HIT.home + .3) look = [.2, -.9];
+    return { sq: .9 * hitB + .5 * home + .7 * tap + .35 * gig, eye, look, cow };
   }
-  const cow = ss(seg(t, HIT.cow[0], HIT.cow[1])) * (1 - ss(seg(t, HIT.cowOff[0], HIT.cowOff[1])));
+  const tap = Math.min(1, pulse(t, TAPS, .08, .2)), gig = Math.sin(Math.PI * seg(t, HIT.giggle[0], HIT.giggle[1])) * Math.abs(Math.sin(t * 22));
+  let eye = blinkAt(t, .2) ? 'happy' : 'open', look = [.5, -.6];
+  const cow = COWS1(t);
   if (tap > .2 || gig > .1) eye = 'happy';
-  if (t > HIT.swell[0] && t < HIT.pop) look = [-.95, .1];
+  if (t > HIT.swell[0] && t < HIT.pop && tap < .2) look = [-.95, .1];
   if (t > HIT.pop - .05 && t < HIT.pop + .35) eye = 'wide';
   if (cow > .3) eye = 'happy';
   if (t > HIT.wink[0] && t < HIT.wink[1]) eye = 'wink';
@@ -131,10 +155,10 @@ function stemWorld(c, t, o = {}) {
   const gag = !!o.gag, as = aphidState(t, gag);
   shadow(c, APH.x, aphY() + 2, 210, .16);
   aphid(c, APH.x, aphY(), APH.s, { dir: -1, sq: as.sq, eye: as.eye, look: as.look, cow: as.cow, bob: Math.abs(Math.sin(t * 1.8)) * 3 + 14 * as.cow * Math.abs(Math.sin(t * 5)) });
-  if (!gag) {                                                     // giọt ngọt thứ hai phồng dần ở đuôi rệp
-    const sw = seg(t, HIT.swell[0], HIT.swell[1]);
+  if (!gag) {                                                     // giọt ngọt thứ hai phồng dần ở đuôi rệp (nhanh hơn ở hai cú gõ của điệp khúc)
+    const sw = seg(t, HIT.swell[0], HIT.swell[1]), kick = .12 * pulse(t, HIT.chTaps, .05, .25);
     if (sw > 0 && t < HIT.pop) {
-      const r = 44 * (.18 + .82 * sw) * (1 + .07 * Math.sin(t * 18)), gx = REAR[0] + 10 * sw, gy = REAR[1] + 8;
+      const r = 44 * (.18 + .82 * Math.pow(sw, 1.4)) * (1 + .07 * Math.sin(t * 18) + kick), gx = REAR[0] + 10 * sw, gy = REAR[1] + 8;
       for (let i = 0; i < 2; i++) { const q = (t * 1.6 + i * .5) % 1; c.strokeStyle = `rgba(255,227,77,${.8 * (1 - q) * Math.min(1, sw * 3)})`; c.lineWidth = 8 * (1 - q) + 2; c.beginPath(); c.arc(gx, gy, r + 14 + 60 * q, 0, TAU); c.stroke(); }
       dropTear(c, gx, gy, r);
     }
@@ -144,9 +168,9 @@ function stemWorld(c, t, o = {}) {
   const cs = o.cs || crumbState(t), cy = leafY(cs.x);
   shadow(c, cs.x + 20, cy + 2, 120, .18);
   crumbAt(c, cs.x, cy, CR.k, { ...cs, ph: t * 2.4 });
-  if (gag) return;
-  const d = crumbDrop(t, cs); if (d) dropBall(c, d.x, d.y, d.r, d.sq, d.rot);
   const tp = crumbTip(cs.x, cy, CR.k, cs.yaw, cs.reach, cs.hop, cs.lean);
+  if (gag) { HIT.ch2Taps.forEach(h => tapLines(c, tp[0] + 4, tp[1] + 8, seg(t, h, h + .35), C.cream, 22)); return; }
+  const d = crumbDrop(t, cs); if (d) dropBall(c, d.x, d.y, d.r, d.sq, d.rot);
   TAPS.forEach(h => tapLines(c, tp[0] + 4, tp[1] + 8, seg(t, h, h + .35), C.cream, 22));
   // nhịp "ồ": lấp lánh quanh giọt ngọt; tim nhỏ khi rệp nháy mắt
   for (let i = 0; i < 5; i++) { const q = seg(t, HIT.aww[0] + i * .06, HIT.aww[0] + i * .06 + .7); if (q <= 0 || q >= 1 || !d) continue; const a = i * TAU / 5 + .4; star(c, d.x + Math.cos(a) * 70 * eo(q), d.y - 20 + Math.sin(a) * 60 * eo(q), 12 * (1 - q), C.lemon); }
@@ -163,33 +187,36 @@ function lensState(t) {
 }
 // phóng trong kính: điểm cảnh ở tâm kính và độ phóng, đi theo nhịp của bí mật
 function lensFocus(t) {
-  // tap: râu Crumb, trán và mắt rệp · swell: đuôi rệp, giọt ngọt to · pop: theo giọt bay qua lưng rệp · cow: cả chú rệp · "ồ": Crumb ôm giọt
-  const [x, y, mag] = K([[HIT.zoom[0], [500, 1020, 1.0]], [HIT.zoom[1], [480, 1015, 1.28]], [HIT.taps[1] + .35, [490, 1015, 1.3]], [HIT.swell[0] + .5, [REAR[0] + 5, REAR[1] - 10, 1.8]],
-    [HIT.pop, [REAR[0] - 5, REAR[1] - 20, 1.9]], [HIT.merge, [470, 990, 1.2]], [HIT.pull[1], [620, 1060, .98]], [HIT.cowOff[0], [625, 1060, 1.0]],
-    [HIT.aww[0], [420, 1010, 1.4]], [HIT.snap, [480, 1020, 1.3]]])(t);
+  // gõ: râu Crumb, trán và mắt rệp · phồng: đuôi rệp, giọt ngọt to · hết câu giải thích: lùi ra thấy cả râu lẫn đuôi (hai cú gõ của điệp
+  // khúc, POP!, giọt bay vào tay Crumb đều trong kính) · "tiny cows": phóng nhẹ vào chú rệp · "ồ": Crumb ôm giọt
+  const [x, y, mag] = K([[HIT.zoom[0], [500, 1020, 1.0]], [HIT.zoom[1], [480, 1015, 1.28]], [HIT.taps[0] - .2, [485, 1015, 1.32]], [HIT.taps[1] + .35, [495, 1012, 1.38]],
+    [HIT.swell[0] + .5, [REAR[0] + 5, REAR[1] - 10, 1.8]], [HIT.wide, [REAR[0] - 5, REAR[1] - 15, 1.85]], [HIT.wide + .5, [615, 1040, .92]], [HIT.cow[0], [615, 1040, .92]],
+    [HIT.cow[0] + .45, [630, 1050, 1.02]], [HIT.aww[0] - .1, [630, 1050, 1.02]], [HIT.aww[0] + .25, [420, 1010, 1.4]], [HIT.snap, [480, 1020, 1.3]]])(t);
   return { x, y, mag };
 }
 function loupeStem(c, t) {
   if (t < HIT.lensIn[0]) return;
   const L = lensState(t), cam = stemCam(t), talk = talkAt(t);
-  const name = t < HIT.zoom[0] ? (t < HIT.lensIn[1] + .1 ? 'excited' : 'happy') : t > HIT.pop - .05 && t < HIT.pop + .5 ? 'surprised' : talk ? 'explaining' : t < HIT.aww[0] && t > HIT.pop ? 'laugh' : 'happy';
-  const F = lensFocus(t), fs = toScreen(cam, F.x, F.y);
+  const name = t < HIT.zoom[0] ? (t < HIT.lensIn[1] + .1 ? 'excited' : talk ? (singExpr(t) || 'happy') : 'happy') : t > HIT.pop - .05 && t < HIT.pop + .5 ? 'surprised' : talk ? (singExpr(t) || 'explaining') : t < HIT.aww[0] && t > HIT.pop ? 'laugh' : 'happy';
+  const F = lensFocus(t), fs = toScreen(cam, F.x, F.y), mag = lerp(1, F.mag, L.m);
   loupe(c, L.x, L.y, L.r, {
     E: ex(BY.loupe, name, { talk, look: L.big > .5 ? [.15, .35] : [.75, .1], blink: talk ? 0 : blinkAt(t) }),
     rot: lerp(-.1, -.05, L.big), pose: L.big > .5 ? ARM.peer : t < HIT.zoom[0] && t > HIT.lensIn[1] ? ARM.point : ARM.up,
-    inside: L.m > .01 ? zoomIn(L.x, L.y, lerp(1, F.mag, L.m), lerp(L.x, fs[0], L.m), lerp(L.y, fs[1], L.m), () => look(c, cam, () => stemWorld(c, t))) : null,
+    mag: +mag.toFixed(3), pan: +lerp(L.x, fs[0], L.m).toFixed(1),                       // (11/2026b) độ phóng và lia trong kính, cho qa_musical.py
+    inside: L.m > .01 ? zoomIn(L.x, L.y, mag, lerp(L.x, fs[0], L.m), lerp(L.y, fs[1], L.m), () => look(c, cam, () => stemWorld(c, t))) : null,
   });
 }
-const TITLE = [{ text: 'SWEET', y: 272, px: 200, fill: C.berry, shadow: C.cream, t0: HIT.words[0] }, { text: 'PET?!', y: 480, px: 210, fill: C.grape, shadow: C.cream, t0: HIT.words[1] }];
+const HOOK = hookStack([{ text: 'SWEET', px: 200, fill: C.berry, shadow: C.cream, t0: HIT.words[0] }, { text: 'PET?!', px: 210, fill: C.grape, shadow: C.cream, t0: HIT.words[1] }], 'mid');
+const TITLE = HOOK.lines;
 function sStem(c, t, o = {}) {
   look(c, stemCam(t), () => stemWorld(c, t));
   if (!o.noLup) loupeStem(c, t);
   // tựa móc dùng chung (hookTitle): hiện đủ ở khung 0, từng dòng nảy có tiếng; thu nhỏ biến mất trước khi Miss Loupe vào
   const wob = [HIT.catch0, HIT.hug0[0]].reduce((a, h) => a + (t > h ? Math.sin((t - h) * 16) * Math.exp(-(t - h) * 5) * .07 : 0), 0);
-  hookTitle(c, TITLE, t, { gone: ss(seg(t, 2.6, 2.95)), cy: 360, wob });
-  // chữ hành động (ngoài kính, để readcheck đo được)
-  if (t > HIT.pop - .02 && t < HIT.pop + 1.9) popText(c, 'POP!', 250, 280, 150, C.lemon, C.grape, t, HIT.pop, { step: .03, sh: 10 });
-  if (t > HIT.clonk - .02 && t < HIT.clonk + 1.95) {
+  if (!o.noTitle && t < HIT.titleOut[1] + .05) hookTitle(c, HOOK.lines, t, { gone: ss(seg(t, HIT.titleOut[0], HIT.titleOut[1])), cy: HOOK.cy, wob });
+  // chữ hành động (ngoài kính, để readcheck đo được): POP! ở cú bật, CLONK! khi đốm bò và chuông hiện ra
+  if (t > HIT.pop - .02 && t < HIT.pop + 1.95) popText(c, 'POP!', 250, 280, 150, C.lemon, C.grape, t, HIT.pop, { step: .03, sh: 10 });
+  if (t > HIT.clonk - .02 && t < HIT.clonk + 2.0) {
     const pu = 1 + .1 * Math.sin(Math.PI * seg(t, HIT.clonk, HIT.clonk + .25));
     c.save(); c.translate(800, 250); c.scale(pu, pu); c.rotate(.06 * Math.sin((t - HIT.clonk) * 20) * Math.exp(-(t - HIT.clonk) * 3)); c.translate(-800, -250);
     popText(c, 'CLONK!', 790, 280, 120, C.mango, C.ink, t, HIT.clonk, { step: .03, sh: 9 }); c.restore();
@@ -207,25 +234,28 @@ function miniArt(cc) {                                            // sticker Cru
   crumbAt(cc, 0, 58, 40, { yaw: .3, arms: ARMS.hug, E: ex(BY.crumb, 'laugh') });
   const d = rigPt(0, 58, 40, .3, 0, [0, -1.42, 1.02]); dropBall(cc, d[0], d[1], 15);
 }
-const AL = { x: 262, y: 1440, k: 240 };
+const AL = { x: 262, y: 1340, k: 240 };
 function albumCrumb(t) {                                          // Crumb chạy vào từ phải, khom người, nhảy ùm vào trang
   if (t < HIT.run[0] || t >= HIT.splash) return null;
-  const gy = 1500;
+  const gy = 1360;
   if (t < HIT.crouch[0]) { const u = ss(seg(t, HIT.run[0], HIT.run[1])); return { x: lerp(1300, 790, u), y: gy, k: 150, walk: 1, rot: 0, hop: 0, E: 'excited' }; }
-  if (t < HIT.jump[0]) return { x: 790, y: gy, k: 150, walk: 0, rot: 0, hop: -.12 * Math.sin(Math.PI * seg(t, HIT.crouch[0], HIT.crouch[1])), E: 'excited' };
+  if (t < HIT.jump[0]) return { x: 790, y: gy, k: 150, walk: 0, rot: 0, hop: -.12 * Math.sin(Math.PI * seg(t, HIT.crouch[0], HIT.jump[0])), E: 'excited' };
   const u = seg(t, HIT.jump[0], HIT.jump[1]), p = arc([790, gy], [DIVE.x, DIVE.y + 60], u, 520);
   return { x: p[0], y: p[1], k: lerp(150, 70, u), walk: 0, rot: -1.6 * ei(u), hop: 0, E: 'laugh' };
 }
 function sAlbum(c, t) {
-  const push = 1 + .05 * Math.sin(Math.PI * seg(t, HIT.splash - .05, HIT.splash + .6));
-  c.save(); c.translate(540, 700); c.scale(push, push); c.translate(-540, -700);
-  ground(c, C.mint); ell(c, 200, 1760, 900, 420, 0, C.mintL); ell(c, 540, 1730, 980, 330, 0, C.leaf); ell(c, 540, 1770, 900, 280, 0, C.leafD);
+  // máy của sổ: đẩy nhẹ vào Albie lúc đếm chân, lùi ra khi Crumb chạy vào, nảy khi Crumb nhảy ùm
+  const cnt = ss(seg(t, HIT.counts[0] - .2, HIT.counts[1] + .3)) * (1 - ss(seg(t, HIT.run[0], HIT.run[0] + .5)));
+  const push = 1 + .05 * Math.sin(Math.PI * seg(t, HIT.splash - .05, HIT.splash + .6)) + .06 * cnt;
+  const px = lerp(540, 380, cnt), py = lerp(700, 1150, cnt);
+  c.save(); c.translate(px, py); c.scale(push, push); c.translate(-px, -py);
+  ground(c, C.mint); ell(c, 200, 1660, 900, 420, 0, C.mintL); ell(c, 540, 1630, 980, 330, 0, C.leaf); ell(c, 540, 1670, 900, 280, 0, C.leafD);
   rrect(c, PAGE.x + 12, PAGE.y + 18, PAGE.w, PAGE.h, 54, C.grape); rrect(c, PAGE.x, PAGE.y, PAGE.w, PAGE.h, 54, C.cream);
   const t0 = HIT.stamp;
   circle(c, SLOT.x, SLOT.y, 142, '#EBDDBC');
-  if (t >= HIT.zoomOut[0]) {                                      // sticker nằm sẵn ở chỗ (máy lùi ra từ chính nó), nảy lên ở cú dán
-    const p = t >= t0 ? back(seg(t, t0, t0 + .22), 2.6) : 1;
-    badge(c, SLOT.x, SLOT.y, SLOT.r, C.skyL, stickerArt, -.05, t >= t0 ? lerp(1.2, 1, p) : 1);
+  if (t >= HIT.zoomOut[0]) {                                      // sticker nằm sẵn ở chỗ (máy lùi ra từ chính nó), nảy lên ở cú dán và ở mỗi tiếng đếm
+    const p = t >= t0 ? back(seg(t, t0, t0 + .22), 2.6) : 1, cb = 1 + .06 * pulse(t, HIT.counts, .02, .2);
+    badge(c, SLOT.x, SLOT.y, SLOT.r, C.skyL, stickerArt, -.05, (t >= t0 ? lerp(1.2, 1, p) : 1) * cb);
     popText(c, 'Tap', 470, 468, 122, C.berry, null, t, t0 + .1, { align: 'left', step: .02 });
     popText(c, 'for sweet drops', 470, 560, 64, C.ink, null, t, t0 + .2, { align: 'left', step: .012, font: subFont });
   }
@@ -236,15 +266,15 @@ function sAlbum(c, t) {
   const sp = seg(t, HIT.splash, HIT.splash + .55);
   if (sp > 0 && sp < 1) for (let i = 0; i < 7; i++) { const a = -Math.PI * (.1 + .8 * i / 6), d = 150 * eo(sp); circle(c, DIVE.x + Math.cos(a) * d * 1.3, DIVE.y + Math.sin(a) * d + 70 * sp * sp, 16 * (1 - sp) + 4, i % 2 ? C.skyL : C.white); }
   if (t >= HIT.mini) badge(c, MINI.x, MINI.y, MINI.r, C.lemon, miniArt, .08, back(seg(t, HIT.mini, HIT.mini + .3), 2.6));
-  // Albie: nhún theo chữ, tròn mắt khi Crumb nhảy vào, rồi cười
-  const talk = talkAt(t, 'albie'), L6 = LINES.find(l => l.id === 'L06');
-  const hop = .1 * Math.sin(Math.PI * seg(t, t0, t0 + .22)) + .12 * pulse(t, [L6.t + .15, L6.t + 1.25], .1, .2);
+  // Albie: nhún theo từng tiếng đếm, tròn mắt khi Crumb nhảy vào, rồi cười
+  const talk = talkAt(t, 'albie');
+  const hop = .1 * Math.sin(Math.PI * seg(t, t0, t0 + .22)) + .12 * pulse(t, HIT.counts, .1, .2) + .14 * Math.sin(Math.PI * seg(t, HIT.splash - .05, HIT.splash + .3));
   const name = t > HIT.splash - .05 && t < HIT.splash + .45 ? 'surprised' : t > HIT.splash + .45 ? 'laugh' : 'happy';
   shadow(c, AL.x + 18, AL.y + 4, 220, .18);
   albieAt(c, AL.x, AL.y, AL.k, { E: ex(BY.albie, name, { talk, look: t > HIT.run[0] && t < HIT.splash + .3 ? [.75, -.45] : [.45, -.65], blink: talk ? 0 : blinkAt(t, .4) }), hop, tilt: .06 * Math.sin(Math.PI * seg(t, HIT.splash, HIT.splash + .5)) });
   const cr = albumCrumb(t);
   if (cr) {
-    if (cr.rot === 0) shadow(c, cr.x - 10, 1502, 110, .16);
+    if (cr.rot === 0) shadow(c, cr.x - 10, 1362, 110, .16);
     const pv = [cr.x, cr.y - cr.k * 1.2];
     c.save(); c.translate(pv[0], pv[1]); c.rotate(cr.rot); c.translate(-pv[0], -pv[1]);
     crumbAt(c, cr.x, cr.y, cr.k, { yaw: -.9, arms: ARMS.up, hop: cr.hop, walk: cr.walk, ph: t * 3, E: ex(BY.crumb, cr.E, { look: [-.6, -.6] }) });
@@ -254,15 +284,22 @@ function sAlbum(c, t) {
   c.restore();
 }
 
-/* ================= GAG: lại chiếc lá; Crumb đội giọt ngọt, giọt nảy tưng tưng ================= */
+/* ================= GAG: lại chiếc lá; Crumb đội giọt ngọt, giọt nảy tưng tưng; điệp khúc 2: gõ chú rệp lần nữa ================= */
 function gagCrumb(t) {
   const walk = t > HIT.walkG[0] && t < HIT.walkG[1], chase = t > HIT.slip + .1 && t < HIT.hitLens;
   const x = t < HIT.slip ? lerp(110, CR.x, ss(seg(t, HIT.walkG[0], HIT.walkG[1]))) : lerp(CR.x, CR.x + 40, ss(seg(t, HIT.slip + .1, HIT.bounce[1])));
   const s = { x, yaw: CY, reach: .3, lean: 0, hop: 0, q: 0, arms: ARMS.up, hug: 0, walk: walk || chase ? 1 : 0, E: null };
   if (t < HIT.slip) s.E = crumbE('excited', t, { look: [.5, -.6] });
-  else if (t < HIT.home) { s.E = crumbE(t < HIT.slip + .4 ? 'surprised' : 'worried', t, { look: t > HIT.bounce[1] ? [-.5, -.5] : [.7, -.4] }); s.arms = ARMS.reach; s.lean = .1; s.yaw = t > HIT.bounce[1] + .1 ? -.6 : CY; }
-  else if (t < HIT.lift) { s.E = crumbE('laugh', t, { look: [.5, -.3] }); s.arms = t > HIT.home + .6 ? ARMS.up : ARMS.rest; s.hop = .1 * Math.sin(Math.PI * seg(t, HIT.home, HIT.home + .3)) + (t > HIT.home + .6 ? .14 * Math.abs(Math.sin((t - HIT.home) * 7)) : 0); }
-  else { s.E = crumbE('surprised', t, { look: [.4, -.8] }); s.arms = ARMS.up; }
+  else if (t < HIT.home) { s.E = crumbE(t < HIT.slip + .4 ? 'surprised' : 'curious', t, { look: t > HIT.bounce[1] ? [-.5, -.5] : [.7, -.4] }); s.arms = ARMS.reach; s.lean = .1; s.yaw = t > HIT.bounce[1] + .1 ? -.6 : CY; }
+  else if (t < L8.t) {
+    // giọt về lưng rệp: Crumb cười, rồi gõ râu lên trán rệp đúng "Tap, tap!" và nhún theo điệp khúc
+    const tap = Math.min(1, pulse(t, HIT.ch2Taps, .14, .14)), ch = CH2(t);
+    s.E = crumbE(tap > .2 ? 'excited' : ch > .5 ? 'laugh' : 'laugh', t, { look: [.75, -.2] }); s.arms = ARMS.rest;
+    s.lean = .28 * tap; s.reach = .55 + .45 * tap; s.yaw = CY;
+    s.hop = .1 * Math.sin(Math.PI * seg(t, HIT.home, HIT.home + .3)) + (t > HIT.ch2Taps[1] + .3 ? .1 * Math.abs(Math.sin((t - HIT.ch2Taps[1]) * Math.PI * 2)) * ch : 0);
+  } else {                                                        // câu hỏi kết: ôm chú rệp, ngó ra máy
+    s.E = crumbE('happy', t, { look: [-.3, -.1] }); s.arms = ARMS.hug; s.reach = .5; s.hop = .06 * Math.abs(Math.sin((t - L8.t) * 6));
+  }
   return s;
 }
 // giọt ngọt trong gag (toạ độ cảnh): trên đầu Crumb → nảy lên lưng rệp → xuống lá sau đuôi rệp → bay qua đầu Crumb trúng kính → về lưng rệp
@@ -272,24 +309,27 @@ function gagDrop(t, cs) {
   if (t < HIT.slip) { const wob = Math.sin(t * 9) * .08 * seg(t, HIT.walkG[0], HIT.walkG[1]); return { x: head[0] + 10 * wob, y: head[1], r: 40, sq: 0, rot: wob }; }
   const legs = [[HIT.slip, HIT.bounce[0], head, BACKTOP, 230], [HIT.bounce[0], HIT.bounce[1], BACKTOP, LEAFP, 200], [HIT.bounce[1], HIT.hitLens, LEAFP, LENSP, 330], [HIT.hitLens, HIT.home, LENSP, HOMEP, 210]];
   for (const [a, b, pa, pb, h] of legs) if (t < b) { const u = seg(t, a, b), p = arc(pa, pb, u, h); return { x: p[0], y: p[1], r: 40, sq: -.25 * Math.sin(Math.PI * u), rot: u * 4 }; }
-  const land = Math.sin(Math.PI * seg(t, HIT.home, HIT.home + .25));
-  return { x: HOMEP[0], y: HOMEP[1] + 3 * Math.sin(t * 3), r: 40, sq: .35 * land, rot: 0 };
+  const land = Math.sin(Math.PI * seg(t, HIT.home, HIT.home + .25)), tap = Math.min(1, pulse(t, HIT.ch2Taps, .02, .25));
+  return { x: HOMEP[0], y: HOMEP[1] + 3 * Math.sin(t * 3) - 22 * tap, r: 40, sq: .35 * land - .2 * tap, rot: 0 };
 }
-// máy của gag: rung nhẹ ở mỗi cú nảy; đẩy chậm vào khi Miss Loupe hỏi người xem
+// máy của gag: rung nhẹ ở mỗi cú nảy; điệp khúc 2 đẩy vào giữa Crumb và chú rệp; câu hỏi kết lia trái, đẩy vào Miss Loupe
 function gagCam(t) {
   const shake = [HIT.slip, ...HIT.bounce, HIT.hitLens, HIT.home].reduce((a, h) => a + (t > h ? Math.sin((t - h) * 50) * Math.exp(-(t - h) * 10) : 0), 0);
-  const L8 = LINES.find(l => l.id === 'L08'), p = ss(seg(t, L8.t - .2, HIT.loop[0]));
-  return { cx: BASE.cx + 18 * p, cy: BASE.cy + shake * 4 - 12 * p, z: BASE.z + .08 * p };
+  const ch = ss(seg(t, L9.t - .2, L9.t + .6)), q = ss(seg(t, L8.t - .25, L8.t + .55)), drift = seg(t, L9.t, L8.t);
+  const cx = lerp(lerp(BASE.cx, 505 + 25 * drift, ch), 440, q), cy = lerp(lerp(BASE.cy, 975, ch), 968, q), z = lerp(lerp(BASE.z, 1.3 + .04 * drift, ch), 1.4, q);
+  return { cx, cy: cy + shake * 4, z };
 }
 function sGag(c, t, o = {}) {
   const cs = gagCrumb(t), cm = gagCam(t);
   look(c, cm, () => stemWorld(c, t, { gag: true, cs }));
-  // Miss Loupe đứng trên lá bên trái: giật mình khi giọt trúng kính, rồi cười và hỏi người xem
+  // Miss Loupe đứng trên lá bên trái: giật mình khi giọt trúng kính; điệp khúc 2 vỗ tay theo; câu hỏi kết quay ra hỏi người xem
   const [wx, wy] = lsLens(), st = toScreen(cm, wx, wy), hitK = t > HIT.hitLens ? Math.exp(-(t - HIT.hitLens) * 6) : 0;
-  const laugh = t > HIT.laugh, hopL = laugh && t < HIT.laugh + .8 ? Math.abs(Math.sin((t - HIT.laugh) * 9)) * 12 : 0;
+  const ch = CH2(t), clap = ch > .5 && t < L8.t ? Math.abs(Math.sin((t - L9.t) * Math.PI * 2)) : 0;
+  const laugh = t > HIT.home && t < L9.t, hopL = (laugh ? Math.abs(Math.sin((t - HIT.home) * 9)) * 10 : 0) + 12 * clap;
   if (!o.noLup) {
-    const talk = talkAt(t), name = talk ? 'explaining' : t > HIT.hitLens && t < HIT.laugh ? 'surprised' : laugh ? 'laugh' : 'happy';
-    loupe(c, st[0] + Math.sin(t * 40) * 10 * hitK, st[1] - hopL, LS.r * cm.z, { E: ex(BY.loupe, name, { talk, look: talk ? [.1, .1] : [.8, .1], blink: talk ? 0 : blinkAt(t) }), rot: -.06 - .1 * hitK, pose: laugh && !talk ? ARM.up : talk ? ARM.wave : {} });
+    const talk = talkAt(t), name = t > HIT.hitLens && t < HIT.home ? 'surprised' : talk ? (singExpr(t) || 'explaining') : laugh ? 'laugh' : 'happy';
+    const pose = t > HIT.hitLens && t < HIT.home ? ARM.up : ch > .5 && t < L8.t ? (Math.floor((t - L9.t) * 4) % 2 ? ARM.up : ARM.wave) : t >= L8.t ? ARM.point : laugh ? ARM.up : {};
+    loupe(c, st[0] + Math.sin(t * 40) * 10 * hitK, st[1] - hopL, LS.r * cm.z, { E: ex(BY.loupe, name, { talk, look: t >= L8.t ? [.1, .1] : ch > .5 ? [.85, .1] : [.8, .1], blink: talk ? 0 : blinkAt(t) }), rot: -.06 - .1 * hitK, pose });
   }
   if (!o.noDrop) { const d = gagDrop(t, cs); look(c, cm, () => dropBall(c, d.x, d.y, d.r, d.sq, d.rot)); }
   if (t > HIT.slip - .02 && t < HIT.slip + 1.95) {
@@ -318,7 +358,7 @@ function matchCut(c, t) {
   stickerMatchCut(c, t, { t0: HIT.zoomIn[0], t1: HIT.zoomOut[0], t2: HIT.zoomOut[1], lens: lensState(HIT.zoomIn[0]), from: cc => sStem(cc, HIT.zoomIn[0]), to: (cc, tt) => sAlbum(cc, tt), slot: SLOT, fill: C.skyL, draw: stickerArt });
 }
 function recallTitle(c, t) {                                   // chữ móc trở lại ở cuối, đúng chỗ và đúng cỡ của khung đầu
-  hookTitle(c, TITLE, -1, { gone: 1 - back(seg(t, HIT.recall, HIT.recall + .32), 2.4), cy: 360 });
+  hookTitle(c, HOOK.lines, -1, { gone: 1 - back(seg(t, HIT.recall, HIT.recall + .32), 2.4), cy: HOOK.cy });
 }
 function pageFlip(c, t) {
   const u = ss(seg(t, HIT.flip[0], HIT.flip[1])), w = 1080 * (1 - u);
@@ -340,6 +380,8 @@ export function drawFilm(c, t) {
   else { sStem(c, t); snapFlash(c, t, HIT.snap, lensState(t)); }
   if (t >= HIT.recall) recallTitle(c, t);
   const l = CARDS.find(x => t >= x.t0 && t < x.t1);
-  if (l) subtitle(c, l, t, 510, SAFE.subY);
+  if (l) subtitle(c, l, t, 500, SAFE.subY);                       // (11/2026b) tấm ≤ 7 từ, từ nhấn (subtitleEm); tâm 500: tấm hai dòng rộng nhất vẫn dừng trước cột nút phải (x 940)
   c.restore();
 }
+// cho poster.js và sheets.js
+export { stemWorld, stemCam, TITLE, HOOK };

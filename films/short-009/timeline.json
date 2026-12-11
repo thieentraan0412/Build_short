@@ -1,110 +1,510 @@
 {
  "bpm": 120,
- "dur": 24,
+ "dur": 25,
  "secs": [
   {
    "id": "leaf",
    "t0": 0,
-   "t1": 13.5
+   "t1": 15.55
   },
   {
    "id": "album",
-   "t0": 13.5,
-   "t1": 18.1
+   "t0": 15.55,
+   "t1": 19.247
   },
   {
    "id": "gag",
-   "t0": 18.1,
-   "t1": 24
+   "t0": 19.247,
+   "t1": 25
   }
  ],
  "lines": [
   {
    "id": "L01",
+   "emo": "curious",
    "who": "loupe",
-   "t": 0.1,
+   "text": "Which one is a fly?",
+   "em": [
+    "fly"
+   ],
+   "t": 0.13,
    "dur": 1.555,
-   "card": 1,
-   "text": "Which one is a fly?"
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 57,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 57,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 59,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.87,
+      "d": 0.25,
+      "m": 57,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.12,
+      "d": 0.5,
+      "m": 62,
+      "syl": 4,
+      "w": 4
+     }
+    ]
+   }
   },
   {
    "id": "L02",
+   "emo": "excited",
    "who": "blink",
-   "t": 2,
-   "dur": 1.152,
-   "card": 1,
-   "text": "Me! I'm a firefly!",
-   "say": "Me! I'm a fire-fly!",
-   "pace": 1
+   "t": 2.35,
+   "dur": 1.83,
+   "text": "Me, me! I'm a firefly!",
+   "em": [
+    "me",
+    "firefly"
+   ],
+   "pace": 0.68,
+   "was": "Me! I'm a firefly! (tốc độ 1)",
+   "why": "Blink đọc chậm .68 (ở tốc độ 1 là 5 âm tiết/s, nhanh với trẻ 4–8 tuổi); ở .68–.75 Kokoro thêm tiếng thở đầu câu, small.en nghe \"To me…\": \"Me, me!\" (Blink giành nhận) qua cả hai Whisper, 3,9 âm tiết/s"
   },
   {
    "id": "L03",
+   "emo": "playful",
    "who": "loupe",
-   "t": 3.76,
+   "t": 4.38,
    "dur": 0.628,
-   "card": 2,
    "text": "Nope!",
    "catch": true
   },
   {
    "id": "L04",
+   "emo": "excited",
    "who": "loupe",
-   "t": 4.75,
-   "dur": 0.999,
-   "card": 2,
    "text": "Let's zoom in!",
-   "catch": true
+   "em": [
+    "zoom"
+   ],
+   "catch": true,
+   "t": 5.209,
+   "dur": 0.999,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2381,
+      "m": 55,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3581,
+      "d": 0.2381,
+      "m": 57,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.5962,
+      "d": 0.4762,
+      "m": 59,
+      "syl": 2,
+      "w": 2
+     }
+    ]
+   }
   },
   {
    "id": "L05",
+   "emo": "happy",
    "who": "loupe",
-   "t": 6.5,
+   "text": "A fly has two wings.",
+   "em": [
+    "two",
+    "wings"
+   ],
+   "t": 6.716,
    "dur": 1.929,
-   "card": 3,
-   "text": "A fly has two wings."
+   "tune": {
+    "mode": "sing-talk",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2679,
+      "m": 54,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3879,
+      "d": 0.2679,
+      "m": 57,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.6557,
+      "d": 0.2679,
+      "m": 57,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.9236,
+      "d": 0.2679,
+      "m": 59,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.1914,
+      "d": 0.8036,
+      "m": 57,
+      "syl": 4,
+      "w": 4
+     }
+    ]
+   }
   },
   {
    "id": "L06",
+   "emo": "surprised",
    "who": "loupe",
-   "t": 9.1,
+   "text": "Blink has wing cases on top!",
+   "em": [
+    "wing",
+    "cases",
+    "top"
+   ],
+   "t": 8.859,
    "dur": 2.412,
-   "card": 4,
-   "text": "Blink has wing cases on top!"
+   "tune": {
+    "mode": "sing-talk",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2586,
+      "m": 57,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3786,
+      "d": 0.2586,
+      "m": 57,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.6372,
+      "d": 0.2586,
+      "m": 59,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.8959,
+      "d": 0.2586,
+      "m": 57,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.1545,
+      "d": 0.2586,
+      "m": 54,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 1.4131,
+      "d": 0.2586,
+      "m": 57,
+      "syl": 5,
+      "w": 4
+     },
+     {
+      "t": 1.6717,
+      "d": 0.5172,
+      "m": 62,
+      "syl": 6,
+      "w": 5
+     }
+    ]
+   }
   },
   {
    "id": "L07",
+   "emo": "proud",
    "who": "blink",
-   "t": 12.2,
-   "dur": 0.945,
-   "card": 5,
+   "t": 11.49,
+   "dur": 1.398,
    "text": "So I'm a beetle!",
-   "pace": 1
+   "em": [
+    "beetle"
+   ],
+   "pace": 0.7,
+   "was": "So I'm a beetle! (tốc độ 1)",
+   "why": "Blink đọc chậm .7 (ở tốc độ 1 là 5,3 âm tiết/s); .7 qua cả hai Whisper (.68 thì base.en nghe \"obedient\")"
+  },
+  {
+   "id": "L11",
+   "emo": "happy",
+   "who": "loupe",
+   "text": "Count the wings to find the fly!",
+   "em": [
+    "count",
+    "wings",
+    "fly"
+   ],
+   "was": "Blink has wing cases on top! / A fly has two wings. (không có điệp khúc)",
+   "why": "điệp khúc 7 từ: chính cách phân biệt của nguồn (\"a single pair of wings distinguishes most true flies from other insects with 'fly' in their names\", FACTS.md §6); giai điệu leo từng bậc như đang đếm, trẻ đọc theo và đếm theo",
+   "t": 13.13,
+   "dur": 2.25,
+   "tune": {
+    "mode": "sing",
+    "pre": 0.12,
+    "chorus": "count",
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.3516,
+      "m": 50,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.4716,
+      "d": 0.1172,
+      "m": 52,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.5887,
+      "d": 0.3516,
+      "m": 54,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.9403,
+      "d": 0.1172,
+      "m": 55,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.0575,
+      "d": 0.3516,
+      "m": 57,
+      "syl": 4,
+      "w": 4
+     },
+     {
+      "t": 1.4091,
+      "d": 0.1172,
+      "m": 59,
+      "syl": 5,
+      "w": 5
+     },
+     {
+      "t": 1.5262,
+      "d": 0.7031,
+      "m": 57,
+      "syl": 6,
+      "w": 6
+     }
+    ]
+   }
   },
   {
    "id": "L08",
+   "emo": "proud",
    "who": "albie",
-   "t": 14.6,
+   "t": 16.45,
    "dur": 2.297,
-   "card": 6,
    "text": "Six legs? In you go!",
+   "em": [
+    "legs"
+   ],
    "catch": true
   },
   {
-   "id": "L09",
+   "id": "L12",
+   "emo": "happy",
    "who": "loupe",
-   "t": 19.3,
-   "dur": 1.574,
-   "card": 7,
-   "text": "Nice try, Fizz!"
+   "text": "Count the wings to find the fly!",
+   "em": [
+    "count",
+    "wings",
+    "fly"
+   ],
+   "was": "Nice try, Fizz!",
+   "why": "điệp khúc lần 2 thay câu \"Nice try, Fizz!\" làm lời kết của gag (Fizz giả làm bọ cánh cứng không được: đếm cánh là ra ruồi), để điệp khúc nằm trong 6 s cuối mà phim vẫn 25 s",
+   "t": 20.28,
+   "dur": 2.25,
+   "tune": {
+    "mode": "sing",
+    "pre": 0.12,
+    "chorus": "count",
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.3516,
+      "m": 50,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.4716,
+      "d": 0.1172,
+      "m": 52,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.5888,
+      "d": 0.3516,
+      "m": 54,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.9403,
+      "d": 0.1172,
+      "m": 55,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.0575,
+      "d": 0.3516,
+      "m": 57,
+      "syl": 4,
+      "w": 4
+     },
+     {
+      "t": 1.4091,
+      "d": 0.1172,
+      "m": 59,
+      "syl": 5,
+      "w": 5
+     },
+     {
+      "t": 1.5263,
+      "d": 0.7031,
+      "m": 57,
+      "syl": 6,
+      "w": 6
+     }
+    ]
+   }
   },
   {
    "id": "L10",
+   "emo": "happy",
    "who": "loupe",
-   "t": 21.5,
-   "dur": 1.903,
-   "card": 8,
-   "text": "How many wings does a fly have?",
-   "pace": 1
+   "text": "How many wings on a fly?",
+   "em": [
+    "wings",
+    "fly"
+   ],
+   "cta": true,
+   "pace": 0.8,
+   "was": "How many wings does a fly have? (tốc độ .9)",
+   "why": "câu hỏi kết cho trẻ trả lời to (\"Two!\"); câu cũ ở .765 dài 2,29 s (quá 2 s), ở .9 là 4,6 âm tiết/s; câu gọn hơn đọc .72 dài 1,95 s, 3,9 âm tiết/s",
+   "t": 22.858,
+   "dur": 1.947,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2344,
+      "m": 57,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3544,
+      "d": 0.2344,
+      "m": 59,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.5888,
+      "d": 0.2344,
+      "m": 57,
+      "syl": 2,
+      "w": 1
+     },
+     {
+      "t": 0.8231,
+      "d": 0.2344,
+      "m": 59,
+      "syl": 3,
+      "w": 2
+     },
+     {
+      "t": 1.0575,
+      "d": 0.2344,
+      "m": 57,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 1.2919,
+      "d": 0.2344,
+      "m": 57,
+      "syl": 5,
+      "w": 4
+     },
+     {
+      "t": 1.5263,
+      "d": 0.4688,
+      "m": 64,
+      "syl": 6,
+      "w": 5
+     }
+    ]
+   }
   }
  ],
  "hit": {
@@ -112,103 +512,447 @@
    0,
    0.12
   ],
+  "titleOut": [
+   2.05,
+   2.35
+  ],
   "land": 0.08,
   "rub": [
-   0.75,
-   1.5
+   0.55,
+   1.3
   ],
   "copy": [
-   1,
-   1.7
+   0.85,
+   1.95
   ],
-  "claim": 2,
-  "titleOut": [
-   2.85,
-   3.2
-  ],
-  "hush": [
-   3.15,
-   3.72
-  ],
+  "claim": 2.4,
   "hopIn": [
-   3.22,
-   3.66
+   3.96,
+   4.36
   ],
-  "deflate": 3.85,
+  "deflate": 5.058,
+  "raise": [
+   5.209,
+   5.659
+  ],
   "zoom": [
-   5.75,
-   6.25
+   6.228,
+   6.728
   ],
-  "spread": 6.45,
+  "spread": 6.766,
   "count2": [
-   7,
-   7.35
+   7.596,
+   7.856
   ],
   "pan": [
-   8.5,
-   9.05
+   8.545,
+   9.309
   ],
-  "cases": 9.7,
+  "cases": 9.389,
+  "wings": 10.159,
   "count4": [
-   9.75,
-   10,
-   10.65,
-   10.9
+   9.439,
+   9.739,
+   10.259,
+   10.599
   ],
-  "wings": 10.45,
-  "proud": 12.2,
-  "snap": 13.4,
+  "proud": 11.39,
+  "ch1": [
+   13.13,
+   15.38
+  ],
+  "ch1w": [
+   13.73,
+   14.77
+  ],
+  "snap": 15.45,
   "zoomIn": [
-   13.5,
-   13.8
+   15.55,
+   15.85
   ],
   "zoomOut": [
-   13.8,
-   14.15
+   15.85,
+   16.2
   ],
-  "stamp": 14.3,
+  "stamp": 16.35,
   "blinkIn": [
-   14.6,
-   15.2
+   16.45,
+   17.05
   ],
   "counts": [
-   14.85,
-   15.1,
-   15.35
+   16.5,
+   16.8,
+   17.1
   ],
+  "gulp": 18.17,
   "dive2": [
-   16.45,
-   16.85
+   17.77,
+   18.17
   ],
-  "gulp": 16.85,
-  "mini": 17.05,
+  "mini": 18.37,
   "flip": [
-   17.6,
-   18.1
+   18.797,
+   19.247
   ],
   "lift": [
-   18.25,
-   18.55
+   19.297,
+   19.597
   ],
   "strain": [
-   18.55,
-   19.05
+   19.597,
+   20.047
   ],
-  "fizzle": 19.08,
-  "shrug": 20.35,
-  "rub2": [
-   20.6,
-   21.3
+  "fizzle": 20.077,
+  "ch2": [
+   20.28,
+   22.53
   ],
-  "takeoff": 22.4,
-  "recall": 23,
+  "ch2w": [
+   20.88,
+   21.92
+  ],
+  "takeoff": 23.408,
+  "recall": 24.05,
   "exit": [
-   23.45,
-   23.9
+   24.5,
+   24.95
   ],
   "loop": [
-   23.4,
-   24
+   24.38,
+   25
+  ]
+ },
+ "standard": "2026-11b",
+ "song": {
+  "key": "D",
+  "tonic": 2,
+  "film": 120,
+  "parts": [
+   {
+    "t0": 0,
+    "t1": 3.9,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "D G"
+   },
+   {
+    "t0": 3.9,
+    "t1": 6.3,
+    "bpm": 126,
+    "beat": 0.47619,
+    "origin": 3.9,
+    "meter": 4,
+    "chords": "G Em"
+   },
+   {
+    "t0": 6.3,
+    "t1": 8.72,
+    "bpm": 112,
+    "beat": 0.535714,
+    "origin": 6.3,
+    "meter": 4,
+    "chords": "D A"
+   },
+   {
+    "t0": 8.72,
+    "t1": 13.25,
+    "bpm": 116,
+    "beat": 0.517241,
+    "origin": 8.72,
+    "meter": 4,
+    "chords": "D G A D"
+   },
+   {
+    "t0": 13.25,
+    "t1": 15.45,
+    "bpm": 128,
+    "beat": 0.46875,
+    "origin": 13.25,
+    "meter": 4,
+    "chords": "D G"
+   },
+   {
+    "t0": 15.45,
+    "t1": 20.4,
+    "bpm": 116,
+    "beat": 0.517241,
+    "origin": 15.45,
+    "meter": 4,
+    "chords": "G D"
+   },
+   {
+    "t0": 20.4,
+    "t1": 25,
+    "bpm": 128,
+    "beat": 0.46875,
+    "origin": 20.4,
+    "meter": 4,
+    "chords": "D G A D"
+   }
+  ],
+  "chart": [
+   [
+    0,
+    2,
+    "D"
+   ],
+   [
+    2,
+    3.9,
+    "G"
+   ],
+   [
+    3.9,
+    5.805,
+    "G"
+   ],
+   [
+    5.805,
+    6.3,
+    "Em"
+   ],
+   [
+    6.3,
+    8.443,
+    "D"
+   ],
+   [
+    8.443,
+    8.72,
+    "A"
+   ],
+   [
+    8.72,
+    10.789,
+    "D"
+   ],
+   [
+    10.789,
+    12.858,
+    "G"
+   ],
+   [
+    12.858,
+    13.25,
+    "A"
+   ],
+   [
+    13.25,
+    15.125,
+    "D"
+   ],
+   [
+    15.125,
+    15.45,
+    "G"
+   ],
+   [
+    15.45,
+    17.519,
+    "G"
+   ],
+   [
+    17.519,
+    19.588,
+    "D"
+   ],
+   [
+    19.588,
+    20.4,
+    "G"
+   ],
+   [
+    20.4,
+    22.275,
+    "D"
+   ],
+   [
+    22.275,
+    24.15,
+    "G"
+   ],
+   [
+    24.15,
+    25,
+    "A"
+   ]
+  ],
+  "motif": [
+   {
+    "b": 0,
+    "d": 0.75,
+    "s": 0
+   },
+   {
+    "b": 0.75,
+    "d": 0.25,
+    "s": 2
+   },
+   {
+    "b": 1,
+    "d": 0.75,
+    "s": 4
+   },
+   {
+    "b": 1.75,
+    "d": 0.25,
+    "s": 5
+   },
+   {
+    "b": 2,
+    "d": 0.75,
+    "s": 7
+   },
+   {
+    "b": 2.75,
+    "d": 0.25,
+    "s": 9
+   },
+   {
+    "b": 3,
+    "d": 1.5,
+    "s": 7
+   }
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "t0": 0,
+   "t1": 2.65,
+   "what": "Hoàng hôn: Fizz vừa đáp xuống chiếc lá cạnh Blink, cọ chân; Blink bắt chước: \"Which one is a fly?\"; chữ móc rời đi đúng lúc Blink giành nhận"
+  },
+  {
+   "id": "setup",
+   "t0": 2.65,
+   "t1": 6.716,
+   "what": "Blink giành nhận \"Me, me! I'm a firefly!\" — Miss Loupe bật vào: \"Nope!\", Blink xìu; \"Let's zoom in!\", kính lớn bật về phía máy"
+  },
+  {
+   "id": "discovery",
+   "t0": 6.716,
+   "t1": 15.45,
+   "what": "Trong kính: Fizz xoè cánh, số 1, 2: \"A fly has two wings.\" · lia sang Blink: tấm cánh bật (1, 2), cánh mỏng mở (3, 4): \"Blink has wing cases on top!\" · Blink: \"So I'm a beetle!\" · điệp khúc 1 \"Count the wings to find the fly!\": kính lùi ra thấy cả hai"
+  },
+  {
+   "id": "surprise",
+   "t0": 15.45,
+   "t1": 20.28,
+   "what": "Sticker; Albie đếm chân: \"Six legs? In you go!\", Blink lao vào trang · gag: Fizz bắt chước, nhấc cánh như tấm cánh, gồng đuôi cho sáng… chỉ ra một tia \"xì\""
+  },
+  {
+   "id": "payoff",
+   "t0": 20.28,
+   "t1": 22.858,
+   "what": "Điệp khúc 2: Miss Loupe chỉ Fizz, Fizz vỗ đúng hai cánh (số 1, 2), trẻ đếm và đọc theo; nhạc chơi giai điệu"
+  },
+  {
+   "id": "cta",
+   "t0": 22.858,
+   "t1": 25,
+   "what": "\"How many wings on a fly?\" (trẻ đáp \"Two!\"): Fizz vỗ hai cánh, bay một vòng; chữ móc trở lại; Fizz đáp về đúng khung đầu"
+  }
+ ],
+ "shots": [
+  {
+   "t": 0,
+   "kind": "trung, chiếc lá lúc hoàng hôn; Fizz vừa đáp cạnh Blink, chữ móc ở giữa phía trên",
+   "why": "hành động ở khung 0, chữ móc nảy"
+  },
+  {
+   "t": 0.85,
+   "kind": "máy đẩy vào: Blink bắt chước Fizz cọ chân",
+   "why": "nhân vật phản ứng bằng hành động"
+  },
+  {
+   "t": 2.4,
+   "kind": "máy lia sang Blink: giơ chân giành nhận, đuôi bùng sáng",
+   "why": "câu đoán sai: bí ẩn chưa giải"
+  },
+  {
+   "t": 3.96,
+   "kind": "máy lùi ra: Miss Loupe bật vào từ trái, rung máy ở \"Nope!\"",
+   "why": "\"Nope!\": câu đoán sai bị bác"
+  },
+  {
+   "t": 6.228,
+   "kind": "kính lớn bật về phía máy",
+   "why": "\"Let's zoom in!\": vào bí mật"
+  },
+  {
+   "t": 7.596,
+   "kind": "trong kính: Fizz xoè hai cánh, số 1, 2 bật lên",
+   "why": "bí mật 1 xảy ra thành chuyển động: đếm cánh ruồi"
+  },
+  {
+   "t": 8.745,
+   "kind": "lia trong kính sang Blink",
+   "why": "so sánh: đến lượt Blink"
+  },
+  {
+   "t": 9.389,
+   "kind": "rung nhẹ: tấm cánh bật (1, 2), cánh mỏng mở (3, 4)",
+   "why": "bí mật 2: tấm cánh trùm lên hai cánh mỏng"
+  },
+  {
+   "t": 11.39,
+   "kind": "phóng trong kính vào mặt Blink, chữ BEETLE!",
+   "why": "Blink vỡ lẽ"
+  },
+  {
+   "t": 13.23,
+   "kind": "kính lùi ra thấy cả Fizz và Blink; Fizz vỗ hai cánh ở \"wings\"",
+   "why": "điệp khúc 1: đếm cánh để tìm ruồi"
+  },
+  {
+   "t": 15.55,
+   "kind": "chụp → match cut qua sticker → trang sổ",
+   "why": "chuyển cảnh kính → sổ có chuyển động nối"
+  },
+  {
+   "t": 16.8,
+   "kind": "Blink bay vào, Albie đếm chân bằng trang giấy",
+   "why": "câu cửa miệng có hành động"
+  },
+  {
+   "t": 17.77,
+   "kind": "đẩy nhẹ: Blink lao vào trang đúng \"go!\", trang gợn sáng",
+   "why": "\"In you go!\""
+  },
+  {
+   "t": 18.997,
+   "kind": "lật trang về chiếc lá, máy đẩy vào Fizz nhấc cánh",
+   "why": "mở gag: Fizz bắt chước Blink"
+  },
+  {
+   "t": 20.077,
+   "kind": "rung máy, FIZZ!: đuôi Fizz chỉ ra một tia \"xì\"",
+   "why": "bất ngờ: ruồi không có tấm cánh, cũng không phát sáng"
+  },
+  {
+   "t": 20.580000000000002,
+   "kind": "lùi ra thấy cả ba: Miss Loupe chỉ Fizz, Fizz vỗ hai cánh, số 1, 2",
+   "why": "điệp khúc 2: trẻ đếm và đọc theo, nhạc chơi giai điệu"
+  },
+  {
+   "t": 22.858,
+   "kind": "đẩy vào Miss Loupe quay ra hỏi; Fizz cất cánh",
+   "why": "câu hỏi kết cho trẻ trả lời to"
+  },
+  {
+   "t": 24.05,
+   "kind": "chữ móc trở lại; Fizz bay một vòng, đáp về khung đầu",
+   "why": "vòng lặp liền"
+  }
+ ],
+ "secret": {
+  "kw": [
+   "wings",
+   "fly",
+   "cases",
+   "beetle"
   ]
  }
 }

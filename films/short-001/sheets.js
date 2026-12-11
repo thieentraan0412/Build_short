@@ -14,13 +14,13 @@ export function modelSheet(c, W, H) {
   label(c, 'SHORT-001 · cast used in this episode (shared rig, _shared/characters)', 40, 50, 38, C.ink, 'left');
   // Miss Loupe: các biểu cảm của tập
   label(c, 'MISS LOUPE', 40, 108, 26, C.berry, 'left');
-  [['happy', 'happy'], ['surprised', 'wow'], ['curious', 'guess'], ['thinking', 'hmm'], ['crosseyed', 'cross-eyed'], ['laugh', 'laugh'], ['explaining', 'explain']].forEach(([e, n], i) => {
+  [['happy', 'happy'], ['surprised', 'wow'], ['curious', 'guess'], ['excited', 'chorus'], ['crosseyed', 'tasted!'], ['laugh', 'laugh'], ['explaining', 'explain']].forEach(([e, n], i) => {
     const x = 120 + i * 175; cell(c, x - 80, 130, 160, 400, C.mintL);
     drawChar(c, BY.loupe, { x, y: 505, h: 290, expr: e, showFx: false }); label(c, n, x, 552, 22);
   });
   // Albie: ngủ → tỉnh → nói → tự tin
-  label(c, 'ALBIE (debut)', 1290, 108, 26, C.grape, 'left');
-  [['sleepy', 'asleep', { eye: { closed: 'line' }, mouth: 'flat' }], ['surprised', 'wakes up'], ['talk', '"In you go!"'], ['happy', 'holds still']].forEach(([e, n, E], i) => {
+  label(c, 'ALBIE', 1290, 108, 26, C.grape, 'left');
+  [['happy', 'Six legs?'], ['surprised', 'counts'], ['talk', '"In you go!"'], ['laugh', 'gulp!']].forEach(([e, n, E], i) => {
     const x = 1360 + i * 150; cell(c, x - 70, 130, 140, 400, C.skyL);
     drawChar(c, BY.albie, { x: x - 8, y: 470, h: 170, yaw: .32, expr: E || e, showFx: false, pose: e === 'talk' ? { page: [.72, -1.62, -.35] } : {} }); label(c, n, x, 552, 22);
   });

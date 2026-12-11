@@ -1,37 +1,84 @@
 [
  {
-  "t0": 0.1,
-  "t1": 4.349,
-  "text": "What if your socks could taste your snack? Let's zoom in!"
+  "t0": 2.9,
+  "t1": 4.1,
+  "text": "Let's zoom in!",
+  "em": [
+   "zoom"
+  ]
  },
  {
-  "t0": 4.4,
-  "t1": 8.683,
-  "text": "Its feet have tiny taste spots. It's sweet!"
+  "t0": 4.458,
+  "t1": 6.878,
+  "text": "Its feet have tiny taste spots.",
+  "em": [
+   "feet",
+   "taste"
+  ]
  },
  {
-  "t0": 8.75,
-  "t1": 11.656,
-  "text": "So out comes its curly straw!"
+  "t0": 7.63,
+  "t1": 9.19,
+  "text": "Sweet on the feet?",
+  "em": [
+   "sweet",
+   "feet"
+  ]
+ },
+ {
+  "t0": 9.41,
+  "t1": 10.83,
+  "text": "Out comes the straw!",
+  "em": [
+   "straw"
+  ]
  },
  {
   "t0": 11.75,
-  "t1": 13.55,
+  "t1": 12.95,
   "text": "Wow!"
  },
  {
   "t0": 14.6,
-  "t1": 17.497,
-  "text": "Six legs? In you go!"
+  "t1": 17.1,
+  "text": "Six legs? In you go!",
+  "em": [
+   "legs"
+  ]
  },
  {
-  "t0": 17.85,
-  "t1": 20.168000000000003,
-  "text": "Not my pages!"
+  "t0": 17.62,
+  "t1": 19.44,
+  "text": "Not my pages!",
+  "em": [
+   "pages"
+  ]
  },
  {
-  "t0": 20.45,
-  "t1": 22,
-  "text": "What would YOUR feet taste?"
+  "t0": 19.63,
+  "t1": 21.19,
+  "text": "Sweet on the feet?",
+  "em": [
+   "sweet",
+   "feet"
+  ]
+ },
+ {
+  "t0": 21.41,
+  "t1": 22.83,
+  "text": "Out comes the straw!",
+  "em": [
+   "straw"
+  ]
+ },
+ {
+  "t0": 23.38,
+  "t1": 24.7,
+  "text": "What would YOUR feet taste?",
+  "em": [
+   "your",
+   "feet",
+   "taste"
+  ]
  }
 ]

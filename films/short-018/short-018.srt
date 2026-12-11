@@ -1,0 +1,27 @@
+1
+00:00:03,149 --> 00:00:05,749
+One, two, three, four, five, six!
+
+2
+00:00:05,950 --> 00:00:07,810
+BZZT! Not a bug!
+
+3
+00:00:07,898 --> 00:00:10,038
+It's a tiny ice crystal!
+
+4
+00:00:10,130 --> 00:00:13,110
+Six icy arms, not six legs!
+
+5
+00:00:16,050 --> 00:00:17,890
+Now... zero arms!
+
+6
+00:00:18,130 --> 00:00:21,110
+Six icy arms, not six legs!
+
+7
+00:00:21,380 --> 00:00:23,120
+Can YOU count its arms?

@@ -1,51 +1,67 @@
 1
-00:00:00,050 --> 00:00:03,529
-Could you see behind your head? Hey! How did it see me?
+00:00:02,300 --> 00:00:03,620
+Hey! How did it see me?
 
 2
-00:00:03,900 --> 00:00:05,100
+00:00:04,458 --> 00:00:05,658
 Let's zoom in!
 
 3
-00:00:05,100 --> 00:00:07,300
+00:00:05,847 --> 00:00:08,407
 Its eyes cover most of its head!
 
 4
-00:00:07,300 --> 00:00:09,651
+00:00:08,439 --> 00:00:10,759
 So it sees almost all around!
 
 5
-00:00:10,750 --> 00:00:13,950
-Can I sneak up on it? Nope!
+00:00:11,880 --> 00:00:13,420
+Can I sneak up on it?
 
 6
-00:00:13,950 --> 00:00:16,228
-It can even fly backwards!
+00:00:14,057 --> 00:00:14,946
+Nope!
 
 7
-00:00:17,850 --> 00:00:20,672
-Each eye has thousands of tiny eyes!
+00:00:14,966 --> 00:00:17,026
+It can even fly backwards!
 
 8
-00:00:21,400 --> 00:00:23,200
-Hi, everybody!
+00:00:18,958 --> 00:00:21,938
+Each eye has thousands of tiny eyes!
 
 9
-00:00:25,550 --> 00:00:27,493
-That's a lot of Crumbs!
+00:00:22,000 --> 00:00:23,280
+Hi there, everybody!
 
 10
-00:00:29,550 --> 00:00:32,447
-Six legs? In you go!
+00:00:23,630 --> 00:00:26,610
+Big eyes, tiny eyes, flying backwards!
 
 11
-00:00:33,100 --> 00:00:36,228
-Can I hold the lens now? Not yet!
+00:00:27,018 --> 00:00:28,898
+That's a lot of Crumbs!
 
 12
-00:00:38,850 --> 00:00:40,650
-One, two, three, boo!
+00:00:30,400 --> 00:00:32,900
+Six legs? In you go!
 
 13
-00:00:41,450 --> 00:00:43,642
+00:00:33,950 --> 00:00:35,630
+Can I hold the lens now?
+
+14
+00:00:35,650 --> 00:00:37,250
+Not yet, Crumb!
+
+15
+00:00:39,850 --> 00:00:41,200
+One, two, three, boo!
+
+16
+00:00:42,030 --> 00:00:45,010
+Big eyes, tiny eyes, flying backwards!
+
+17
+00:00:45,418 --> 00:00:47,658
 Can YOU see who's behind me?

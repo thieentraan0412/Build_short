@@ -1,47 +1,67 @@
 1
-00:00:00,100 --> 00:00:03,954
-Could you smell with your fingers? Ants can! Well, sort of!
+00:00:02,380 --> 00:00:03,820
+Ants can! Well, sort of!
 
 2
-00:00:04,125 --> 00:00:06,432
-Big secrets of tiny bugs!
+00:00:05,066 --> 00:00:07,046
+This is Crumb, the ant!
 
 3
-00:00:06,500 --> 00:00:09,899
-This is Crumb, the ant! Let's zoom in!
+00:00:07,209 --> 00:00:08,409
+Let's zoom in!
 
 4
-00:00:10,000 --> 00:00:12,192
+00:00:08,816 --> 00:00:11,636
 Ants sniff with their antennae!
 
 5
-00:00:13,500 --> 00:00:15,300
+00:00:12,030 --> 00:00:13,230
 Tap, tap, hello!
 
 6
-00:00:17,000 --> 00:00:19,828
-So, they follow a map? Nope!
+00:00:14,747 --> 00:00:16,227
+So, they follow a map?
 
 7
-00:00:20,200 --> 00:00:22,290
-They follow a smell trail!
+00:00:16,816 --> 00:00:17,860
+Nope!
 
 8
-00:00:30,300 --> 00:00:32,636
-Some ants keep tiny cows!
+00:00:17,880 --> 00:00:19,900
+They follow a smell trail!
 
 9
-00:00:38,000 --> 00:00:40,897
-Six legs? In you go!
+00:00:20,130 --> 00:00:23,030
+Sniff with antennae, follow the trail!
 
 10
-00:00:41,200 --> 00:00:44,328
-Can I hold the lens? Not yet!
+00:00:25,687 --> 00:00:27,947
+Some ants keep tiny cows!
 
 11
-00:00:47,500 --> 00:00:49,300
-I can carry it!
+00:00:28,098 --> 00:00:29,918
+They give sweet drops, like milk!
 
 12
-00:00:50,550 --> 00:00:52,000
+00:00:31,450 --> 00:00:33,950
+Six legs? In you go!
+
+13
+00:00:34,850 --> 00:00:36,250
+Can I hold the lens?
+
+14
+00:00:36,450 --> 00:00:38,050
+Not yet, Crumb!
+
+15
+00:00:38,800 --> 00:00:40,120
+I can carry it!
+
+16
+00:00:42,130 --> 00:00:45,030
+Sniff with antennae, follow the trail!
+
+17
+00:00:45,130 --> 00:00:47,110
 What can YOU smell right now?

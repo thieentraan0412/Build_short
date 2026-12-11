@@ -1,0 +1,20 @@
+{
+ "L06": {
+  "emo": "calm",
+  "k": 0.9,
+  "range_before": 5.6,
+  "range_after": 5.2,
+  "median_hz": 249.3,
+  "em_words": 0,
+  "version": 1
+ },
+ "L09": {
+  "emo": "startled",
+  "k": 0.9,
+  "range_before": 6.0,
+  "range_after": 11.2,
+  "median_hz": 258.2,
+  "em_words": 0,
+  "version": 1
+ }
+}

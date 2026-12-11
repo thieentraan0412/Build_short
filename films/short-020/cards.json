@@ -1,0 +1,122 @@
+[
+ {
+  "t0": 3.918,
+  "t1": 5.198,
+  "text": "Let's zoom in!",
+  "em": [
+   "zoom"
+  ]
+ },
+ {
+  "t0": 5.347,
+  "t1": 6.807,
+  "text": "One, two, three, four,"
+ },
+ {
+  "t0": 6.827,
+  "t1": 9.767,
+  "text": "five, six, seven, eight legs!",
+  "em": [
+   "eight",
+   "legs"
+  ]
+ },
+ {
+  "t0": 9.87,
+  "t1": 13.49,
+  "text": "Bugs have six legs. Spiders have eight!",
+  "em": [
+   "six",
+   "eight"
+  ]
+ },
+ {
+  "t0": 13.539,
+  "t1": 15.959,
+  "text": "Bugs have three body parts.",
+  "em": [
+   "three",
+   "parts"
+  ]
+ },
+ {
+  "t0": 16.239,
+  "t1": 17.659,
+  "text": "Spiders have two!",
+  "em": [
+   "two"
+  ]
+ },
+ {
+  "t0": 18.08,
+  "t1": 21.12,
+  "text": "Eight legs, two parts? Not a bug!",
+  "em": [
+   "eight",
+   "two",
+   "bug"
+  ]
+ },
+ {
+  "t0": 22.384,
+  "t1": 24.044,
+  "text": "Wow! Eight of me!",
+  "em": [
+   "eight"
+  ]
+ },
+ {
+  "t0": 24.794,
+  "t1": 27.194,
+  "text": "Many spiders have eight eyes!",
+  "em": [
+   "eight",
+   "eyes"
+  ]
+ },
+ {
+  "t0": 29.45,
+  "t1": 31.31,
+  "text": "BZZT! Not a bug!",
+  "em": [
+   "not"
+  ]
+ },
+ {
+  "t0": 32.25,
+  "t1": 33.91,
+  "text": "Wow! A silk sticker!",
+  "em": [
+   "silk"
+  ]
+ },
+ {
+  "t0": 35.4,
+  "t1": 37.26,
+  "text": "Is it my turn yet?"
+ },
+ {
+  "t0": 37.35,
+  "t1": 38.55,
+  "text": "Nope!"
+ },
+ {
+  "t0": 40.122,
+  "t1": 43.13,
+  "text": "Eight legs, two parts? Not a bug!",
+  "em": [
+   "eight",
+   "two",
+   "bug"
+  ]
+ },
+ {
+  "t0": 43.15,
+  "t1": 45.27,
+  "text": "Spider legs, six or eight?",
+  "em": [
+   "legs",
+   "eight"
+  ]
+ }
+]

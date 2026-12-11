@@ -1,5 +1,7 @@
 # SHORT-009 · Bảng cue âm thanh (hình ↔ tiếng)
 
+> **Cập nhật 26/11/2026 (dựng lại theo chuẩn 11/2026b):** bảng dưới đây là của bản 24 s. Bản 25 s đổi mốc theo `HIT` trong `timeline.js` (đọc từ mốc từ thật của câu: số đếm ở "two", "wings" / "wing", "cases", "on", "top"); bỏ khoảng khựng `hush` và "Nice try, Fizz!"; thêm tiếng chữ móc thu (`shrink`), chữ bật (`textpop`), mở điệp khúc (`chorus`), kính lia về Fizz (`widen`), Fizz vỗ cánh theo điệp khúc (`flap`, chuỗi `flaps1` / `flaps2`), Blink khúc khích (`giggle`), máy đẩy (`push`); tiếng vo ve dưới lời đưa lên dải cao. Bảng SFX hiện hành *(sinh tự động)*: [`SOUND-PLAN.md`](SOUND-PLAN.md) mục SFX Timeline.
+
 Mọi tiếng động đặt theo sự kiện trong `timeline.js` (`EV`) → `events.json` → `mix.py` (bảng `SFX`). Tiếng nằm dưới lời thì ở dải cao và nhỏ, hoặc ở dải trầm; tiếng động nhường giọng bằng `toon.duck`. Mỗi chuyển cảnh một tiếng riêng.
 
 | Giây | Hình | Tiếng | Hàm |

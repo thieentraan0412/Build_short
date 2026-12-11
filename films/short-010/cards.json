@@ -1,67 +1,149 @@
 [
  {
-  "t0": 0.05,
-  "t1": 3.529,
-  "text": "Could you see behind your head? Hey! How did it see me?"
+  "t0": 2.3,
+  "t1": 3.62,
+  "text": "Hey! How did it see me?",
+  "em": [
+   "how"
+  ]
  },
  {
-  "t0": 3.9,
-  "t1": 5.1,
-  "text": "Let's zoom in!"
+  "t0": 4.458,
+  "t1": 5.658,
+  "text": "Let's zoom in!",
+  "em": [
+   "zoom"
+  ]
  },
  {
-  "t0": 5.1,
-  "t1": 7.3,
-  "text": "Its eyes cover most of its head!"
+  "t0": 5.847,
+  "t1": 8.407,
+  "text": "Its eyes cover most of its head!",
+  "em": [
+   "eyes",
+   "head"
+  ]
  },
  {
-  "t0": 7.3,
-  "t1": 9.651,
-  "text": "So it sees almost all around!"
+  "t0": 8.439,
+  "t1": 10.759,
+  "text": "So it sees almost all around!",
+  "em": [
+   "all",
+   "around"
+  ]
  },
  {
-  "t0": 10.75,
-  "t1": 13.95,
-  "text": "Can I sneak up on it? Nope!"
+  "t0": 11.88,
+  "t1": 13.42,
+  "text": "Can I sneak up on it?",
+  "em": [
+   "sneak"
+  ]
  },
  {
-  "t0": 13.95,
-  "t1": 16.228,
-  "text": "It can even fly backwards!"
+  "t0": 14.057,
+  "t1": 14.946,
+  "text": "Nope!"
  },
  {
-  "t0": 17.85,
-  "t1": 20.672000000000004,
-  "text": "Each eye has thousands of tiny eyes!"
+  "t0": 14.966,
+  "t1": 17.026,
+  "text": "It can even fly backwards!",
+  "em": [
+   "fly",
+   "backwards"
+  ]
  },
  {
-  "t0": 21.4,
-  "t1": 23.2,
-  "text": "Hi, everybody!"
+  "t0": 18.958,
+  "t1": 21.938,
+  "text": "Each eye has thousands of tiny eyes!",
+  "em": [
+   "thousands",
+   "tiny"
+  ]
  },
  {
-  "t0": 25.55,
-  "t1": 27.493000000000002,
-  "text": "That's a lot of Crumbs!"
+  "t0": 22,
+  "t1": 23.28,
+  "text": "Hi there, everybody!",
+  "em": [
+   "everybody"
+  ]
  },
  {
-  "t0": 29.55,
-  "t1": 32.447,
-  "text": "Six legs? In you go!"
+  "t0": 23.63,
+  "t1": 26.61,
+  "text": "Big eyes, tiny eyes, flying backwards!",
+  "em": [
+   "big",
+   "eyes",
+   "tiny",
+   "eyes",
+   "backwards"
+  ]
  },
  {
-  "t0": 33.1,
-  "t1": 36.228,
-  "text": "Can I hold the lens now? Not yet!"
+  "t0": 27.018,
+  "t1": 28.898,
+  "text": "That's a lot of Crumbs!",
+  "em": [
+   "lot",
+   "crumbs"
+  ]
  },
  {
-  "t0": 38.85,
-  "t1": 40.65,
-  "text": "One, two, three, boo!"
+  "t0": 30.4,
+  "t1": 32.9,
+  "text": "Six legs? In you go!",
+  "em": [
+   "legs"
+  ]
  },
  {
-  "t0": 41.45,
-  "t1": 43.642,
-  "text": "Can YOU see who's behind me?"
+  "t0": 33.95,
+  "t1": 35.63,
+  "text": "Can I hold the lens now?",
+  "em": [
+   "hold"
+  ]
+ },
+ {
+  "t0": 35.65,
+  "t1": 37.25,
+  "text": "Not yet, Crumb!",
+  "em": [
+   "yet"
+  ]
+ },
+ {
+  "t0": 39.85,
+  "t1": 41.2,
+  "text": "One, two, three, boo!",
+  "em": [
+   "three"
+  ]
+ },
+ {
+  "t0": 42.03,
+  "t1": 45.01,
+  "text": "Big eyes, tiny eyes, flying backwards!",
+  "em": [
+   "big",
+   "eyes",
+   "tiny",
+   "eyes",
+   "backwards"
+  ]
+ },
+ {
+  "t0": 45.418,
+  "t1": 47.658,
+  "text": "Can YOU see who's behind me?",
+  "em": [
+   "you",
+   "behind"
+  ]
  }
 ]

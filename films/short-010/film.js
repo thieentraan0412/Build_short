@@ -2,17 +2,22 @@
 // móc và gag là cùng một sân khấu bờ ao; cuối phim mọi nhân vật và máy quay trở về đúng khung đầu (Crumb lại rón rén, Zip đậu trên vành kính).
 // Công thức tập A 45 s (PHAN-TICH-SHORTS/KE-HOACH-NANG-CAP.md §3): logo 0,8 s lồng vào cú lao vào kính (titleSting), ô sticker "1 2 3"
 // (stickerSlots), kính lớn có máy trôi, cảnh đặc trưng phủ cả khung, câu cửa miệng có hành động (albumGulp), phụ đề ở vùng an toàn (SAFE.subY).
+// (26/11/2026, chuẩn 11/2026b theo SHORT-016) chữ móc ở giữa phía trên (hookStack), máy đặt cao trong 3 s đầu để mặt Zip, Miss Loupe và
+// Crumb đứng dưới chữ; kính lớn ghi độ phóng / lia trong kính (loupe … { mag, pan }); biểu cảm của Miss Loupe theo màu câu (tune.mode);
+// điệp khúc 1: hàng nghìn Crumb tí hon trong mắt kép nhảy theo ba cụm từ, ô sticker sáng theo; điệp khúc 2: ba sticker bí mật bật lên
+// trên trời, Crumb nhảy theo, Zip bay lùi một vòng ở "flying backwards". Phong cách nhân vật v2 (CHARACTER-BIBLE §10), mặt luôn vui.
+import { LOOK } from '/_shared/characters/look.js';
 import { C, REC, circle, ell, rrect, ground, popText, subFont, clamp, lerp, seg, back, eo, TAU } from '/_shared/kit.js';
 import { drawChar } from '/_shared/characters/stage.js';
-import { LOOK } from '/_shared/characters/look.js';
-LOOK.cheer = true;   // (14/11/2026) mặt nhân vật luôn vui tươi (QUALITY.md, mục "Vui tươi"); tập này giữ phong cách nét v1
 import { BY } from '/_shared/characters/cast/index.js';
 import { star } from '/_shared/characters/face.js';
-import { makeTalk, blinkAt, ex, rigPt, look, toScreen, loupe, ARM, badge, shadow, subtitle, LENS_UP, hookTitle, stickerMatchCut, snapFlash, SAFE,
+import { makeTalk, blinkAt, ex, rigPt, look, toScreen, loupe, ARM, badge, shadow, subtitle, LENS_UP, hookTitle, hookStack, stickerMatchCut, snapFlash, SAFE,
   titleSting, stickerSlots, flyBadge, albumGulp } from '/_shared/episode.js';
 import { N, groundY, pondSky, pondBank, STONE, stoneTop, REED, reedTip, viewRing, rewind, facets, bigWord } from './props.js';
-import { LINES, CARDS, DUR, HIT } from './timeline.js';
+import { LINES, CARDS, DUR, HIT, CH_WORDS } from './timeline.js';
 import { track, ss, ei } from '/core/lib.js';
+LOOK.v = 2;          // (11/2026b) phong cách nhân vật v2
+LOOK.cheer = true;   // mặt nhân vật luôn vui tươi (QUALITY.md §5, stage.js cheerExpr)
 
 const K = keys => track(keys);
 const T = makeTalk(LINES);
@@ -24,6 +29,12 @@ const arc = (a, b, u, h) => [lerp(a[0], b[0], u), lerp(a[1], b[1], u) - h * 4 * 
 const line = id => LINES.find(l => l.id === id);
 const W = (t, a, b) => ss(seg(t, a, b));                                         // 0→1 êm trong [a, b]
 const BAND = (t, a, b, f = .2) => ss(seg(t, a, a + f)) * (1 - ss(seg(t, b - f, b)));   // 0→1→0
+// (11/2026b) không ai hát: màu biểu cảm của Miss Loupe lấy từ tune.mode của câu nói theo phách
+const lineAt = t => LINES.find(l => t >= l.t && t < l.t + l.dur + .1);
+const singExpr = t => { const l = lineAt(t); if (!l || l.who !== 'loupe') return null; const m = (l.sung || l.tune || {}).mode || 'speak'; return m === 'sing' ? 'excited' : m === 'half-sing' ? 'happy' : m === 'sing-talk' ? 'explaining' : null; };
+const CH1W = CH_WORDS('L17'), CH2W = CH_WORDS('L18');                          // đầu ba cụm của hai lần điệp khúc (big eyes · tiny eyes · flying backwards)
+const chunk = (t, W3) => W3.filter(w => t >= w - .04).length;                    // cụm từ đang đọc (0: chưa vào điệp khúc)
+const CH_SLOT = [0, 2, 1];                                                        // cụm → ô sticker: mắt quanh đầu · nghìn ô mắt · bay lùi
 
 /* ================= nhân vật ================= */
 // Crumb: kiến con hổ phách. tip: rón rén (nhón chân, bước cao, chậm) · sit: ngồi bệt · arms: dáng hai tay
@@ -62,12 +73,20 @@ const LS = { x: 560, r: 100 }, ZK = 80, CK = 80;
 const TT = t => (t > 30 ? t - DUR : t);                                           // giờ của móc, kéo dài về trước điểm lặp (t âm = cuối phim)
 const CAM = K([[-2.8, [700, 990, 1.55]], [-1.4, [560, 985, 1.58]], [0, [500, 975, 1.62]], [.6, [505, 978, 1.66]], [1.4, [510, 976, 1.68]], [1.95, [495, 966, 1.64]],
   [2.7, [520, 960, 1.6]], [3.0, [540, 955, 1.62]]]);
-const GCAM = K([[HIT.flip[1], [700, 985, 1.6]], [35.2, [690, 985, 1.62]], [36.5, [720, 985, 1.6]], [38.0, [760, 985, 1.58]], [39.4, [745, 985, 1.58]], [40.6, [730, 985, 1.6]],
-  [HIT.home[0], [700, 990, 1.55]]]);
+// gag (theo mốc của HIT): xin kính · rón rén tới cỏ nến · "boo!" · (11/2026b) điệp khúc 2: lùi ra, ngẩng lên ba sticker trên trời · câu hỏi kết
+const L14_ = line('L14'), L16_ = line('L16');
+const GCAM = K([[HIT.flip[1], [700, 985, 1.6]], [L14_.t + .3, [690, 985, 1.62]], [HIT.notice + .2, [720, 985, 1.6]], [HIT.tiptoe[1] - .1, [760, 985, 1.58]],
+  [HIT.boo - .4, [745, 985, 1.58]], [HIT.giggle[0], [730, 985, 1.6]], [HIT.giggle[1] + .1, [728, 980, 1.6]], [HIT.ch2[0] + .45, [712, 958, 1.5]],
+  [L16_.t - .1, [708, 965, 1.5]], [HIT.home[0], [700, 990, 1.55]]]);
+// (11/2026b) móc: máy đặt cao (nhìn lên trời) để chữ móc ở giữa phía trên và mặt Zip, Miss Loupe, Crumb ở dưới chữ; chữ rời đi thì máy hạ về
+// bố cục cũ. Cuối phim (sau khi tấm phụ đề cuối tắt) máy nâng lên đúng như khung đầu (vòng lặp).
+const HIGH = tt => W(tt, -.72, 0) * (1 - W(tt, HIT.titleOut[0], HIT.titleOut[0] + .55));   // nâng sau khi tấm phụ đề cuối tắt (không che mặt)
 function pondCam(t) {
-  const base = t > 30 && t < HIT.home[0] ? GCAM(t) : CAM(TT(t));
+  const base = t > 30 && t < HIT.home[0] ? GCAM(t) : CAM(TT(t)), hi = t > 30 && t < HIT.home[0] ? 0 : HIGH(TT(t));
   const sh = decay(t, [HIT.startle, HIT.sit, HIT.jump, HIT.fall], 9);
-  const [cx, cy, z] = base; return { cx: cx + 6 * Math.sin(t * 47) * sh, cy: cy + 5 * Math.sin(t * 39) * sh, z };
+  const nudge = CH2W.reduce((a, w) => a + ss(seg(t, w - .1, w + .3)), 0) * BAND(t, HIT.ch2[0], L16_.t, .3);   // điệp khúc 2: mỗi cụm từ máy nhích vào một nấc
+  const [cx, cy, z] = base;
+  return { cx: cx + 6 * Math.sin(t * 47) * sh, cy: cy - 185 * hi - 12 * nudge + 5 * Math.sin(t * 39) * sh, z: z - .12 * hi + .04 * nudge };
 }
 function lensPond(t) {                                                         // kính của Miss Loupe (toạ độ cảnh)
   const tt = TT(t), wx = LS.x, wy = groundY(LS.x) - LENS_UP * LS.r, j = decay(t, [HIT.startle], 5);
@@ -78,15 +97,20 @@ function loupePondE(t) {
   const talk = talkAt(t), tt = TT(t);
   if (t < 4) {
     const turned = W(t, HIT.turn[0], HIT.turn[1]);
-    const name = t > HIT.startle && t < HIT.startle + .5 ? 'surprised' : talk ? 'explaining' : turned > .5 ? 'curious' : 'happy';
+    const name = t > HIT.startle && t < HIT.startle + .5 ? 'surprised' : talk ? (singExpr(t) || 'explaining') : turned > .5 ? 'curious' : 'happy';
     return { E: ex(BY.loupe, name, { talk, look: turned > .5 ? [-.8, .15] : [0, 0], blink: talk ? 0 : blinkAt(t) }), pose: t > HIT.startle && t < HIT.startle + .45 ? ARM.up : talk ? ARM.wave : ARM.peer };
+  }
+  const inCh = t > HIT.ch2[0] && t < HIT.ch2[1], kc = chunk(t, CH2W);
+  if (inCh) {                                                                     // (11/2026b) điệp khúc 2: đọc theo phách, tay đổi theo từng cụm, ngẩng lên sticker
+    const name = talk ? (singExpr(t) || 'excited') : 'laugh';
+    return { E: ex(BY.loupe, name, { talk, look: [.25, -.55], blink: talk ? 0 : blinkAt(t) }), pose: kc % 2 ? ARM.up : ARM.wave };
   }
   if (t < HIT.home[0]) {
     const lk = t < HIT.notice ? [-.8, .3] : t < HIT.zipOut[1] ? [.6, .2] : t < HIT.zipBack[1] ? [.8, 0] : [.5, .2];
-    const name = talk ? (t > HIT.lensUp[0] ? 'wink' : 'explaining') : t > HIT.jump && t < HIT.giggle[1] ? 'laugh' : t > HIT.zipOut[0] && t < HIT.zipOut[1] + .4 ? 'surprised' : 'happy';
+    const name = talk ? (t > HIT.lensUp[0] ? 'wink' : (singExpr(t) || 'explaining')) : t > HIT.jump && t < HIT.ch2[0] ? 'laugh' : t > HIT.zipOut[0] && t < HIT.zipOut[1] + .4 ? 'surprised' : 'happy';
     return { E: ex(BY.loupe, name, { talk, look: lk, blink: talk || name === 'wink' ? 0 : blinkAt(t) }), pose: t > HIT.lensUp[0] && t < HIT.pout[1] ? ARM.up : ARM.peer };
   }
-  const name = talk ? 'explaining' : 'happy';
+  const name = talk ? (singExpr(t) || 'explaining') : 'happy';
   return { E: ex(BY.loupe, name, { talk, look: [0, 0], blink: talk ? 0 : blinkAt(tt) }), pose: talk ? ARM.wave : ARM.peer };
 }
 // Crumb ở bờ ao. Móc: rón rén phải (x = 330 + 45·t), giật mình, ngồi bệt chỉ Zip. Gag: xin cầm kính, xìu, rón rén tới cỏ nến, "boo!", giật bắn, chạy về sau lưng Miss Loupe.
@@ -121,6 +145,15 @@ function crumbPond(t) {
     s.x = 830 - 20 * u; s.hop = 1.0 * Math.sin(Math.PI * u) * (1 - sit); s.sit = sit; s.yaw = lerp(.9, -.5, W(t, HIT.jump, HIT.jump + .2)); s.arms = sit > .5 ? ARMS.rest : ARMS.up;
     s.E = t < HIT.fall ? crumbE('surprised', t, { look: [-.8, -.4] }) : crumbE('laugh', t);
     s.hop += sit > .5 ? .04 * Math.abs(Math.sin(t * 14)) * (t < HIT.giggle[1]) : 0;
+    // (11/2026b) điệp khúc 2: Crumb đứng dậy, nhảy theo từng cụm từ (giơ tay · nhón chân · ngả người lùi), nhìn sticker trên trời
+    const up = W(t, HIT.ch2[0] - .35, HIT.ch2[0] + .05);
+    if (up > 0) {
+      const k = chunk(t, CH2W), w = k ? CH2W[k - 1] : HIT.ch2[0], j = Math.sin(Math.PI * seg(t, w, w + .32));
+      s.sit = sit * (1 - up); s.yaw = lerp(-.5, .35, up); s.hop = .45 * j * (k > 0);
+      s.arms = k === 1 ? ARMS.up : k === 2 ? ARMS.sneak : k === 3 ? ARMS.wave : ARMS.rest; s.tip = k === 2 ? 1 : 0; s.ph = (t - w) / .5;
+      s.lean = k === 3 ? -.18 * ss(seg(t, w, w + .25)) : 0; s.x = 810 + (k === 3 ? 26 * ss(seg(t, w, w + .5)) : 0);
+      s.E = crumbE(k ? 'excited' : 'laugh', t, { look: [-.2, -.85] });
+    }
     return s;
   }
   // chạy về sau lưng Miss Loupe (đi sau cô), quay mặt lại, rồi nối vào dáng rón rén của khung đầu
@@ -161,17 +194,21 @@ function zipPond(t) {
     s.E = zipE(turn > .5 ? 'laugh' : 'happy', t, { look: [turn > .5 ? .8 : -.6, .2] });
     return s;
   }
-  // về đậu lên vành kính (khớp khung đầu)
-  const h = [680 + 10 * Math.sin(t * 2), 995 + 8 * Math.sin(t * 3.1)], u = W(t, HIT.land[0], HIT.land[1]), p = arc(h, rim, u, 90);
+  // về đậu lên vành kính (khớp khung đầu). (11/2026b) Điệp khúc 2: Zip bay lên cao giữa khung, ở "flying backwards" bay lùi một đoạn (đuôi đi trước)
+  const c2 = BAND(t, HIT.ch2[0] - .2, HIT.home[0] + .3, .45), c3 = CH2W[2], bk = Math.sin(Math.PI * seg(t, c3, c3 + 1.1));
+  const h = [680 + 10 * Math.sin(t * 2) - 90 * c2 + 120 * bk * c2, 995 + 8 * Math.sin(t * 3.1) - 150 * c2], u = W(t, HIT.land[0], HIT.land[1]), p = arc(h, rim, u, 90);
   s.x = p[0]; s.y = p[1]; s.fly = u < .97 ? 1 : 0; s.blur = 1 - u; s.yaw = lerp(1.1, 0, W(t, HIT.land[0], HIT.land[1] - .1)); s.peek = lerp(0, -.45, u);
-  s.E = zipE('happy', t, { look: [lerp(.6, -.9, u), .1] });
+  if (bk > .02 && c2 > .5) { s.yaw = -1.2; s.blur = 0; s.curl = .2 * bk; s.rew = [bk, 1]; }
+  s.E = zipE(c2 > .5 ? 'laugh' : 'happy', t, { look: c2 > .5 ? [-.3, .3] : [lerp(.6, -.9, u), .1] });
   return s;
 }
 function pondWorld(c, t) {
   pondSky(c, t, { waggle: t > 30 ? seg(t, HIT.waggle[0], HIT.waggle[1]) : null, rollo: t > 30 ? seg(t, HIT.rollo[0], HIT.rollo[1]) : null });
   pondBank(c, t);
 }
-const HOOK_TITLE = [{ text: 'BEHIND', y: 270, px: 172, fill: C.lemon, shadow: C.ink, t0: HIT.words[0] }, { text: 'YOU?!', y: 450, px: 196, fill: C.pink, shadow: C.ink, t0: HIT.words[1] }];
+// (11/2026b) chữ móc ở giữa phía trên (hookStack): mặt Zip, Miss Loupe, Crumb ở dưới chữ trong 3 s đầu
+const HOOKT = hookStack([{ text: 'BEHIND', px: 172, fill: C.lemon, shadow: C.ink, t0: HIT.words[0] }, { text: 'YOU?!', px: 196, fill: C.pink, shadow: C.ink, t0: HIT.words[1] }], 610);
+const HOOK_TITLE = HOOKT.lines;
 function sPond(c, t, o = {}) {
   const cam = pondCam(t), L = lensPond(t), cs = crumbPond(t), zs = zipPond(t), le = loupePondE(t);
   look(c, cam, () => {
@@ -187,7 +224,7 @@ function sPond(c, t, o = {}) {
     const bp = toScreen(cam, 820, 760);
     bigWord(c, 'BOO!', bp[0] - 40, bp[1] - 40, 150, C.tang, t, HIT.boo, HIT.boo + 2.0, { rot: -.12 });
   }
-  if (!o.noTitle && t < 4) hookTitle(c, HOOK_TITLE, t, { gone: W(t, HIT.titleOut[0], HIT.titleOut[1]), cy: 400, wob: decay(t, [HIT.startle], 5) * .05 * Math.sin(t * 16) });
+  if (!o.noTitle && t < HIT.titleOut[1] + .05) hookTitle(c, HOOK_TITLE, t, { gone: W(t, HIT.titleOut[0], HIT.titleOut[1]), cy: HOOKT.cy, wob: decay(t, [HIT.startle], 5) * .05 * Math.sin(t * 16) });
 }
 
 /* ================= KÍNH LỚN (3,8–28,4 s): Zip trên hòn đá ================= */
@@ -284,14 +321,18 @@ function lensChars(c, t, V) {
 function reflPose(t, d, i, j) {
   if (i === 2 && j === -6) return { key: 'loupe', draw: cc => drawChar(cc, BY.loupe, { x: 0, y: 0, k: 44, yaw: 0, showFx: false, expr: ex(BY.loupe, 'laugh') }) };   // chi tiết để xem lại: một ô phản chiếu Miss Loupe
   const lag = d * .45, tt = t - lag;
-  const wv = BAND(tt, HIT.wave[0] + .3, HIT.wave[1], .25), sd = BAND(tt, HIT.side[0], HIT.side[1] + .1, .15), tg = BAND(tt, HIT.tongue[0], HIT.tongue[1] + .3, .15);
-  const wph = Math.floor(((tt - HIT.wave[0]) * 6) % 2 + 2) % 2, tph = Math.floor(((tt - HIT.side[0]) / .4) % 2 + 2) % 2;
-  const state = tg > .5 ? 'tongue' : wv > .5 ? 'wave' + wph : sd > .5 ? 'tip' + tph : 'rest';
+  const wv = BAND(tt, HIT.wave[0] + .3, HIT.wave[1], .25), tg = BAND(tt, HIT.tongue[0], HIT.tongue[1] + .3, .15);
+  // (11/2026b) điệp khúc 1: nghìn Crumb tí hon nhảy theo ba cụm từ (lan từ giữa ra): "big eyes" giơ tay nhảy · "tiny eyes" nhón chân · "flying backwards" ngả người lùi
+  const k = tt >= HIT.ch1[0] - .05 && tt < HIT.ch1[1] ? Math.max(1, chunk(tt, CH1W)) : 0, w = k ? CH1W[k - 1] : 0, ph = Math.floor(((tt - w) / .25) % 2 + 2) % 2;
+  const wph = Math.floor(((tt - HIT.wave[0]) * 6) % 2 + 2) % 2;
+  const state = tg > .5 ? 'tongue' : k === 1 ? 'up' + ph : k === 2 ? 'tip' + ph : k === 3 ? 'back' + ph : wv > .5 ? 'wave' + wph : 'rest';
   return { key: state, draw: cc => {
     const o = { k: 52, yaw: 0, E: ex(BY.crumb, 'happy'), arms: ARMS.rest };
     if (state === 'tongue') { o.E = ex(BY.crumb, 'crosseyed'); o.arms = ARMS.shrug; }
     else if (state.startsWith('wave')) { o.E = ex(BY.crumb, 'laugh'); o.arms = state === 'wave0' ? { armL: [-.4, -1.0, .45], armR: [.85, -2.45, .3] } : { armL: [-.4, -1.0, .45], armR: [.45, -2.6, .4] }; }
-    else if (state.startsWith('tip')) { o.arms = ARMS.sneak; o.tip = 1; o.ph = state === 'tip0' ? .25 : .75; o.E = ex(BY.crumb, 'confident'); }
+    else if (state.startsWith('up')) { o.E = ex(BY.crumb, 'laugh'); o.arms = ARMS.up; o.hop = state === 'up1' ? .22 : 0; }
+    else if (state.startsWith('tip')) { o.arms = ARMS.sneak; o.tip = 1; o.ph = state === 'tip0' ? .25 : .75; o.E = ex(BY.crumb, 'excited'); }
+    else if (state.startsWith('back')) { o.arms = state === 'back0' ? ARMS.wave : ARMS.shrug; o.lean = -.28; o.E = ex(BY.crumb, 'laugh'); }
     crumbAt(cc, 0, 0, o.k, { ...o, yaw: .15 });
   } };
 }
@@ -299,7 +340,7 @@ function reflPose(t, d, i, j) {
 /* ---------- máy và kính lớn ---------- */
 function lensBig(t) {
   const sh = decay(t, [HIT.flop, HIT.pounce], 10) * 4;
-  const bo = BAND(t, 4.9, 9.7, .4);   // (14/11/2026) bí mật 1 và vòng nhìn: kính nhún theo phách (120 BPM) và lắc nhẹ, để hình không đứng yên dưới lời
+  const bo = BAND(t, HIT.eyesGlow[0] - .25, HIT.snap1 - .25, .4);   // (14/11/2026) bí mật 1 và vòng nhìn: kính nhún theo phách và lắc nhẹ, để hình không đứng yên dưới lời
   return { x: 540 + 12 * Math.sin(t * 1.3) + 18 * bo * Math.sin(t * Math.PI * 1.8) + sh * Math.sin(t * 50), y: 690 + 10 * Math.sin(t * 1.7) - 14 * bo * Math.abs(Math.sin(t * Math.PI * 2)),
     r: 310 + 6 * Math.sin(t * 2.1) + 7 * bo * Math.sin(t * Math.PI * 4) };
 }
@@ -314,34 +355,39 @@ function lensView(t) {
   // kính phình ra phủ cả khung (r 1320, tâm khung); rồi lùi về đúng đường cũ.
   const L = lensBig(t), lc = lensCam(t), z0 = BASE.z;
   const dIn = W(t, HIT.dive[0], HIT.dive[1]), dOut = W(t, HIT.out[0], HIT.out[1]), d = dIn * (1 - dOut);
-  const grow = W(t, 18.95, 19.75) * (1 - W(t, HIT.out[0], HIT.out[1] - .2));
+  const grow = W(t, HIT.dive[0] + 1.1, HIT.dive[1] + .15) * (1 - W(t, HIT.out[0], HIT.out[1] - .2));
   const [fx, fy, mag] = t < HIT.dive[0] ? FOCUS(t) : t < HIT.out[0] ? FOCUS(HIT.settle[1]) : [650, 1095, 1.45];
   const dome = domeOf(zipLens(Math.min(t, HIT.stamp2)), 1), drift = [12 * Math.sin(t * .5), 10 * Math.sin(t * .7)];
-  const S = Math.exp(lerp(Math.log(mag * z0), Math.log(FAR * z0), d)), P = [lerp(fx, dome[0] + drift[0] / (S / z0), d), lerp(fy, dome[1] + drift[1] / (S / z0), d)];
+  // (11/2026b) điệp khúc 1: mỗi cụm từ máy nhích vào mắt kép một nấc (nhịp đổi hình), rồi trả về khi kính lùi ra
+  const kz = CH1W.reduce((a, w) => a + ss(seg(t, w - .1, w + .3)), 0) * (1 - W(t, HIT.ch1[1], HIT.out[0] + .1));
+  const S = Math.exp(lerp(Math.log(mag * z0), Math.log(FAR * z0), d)) * (1 + .06 * kz * d), P = [lerp(fx, dome[0] + drift[0] / (S / z0), d), lerp(fy, dome[1] + drift[1] / (S / z0), d)];
   const Lg = { x: lerp(L.x, 540, grow), y: lerp(L.y, 960, grow), r: lerp(L.r, 1320, ei(grow)) };
   const grid = clamp((S / z0 - 7) / 10) * W(t, HIT.grid[0], HIT.grid[1]);
   const refl = W(t, HIT.refl[0], HIT.refl[1]) * (1 - W(t, HIT.out[0] + .3, HIT.out[1]));
   const view = [P[0] - Lg.x / S, P[1] - Lg.y / S, P[0] + (1080 - Lg.x) / S, P[1] + (1920 - Lg.y) / S];   // khung hình trong toạ độ cảnh (bỏ ô ngoài khung)
-  return { L: Lg, S, P, grow, d, outer: lc, grid, refl, view, hideCrumb: t > 18.6 && t < HIT.out[0] + .3 };
+  return { L: Lg, S, P, grow, d, outer: lc, grid, refl, view, hideCrumb: t > HIT.dive[0] + .75 && t < HIT.out[0] + .3 };
 }
 // Crumb thật ở cảnh mắt kép: ló vào từ mép dưới-trái (toạ độ khung), to, vẫy tay, rón rén sang ngang, lè lưỡi; tụt xuống khi kính lùi ra
 function crumbFront(t) {
   const up = W(t, HIT.crumbUp[0], HIT.crumbUp[1]) * (1 - W(t, HIT.out[0], HIT.out[0] + .45));
   if (up <= 0) return null;
-  const side = W(t, HIT.side[0], HIT.side[1]), wv = BAND(t, HIT.wave[0], HIT.wave[1], .2), tg = BAND(t, HIT.tongue[0], HIT.tongue[1] + .2, .15);
-  const tip = BAND(t, HIT.side[0], HIT.side[1], .1), wph = Math.sin((t - HIT.wave[0]) * 6 * Math.PI) > 0;
-  return { x: 250 + 110 * side, y: lerp(2500, 1560, ease(up)), k: 230, yaw: .75, tip, ph: (t - HIT.side[0]) / .8,
-    arms: tg > .5 ? ARMS.shrug : wv > .3 ? (wph ? ARMS.wave : { armL: [-.4, -1.0, .45], armR: [.45, -2.6, .4] }) : tip > .3 ? ARMS.sneak : ARMS.rest,
-    E: tg > .5 ? crumbE('crosseyed', t) : crumbE(talkAt(t, 'crumb') ? 'excited' : wv > .3 ? 'laugh' : 'curious', t, { look: [.7, -.4] }) };
+  // (11/2026b) điệp khúc 1: Crumb thật nhảy cùng nghìn hình phản chiếu: giơ tay nhảy · nhón chân sang ngang · ngả người lùi
+  const inCh = t >= HIT.ch1[0] - .05 && t < HIT.ch1[1], k = inCh ? Math.max(1, chunk(t, CH1W)) : 0, w = k ? CH1W[k - 1] : 0;
+  const side = W(t, CH1W[1], CH1W[2]) - .6 * W(t, CH1W[2], HIT.ch1[1]), wv = BAND(t, HIT.wave[0], HIT.wave[1], .2), tg = BAND(t, HIT.tongue[0], HIT.tongue[1] + .2, .15);
+  const tip = k === 2 ? 1 : 0, wph = Math.sin((t - HIT.wave[0]) * 6 * Math.PI) > 0, jump = k === 1 ? Math.abs(Math.sin(Math.PI * (t - w) / .5)) : 0;
+  return { x: 250 + 110 * side, y: lerp(2500, 1560, ease(up)), k: 230, yaw: .75, tip, ph: (t - w) / .6, hop: .18 * jump, lean: k === 3 ? -.2 * ss(seg(t, w, w + .3)) : 0,
+    arms: tg > .5 ? ARMS.shrug : k === 1 ? ARMS.up : k === 2 ? ARMS.sneak : k === 3 ? (Math.floor((t - w) / .25) % 2 ? ARMS.wave : ARMS.shrug) : wv > .3 ? (wph ? ARMS.wave : { armL: [-.4, -1.0, .45], armR: [.45, -2.6, .4] }) : ARMS.rest,
+    E: tg > .5 ? crumbE('crosseyed', t) : crumbE(talkAt(t, 'crumb') ? 'excited' : k ? 'excited' : wv > .3 ? 'laugh' : 'curious', t, { look: [.7, -.4] }) };
 }
 const ease = u => 1 - (1 - u) ** 3;
 function sLens(c, t) {
   const V = lensView(t), talk = talkAt(t);
   look(c, V.outer, () => pondWorld(c, t));                                     // ngoài kính lớn: chỉ có bờ ao (nhân vật ở trong kính)
   const surprised = t > HIT.back1[0] && t < HIT.back1[1] + .3 || t > HIT.walk[1] && t < HIT.caught + .3;
-  const name = surprised ? 'surprised' : talk ? 'explaining' : t > HIT.out[1] && t < HIT.snap3 || t > HIT.reach && t < HIT.reach + .6 ? 'laugh' : 'happy';
+  const name = surprised ? 'surprised' : talk ? (singExpr(t) || 'explaining') : t > HIT.out[1] && t < HIT.snap3 || t > HIT.reach && t < HIT.reach + .6 ? 'laugh' : 'happy';
   loupe(c, V.L.x, V.L.y, V.L.r, {
     E: ex(BY.loupe, name, { talk, look: [.15, .35], blink: talk ? 0 : blinkAt(t) }), rot: -.05 * (1 - V.grow), pose: ARM.peer,
+    mag: +(V.S / V.outer.z).toFixed(3), pan: +V.P[0].toFixed(1),                    // (11/2026b) độ phóng và lia trong kính, cho qa_musical.py
     inside: cc => { cc.translate(V.L.x, V.L.y); cc.scale(V.S, V.S); cc.translate(-V.P[0], -V.P[1]); pondWorld(cc, t); lensChars(cc, t, V); },
   });
   // chữ (toạ độ khung)
@@ -408,7 +454,7 @@ function matchCut(c, t) {
   stickerMatchCut(c, t, { t0: HIT.zoomIn[0], t1: HIT.zoomOut[0], t2: HIT.zoomOut[1], lens: lensBig(HIT.zoomIn[0]), from: cc => sLens(cc, HIT.zoomIn[0]), to: (cc, tt) => sAlbum(cc, tt),
     slot: P[2], fill: C.lime, draw: cc => { cc.scale(P[2].r / 100, P[2].r / 100); art3(cc); }, rim: C.berry });
 }
-function recallTitle(c, t) { hookTitle(c, HOOK_TITLE, -1, { gone: 1 - back(seg(t, HIT.recall, HIT.recall + .32), 2.4), cy: 400 }); }
+function recallTitle(c, t) { hookTitle(c, HOOK_TITLE, -1, { gone: 1 - back(seg(t, HIT.recall, HIT.recall + .32), 2.4), cy: HOOKT.cy }); }
 function pageFlip(c, t) {
   const u = ss(seg(t, HIT.flip[0], HIT.flip[1])), w = 1080 * (1 - u);
   sPond(c, Math.max(t, HIT.flip[1]));
@@ -425,6 +471,30 @@ function flyToSlot(c, t) {
 function lensSnap(c, t) { for (const h of [HIT.snap1, HIT.snap2, HIT.snap3]) if (t >= h && t < h + .35) snapFlash(c, t, h, lensBig(t)); }
 const hookLensScreen = () => { const cam = pondCam(HIT.sting[0]), L = lensPond(HIT.sting[0]), p = toScreen(cam, L.x, L.y); return { x: p[0], y: p[1], r: L.r * cam.z }; };
 
+// (11/2026b) điệp khúc 1: ô sticker của từng bí mật sáng lên đúng cụm từ của nó (big eyes · tiny eyes · flying backwards)
+function chorusSlots(c, t) {
+  if (t < HIT.ch1[0] || t > HIT.ch1[1] + .6) return;
+  CH1W.forEach((w, i) => {
+    const u = seg(t, w - .05, w + .75); if (u <= 0 || u >= 1) return;
+    const S = SLOTS[CH_SLOT[i]], a = Math.sin(Math.PI * u), R = S.r + 8 + 30 * eo(u);
+    c.save(); c.globalAlpha = .9 * a; c.strokeStyle = C.lemon; c.lineWidth = 12 * (1 - u) + 3; c.beginPath(); c.arc(S.x, S.y, R, 0, TAU); c.stroke(); c.restore();
+    star(c, S.x + S.r * .85, S.y - S.r * .7, 20 * a, C.cream);
+  });
+}
+// (11/2026b) điệp khúc 2: ba sticker bí mật bật lên trên trời đúng đầu ba cụm từ, tan trước khi chữ móc trở lại
+const BADGES = [{ x: 235, y: 560, r: 92, rot: -.08 }, { x: 540, y: 455, r: 98, rot: .05 }, { x: 845, y: 560, r: 92, rot: -.04 }];
+function chorusBadges(c, t) {
+  if (t < CH2W[0] - .02 || t > HIT.recall) return;
+  const gone = ss(seg(t, L16_.t + .4, HIT.recall - .1));
+  CH2W.forEach((w, i) => {
+    if (t < w - .02) return;
+    const B = BADGES[i], p = back(seg(t, w, w + .3), 2.6) * (1 - gone), bob = 6 * Math.sin((t - w) * 5 + i), F = FILLS[CH_SLOT[i]];
+    if (p <= .01) return;
+    circle(c, B.x, B.y + bob, (B.r + 11) * p, C.lemon); circle(c, B.x, B.y + bob, (B.r + 4) * p, C.cream);
+    badge(c, B.x, B.y + bob, B.r, F.fill, cc => { const k = B.r / 100; cc.scale(k, k); F.draw(cc); }, B.rot, p);
+  });
+}
+
 export function drawFilm(c, t) {
   t = clamp(t, 0, DUR - .001);
   c.save();
@@ -435,8 +505,9 @@ export function drawFilm(c, t) {
   else if (t >= HIT.sting[0]) { sLens(c, t); lensSnap(c, t); titleSting(c, t, { t0: HIT.sting[0], t1: HIT.sting[1], from: hookLensScreen() }); flyToSlot(c, t); }
   else sPond(c, t);
   stickerSlots(c, t, { t0: HIT.slots, slots: SLOTS, fills: FILLS, to: { t0: HIT.slotsDown[0], t1: HIT.slotsDown[1], slots: P } });
+  chorusSlots(c, t); chorusBadges(c, t);
   if (t >= HIT.recall) recallTitle(c, t);
   const l = CARDS.find(x => t >= x.t0 && t < x.t1);
-  if (l) subtitle(c, l, t, 495, SAFE.subY);
+  if (l) subtitle(c, l, t, 510, SAFE.subY);                       // (11/2026b) tấm ≤ 7 từ, từ nhấn (subtitleEm)
   c.restore();
 }

@@ -1,5 +1,7 @@
 # SHORT-003 · Soundtrack Timeline
 
+> **Cập nhật 23/11/2026 (dựng lại theo chuẩn 11/2026b, như SHORT-016):** phần dưới đây mô tả bản 24 s. "Night Band" giờ là một bài hát "Night Band Drum" (Fa trưởng, 6 phần 108–132 BPM; bản cũ ở Rê thứ): 7/11 câu đọc vào phách, điệp khúc "Ears on the legs, like a tiny drum!" ×2 (trumpet chơi giai điệu), chủ đề của tập là giai điệu điệp khúc; không còn cảnh hồi hộp (`tension`), rình rập (`sneak`), nửa nhịp (`sway`) và các cảnh dưới 108 BPM, mọi cảnh giọng trưởng; thêm cảnh nhạc "điệp khúc 2" và lớp nền / năng lượng theo cảnh. Phim dài 25 s. Bảng hiện hành: [`SOUND-PLAN.md`](SOUND-PLAN.md) (sinh từ `out/music.json`, `events.json`, `out/scenes.json`), [`TREATMENT.md`](TREATMENT.md) mục 7, 8, A và H.
+
 > **Bản hiện hành:** lượt Sound Design Plan (11/2026), ngay bên dưới; bảng đầy đủ ở [`SOUND-PLAN.md`](SOUND-PLAN.md). Lượt nhạc nền sinh động (11/2026, [mục cuối](#lượt-nhạc-nền-sinh-động-112026--bản-trước-sound-design-plan)) và các bảng cũ hơn giữ lại để so sánh; các điểm nhấn viết tay vẫn dùng.
 
 ## Lượt Sound Design Plan (11/2026) · bản hiện hành

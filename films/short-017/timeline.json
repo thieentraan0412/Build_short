@@ -1,0 +1,901 @@
+{
+ "bpm": 120,
+ "dur": 25,
+ "secs": [
+  {
+   "id": "garden",
+   "t0": 0,
+   "t1": 4.25
+  },
+  {
+   "id": "lens",
+   "t0": 4.25,
+   "t1": 12.75
+  },
+  {
+   "id": "gag",
+   "t0": 12.75,
+   "t1": 25
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "emo": "curious",
+   "who": "loupe",
+   "text": "How do bees stay warm in winter?",
+   "em": [
+    "warm",
+    "winter"
+   ],
+   "t": 0.38,
+   "dur": 2.401,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 60,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 60,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 57,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.87,
+      "d": 0.25,
+      "m": 60,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.12,
+      "d": 0.25,
+      "m": 62,
+      "syl": 4,
+      "w": 4
+     },
+     {
+      "t": 1.37,
+      "d": 0.25,
+      "m": 60,
+      "syl": 5,
+      "w": 5
+     },
+     {
+      "t": 1.62,
+      "d": 0.25,
+      "m": 62,
+      "syl": 6,
+      "w": 6
+     },
+     {
+      "t": 1.87,
+      "d": 0.75,
+      "m": 65,
+      "syl": 7,
+      "w": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "L02",
+   "emo": "excited",
+   "who": "loupe",
+   "text": "Let's zoom in!",
+   "em": [
+    "zoom"
+   ],
+   "catch": true,
+   "t": 3.368,
+   "dur": 0.999,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2381,
+      "m": 58,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3581,
+      "d": 0.2381,
+      "m": 60,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.5962,
+      "d": 0.4762,
+      "m": 62,
+      "syl": 2,
+      "w": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "L03",
+   "emo": "happy",
+   "who": "loupe",
+   "text": "Bees huddle up and shiver!",
+   "em": [
+    "huddle",
+    "shiver"
+   ],
+   "t": 5.484,
+   "dur": 1.913,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2679,
+      "m": 57,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3879,
+      "d": 0.2679,
+      "m": 60,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.6557,
+      "d": 0.2679,
+      "m": 60,
+      "syl": 2,
+      "w": 1
+     },
+     {
+      "t": 0.9236,
+      "d": 0.2679,
+      "m": 57,
+      "syl": 3,
+      "w": 2
+     },
+     {
+      "t": 1.1914,
+      "d": 0.2679,
+      "m": 60,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 1.4593,
+      "d": 0.2679,
+      "m": 62,
+      "syl": 5,
+      "w": 4
+     },
+     {
+      "t": 1.7271,
+      "d": 0.5357,
+      "m": 60,
+      "syl": 6,
+      "w": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "L04",
+   "emo": "excited",
+   "who": "loupe",
+   "text": "Shiver, shiver! Bees make heat!",
+   "em": [
+    "shiver",
+    "heat"
+   ],
+   "say": "Shiver! Shiver! Bees make heat!",
+   "why": "TTS đọc \"Shiver, shiver!\" có tiếng thở đầu câu, base.en nghe thành \"a shiver…\"; hai dấu chấm than thì cả hai Whisper đúng",
+   "t": 7.88,
+   "dur": 2.498,
+   "tune": {
+    "mode": "sing",
+    "pre": 0.12,
+    "chorus": "shiver",
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 60,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 57,
+      "syl": 1,
+      "w": 0
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 60,
+      "syl": 2,
+      "w": 1
+     },
+     {
+      "t": 0.87,
+      "d": 0.25,
+      "m": 57,
+      "syl": 3,
+      "w": 1
+     },
+     {
+      "t": 1.37,
+      "d": 0.25,
+      "m": 65,
+      "syl": 4,
+      "w": 2
+     },
+     {
+      "t": 1.62,
+      "d": 0.25,
+      "m": 62,
+      "syl": 5,
+      "w": 3
+     },
+     {
+      "t": 1.87,
+      "d": 0.75,
+      "m": 60,
+      "syl": 6,
+      "w": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "L05",
+   "emo": "surprised",
+   "who": "loupe",
+   "text": "Their wings stay still!",
+   "em": [
+    "wings",
+    "still"
+   ],
+   "t": 10.63,
+   "dur": 1.663,
+   "tune": {
+    "mode": "sing-talk",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 60,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 58,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 55,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.87,
+      "d": 0.5,
+      "m": 53,
+      "syl": 3,
+      "w": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "L06",
+   "emo": "playful",
+   "who": "loupe",
+   "t": 13.45,
+   "dur": 1.815,
+   "text": "Want my scarf, Waggle?",
+   "em": [
+    "scarf"
+   ]
+  },
+  {
+   "id": "L07",
+   "emo": "happy",
+   "who": "loupe",
+   "t": 17.2,
+   "dur": 1.501,
+   "text": "Room for everyone!",
+   "em": [
+    "everyone"
+   ]
+  },
+  {
+   "id": "L08",
+   "emo": "excited",
+   "who": "loupe",
+   "text": "Shiver, shiver! Bees make heat!",
+   "em": [
+    "shiver",
+    "heat"
+   ],
+   "say": "Shiver! Shiver! Bees make heat!",
+   "why": "TTS đọc \"Shiver, shiver!\" có tiếng thở đầu câu, base.en nghe thành \"a shiver…\"; hai dấu chấm than thì cả hai Whisper đúng",
+   "t": 19.88,
+   "dur": 2.498,
+   "tune": {
+    "mode": "sing",
+    "pre": 0.12,
+    "chorus": "shiver",
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 60,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 57,
+      "syl": 1,
+      "w": 0
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 60,
+      "syl": 2,
+      "w": 1
+     },
+     {
+      "t": 0.87,
+      "d": 0.25,
+      "m": 57,
+      "syl": 3,
+      "w": 1
+     },
+     {
+      "t": 1.37,
+      "d": 0.25,
+      "m": 65,
+      "syl": 4,
+      "w": 2
+     },
+     {
+      "t": 1.62,
+      "d": 0.25,
+      "m": 62,
+      "syl": 5,
+      "w": 3
+     },
+     {
+      "t": 1.87,
+      "d": 0.75,
+      "m": 60,
+      "syl": 6,
+      "w": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "L09",
+   "emo": "happy",
+   "who": "loupe",
+   "text": "Can YOU shiver like a bee?",
+   "em": [
+    "you",
+    "shiver"
+   ],
+   "cta": true,
+   "pace": 0.78,
+   "was": "Can YOU shiver like a bee? (tốc độ .765)",
+   "why": "ở .765 câu hỏi kết nói 4,2 âm tiết/s (> 4,0, Vocal QC): pace .78 (tốc độ .702), vẫn ≤ 2 s",
+   "t": 22.63,
+   "dur": 1.919,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 60,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 62,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 60,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.87,
+      "d": 0.25,
+      "m": 57,
+      "syl": 3,
+      "w": 2
+     },
+     {
+      "t": 1.12,
+      "d": 0.25,
+      "m": 60,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 1.37,
+      "d": 0.25,
+      "m": 60,
+      "syl": 5,
+      "w": 4
+     },
+     {
+      "t": 1.62,
+      "d": 0.25,
+      "m": 60,
+      "syl": 6,
+      "w": 5
+     }
+    ]
+   }
+  }
+ ],
+ "hit": {
+  "words": [
+   0,
+   0.12
+  ],
+  "waggleOut": [
+   0.08,
+   0.4
+  ],
+  "flake": 0.46,
+  "brrr": [
+   0.56,
+   1.3
+  ],
+  "startle": 0.62,
+  "zipIn": [
+   1.36,
+   1.62
+  ],
+  "steam": [
+   1.85,
+   2.55
+  ],
+  "puzzle": [
+   2.05,
+   2.85
+  ],
+  "titleOut": [
+   2.85,
+   3.2
+  ],
+  "hopTo": [
+   1.5,
+   1.95
+  ],
+  "zoom": [
+   4.25,
+   4.75
+  ],
+  "frost": 4.78,
+  "wipe": [
+   4.86,
+   5.42
+  ],
+  "squeaks": [
+   4.92,
+   5.18
+  ],
+  "warmOn": [
+   5.3,
+   5.75
+  ],
+  "dive": [
+   7.55,
+   7.98
+  ],
+  "wingTilt": [
+   10.12,
+   10.6
+  ],
+  "stillText": 10.66,
+  "lensBack": [
+   12.35,
+   12.75
+  ],
+  "gust": [
+   12.8,
+   13.4
+  ],
+  "brrr2": [
+   12.85,
+   13.35
+  ],
+  "spindle": [
+   12.8,
+   13.9
+  ],
+  "unwrap": [
+   13.45,
+   14.05
+  ],
+  "offer": [
+   14.05,
+   15.2
+  ],
+  "waggleOut2": [
+   15.25,
+   15.5
+  ],
+  "grab": 15.55,
+  "pour": [
+   15.7,
+   16.7
+  ],
+  "plop": 16.75,
+  "laugh": [
+   16.8,
+   17.5
+  ],
+  "settle": [
+   18.75,
+   19.8
+  ],
+  "turn": [
+   22.3,
+   22.6
+  ],
+  "recall": 24.3,
+  "home": [
+   24.25,
+   24.9
+  ],
+  "loop": [
+   24.4,
+   25
+  ]
+ },
+ "standard": "2026-11b",
+ "song": {
+  "key": "F",
+  "tonic": 5,
+  "film": 120,
+  "parts": [
+   {
+    "t0": 0,
+    "t1": 3.25,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "F Bb"
+   },
+   {
+    "t0": 3.25,
+    "t1": 4.8,
+    "bpm": 126,
+    "beat": 0.47619,
+    "origin": 3.25,
+    "meter": 4,
+    "chords": "Bb C"
+   },
+   {
+    "t0": 4.8,
+    "t1": 8,
+    "bpm": 112,
+    "beat": 0.535714,
+    "origin": 4.8,
+    "meter": 4,
+    "chords": "F Dm Bb C"
+   },
+   {
+    "t0": 8,
+    "t1": 19.75,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "F Bb C7 F"
+   },
+   {
+    "t0": 19.75,
+    "t1": 25,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "C7 F Bb C7"
+   }
+  ],
+  "chart": [
+   [
+    0,
+    2,
+    "F"
+   ],
+   [
+    2,
+    3.25,
+    "Bb"
+   ],
+   [
+    3.25,
+    4.8,
+    "Bb"
+   ],
+   [
+    4.8,
+    6.943,
+    "F"
+   ],
+   [
+    6.943,
+    8,
+    "Dm"
+   ],
+   [
+    8,
+    10,
+    "F"
+   ],
+   [
+    10,
+    12,
+    "Bb"
+   ],
+   [
+    12,
+    14,
+    "C7"
+   ],
+   [
+    14,
+    16,
+    "F"
+   ],
+   [
+    16,
+    18,
+    "F"
+   ],
+   [
+    18,
+    19.75,
+    "Bb"
+   ],
+   [
+    19.75,
+    20,
+    "C7"
+   ],
+   [
+    20,
+    22,
+    "F"
+   ],
+   [
+    22,
+    24,
+    "Bb"
+   ],
+   [
+    24,
+    25,
+    "C7"
+   ]
+  ],
+  "motif": [
+   {
+    "b": 0,
+    "d": 0.5,
+    "s": 7
+   },
+   {
+    "b": 0.5,
+    "d": 0.5,
+    "s": 4
+   },
+   {
+    "b": 1,
+    "d": 0.5,
+    "s": 7
+   },
+   {
+    "b": 1.5,
+    "d": 0.5,
+    "s": 4
+   },
+   {
+    "b": 2.5,
+    "d": 0.5,
+    "s": 12
+   },
+   {
+    "b": 3,
+    "d": 0.5,
+    "s": 9
+   },
+   {
+    "b": 3.5,
+    "d": 1.5,
+    "s": 7
+   }
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "t0": 0,
+   "t1": 2.85,
+   "what": "Waggle ló ra cửa tổ phủ tuyết, bông tuyết đậu mũi, rùng mình, chui tọt vào; \"How do bees stay warm in winter?\""
+  },
+  {
+   "id": "setup",
+   "t0": 2.85,
+   "t1": 4.86,
+   "what": "Miss Loupe nhảy lại gần tổ: \"Let's zoom in!\"; kính lớn bật lên nhưng đóng băng"
+  },
+  {
+   "id": "discovery",
+   "t0": 4.86,
+   "t1": 12.75,
+   "what": "Lau băng → kính ấm: quả bóng ong cam; ong túm lại và run; điệp khúc 1 trong tâm quả bóng; cận cánh: cánh đứng yên"
+  },
+  {
+   "id": "surprise",
+   "t0": 12.75,
+   "t1": 19.88,
+   "what": "Gió tuyết, Miss Loupe rùng mình, đưa khăn cho Waggle; cả quả bóng ong ùa vào khăn: \"Room for everyone!\""
+  },
+  {
+   "id": "payoff",
+   "t0": 19.88,
+   "t1": 22.63,
+   "what": "Điệp khúc 2: cuộn khăn đầy ong phồng xẹp theo \"shiver\", toả hơi ấm; nhạc chơi giai điệu"
+  },
+  {
+   "id": "cta",
+   "t0": 22.63,
+   "t1": 25,
+   "what": "\"Can YOU shiver like a bee?\" Miss Loupe run làm mẫu; chữ móc trở lại; ong bay về tổ, khăn về cổ (khung đầu)"
+  }
+ ],
+ "shots": [
+  {
+   "t": 0,
+   "kind": "trung: tổ ong phủ tuyết + Miss Loupe; Waggle ló ra",
+   "why": "hành động ở khung 0, chữ móc nảy"
+  },
+  {
+   "t": 1.36,
+   "kind": "đẩy về cửa tổ; Waggle chui tọt vào, Miss Loupe nhảy lại gần",
+   "why": "bí ẩn: trong tổ có gì ấm?"
+  },
+  {
+   "t": 2.95,
+   "kind": "lia sang Miss Loupe giơ kính",
+   "why": "chữ móc rời đi, vào việc"
+  },
+  {
+   "t": 4.25,
+   "kind": "kính lớn bật lên, đóng băng",
+   "why": "\"Let's zoom in!\": vào bí mật"
+  },
+  {
+   "t": 5.0600000000000005,
+   "kind": "lau băng: kính ấm hiện ra",
+   "why": "cách mở kính ấm mới"
+  },
+  {
+   "t": 5.864,
+   "kind": "phóng trong kính: quả bóng co lại",
+   "why": "bí mật 1: ong túm lại"
+  },
+  {
+   "t": 7.55,
+   "kind": "lao vào tâm quả bóng (phóng ×5,5)",
+   "why": "Waggle ở giữa các bạn, chuẩn bị điệp khúc"
+  },
+  {
+   "t": 9.08,
+   "kind": "lia nhẹ trong kính, vòng hơi ấm",
+   "why": "điệp khúc 1: run tạo nhiệt"
+  },
+  {
+   "t": 10.12,
+   "kind": "cận cánh Waggle (phóng ×8), khung chấm",
+   "why": "bí mật 2: cánh đứng yên"
+  },
+  {
+   "t": 12.5,
+   "kind": "kính thu về, sân khấu; gió tuyết",
+   "why": "mở gag; trứng phục sinh Spindle"
+  },
+  {
+   "t": 15.25,
+   "kind": "đẩy nhẹ, rung: Waggle kéo khăn, cả đàn ùa vào",
+   "why": "bất ngờ: khăn gài từ khung 0"
+  },
+  {
+   "t": 17.099999999999998,
+   "kind": "đẩy vào hai bạn, cuộn khăn trên bậc tổ",
+   "why": "\"Room for everyone!\""
+  },
+  {
+   "t": 19.88,
+   "kind": "máy nhún theo phách, khăn phồng xẹp",
+   "why": "điệp khúc 2: trẻ đọc theo"
+  },
+  {
+   "t": 22.3,
+   "kind": "đẩy vào Miss Loupe, cô quay ra người xem",
+   "why": "CTA: run như ong"
+  },
+  {
+   "t": 24.3,
+   "kind": "lùi về khung đầu; ong bay về tổ",
+   "why": "chữ móc trở lại, vòng lặp liền"
+  }
+ ],
+ "secret": {
+  "kw": [
+   "shiver",
+   "heat",
+   "wings",
+   "still"
+  ]
+ }
+}

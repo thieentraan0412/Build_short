@@ -1,5 +1,7 @@
 # SHORT-006 · Bảng cue âm thanh
 
+> **Cập nhật 23/11/2026 (dựng lại theo chuẩn 11/2026b, như SHORT-016):** phần dưới đây mô tả bản 22 s. Mốc thời gian của các cue đã dời theo timeline mới (25 s); "POP!" nay nằm giữa điệp khúc 1, sau hai cú gõ "Tap, tap!"; các tiếng lặp được ghi thành chuỗi có chủ đích (`taps1`, `chtaps1/2`, `albiecount`, `run`, `walk`, `bounce`); thêm chữ móc thu nhỏ, kính lia / lùi trong lúc giải thích, Albie đếm chân, máy đẩy vào ở câu hỏi kết và điệp khúc 2 (gõ, khúc khích, đốm bò, CLONK!). Bảng hiện hành: [`SOUND-PLAN.md`](SOUND-PLAN.md) (sinh từ `out/music.json`, `events.json`, `out/scenes.json`), [`TREATMENT.md`](TREATMENT.md) mục 7, 8, A và H.
+
 - Tiếng động lấy từ [`_shared/audio/toon.py`](../../_shared/audio/toon.py) và các hàm riêng trong `mix.py` (`cowbell`, `slurp`, `steps`, `puff`).
 - Nhạc cụ lấy từ [`_shared/audio/band.py`](../../_shared/audio/band.py).
 - Không dùng mẫu âm thanh của bên thứ ba.

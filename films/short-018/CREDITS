@@ -1,0 +1,40 @@
+Big Secrets of Tiny Bugs · SHORT-018 "Six Arms... Is a Snowflake a Bug?" — third-party material and licences
+
+FONTS (both under the SIL Open Font License 1.1; full texts in _shared/fonts/)
+  Baloo 2 — Copyright 2019 The Baloo 2 Project Authors (https://github.com/EkType/Baloo2)
+    source: https://github.com/google/fonts/tree/main/ofl/baloo2 — _shared/fonts/OFL-Baloo2.txt
+  Paytone One — Copyright 2011 The Paytone Project Authors (https://github.com/googlefonts/paytoneFont)
+    source: https://github.com/google/fonts/tree/main/ofl/paytoneone — _shared/fonts/OFL-PaytoneOne.txt
+
+VOICE
+  Miss Loupe (af_heart), Albie (bm_lewis) and Dot (bf_isabella, pitched up 3.5 semitones by _shared/voicefx.py):
+  Kokoro-82M text-to-speech by hexgrad, Apache License 2.0
+    model: https://huggingface.co/hexgrad/Kokoro-82M · runtime: kokoro-onnx (MIT), https://github.com/thewh1teagle/kokoro-onnx
+    phonemes: espeak-ng (GPL-3.0), used as a tool; no espeak-ng output is distributed.
+  Dot's and Albie's spoken lines are inflected by _shared/emote.py with Praat's PSOLA (praat-parselmouth, GPL-3.0, used as a tool).
+  Nobody sings: every line is the character's own Kokoro voice, placed on the beat of the song.
+
+MUSIC AND SOUND EFFECTS
+  Original. Every note and every effect are synthesized in mix.py, _shared/audio/band.py, the scene-by-scene
+  groove layer _shared/audio/groove.py (song mode, accompaniment under speech, the episode's own zydeco two-step)
+  and the cartoon effects of _shared/audio/toon.py (numpy/scipy), with the procedural helpers of core/audio/sfx.py.
+  The song and score ("Snowflake Two-Step", MUSIC.md and SOUND-PLAN.md) use the synthesized accordion, ukulele,
+  marimba, pizzicato strings, kazoo, piano, glockenspiel, celesta, harp, trumpet, trombone, tuba, vibraphone,
+  upright and plucked bass, and percussion voices. Albie's buzzer, the snowflake's melting crystal tings,
+  the water drop and the winter wind are synthesized in mix.py and _shared/audio/ambience.py.
+  No samples, loops or recordings by third parties.
+
+PICTURE
+  Original. Every frame and both cover images (poster-shorts-9x16.jpg, thumbnail-16x9.jpg) are drawn
+  in code (film.js, poster.js, props.js) with the channel's character rigs in _shared/characters/,
+  drawn in the channel's character style v2. The ice lattice is a cartoon symbol, not a molecular model.
+  No images, footage or generated video.
+
+TOOLS (used to make the film, not part of it)
+  Speech check: faster-whisper with the Whisper small.en / base.en models (MIT).
+  Rendering and mux: Chrome Headless Shell via playwright-core (Apache-2.0), ffmpeg.
+
+FACTS
+  Every claim in the narration and on screen, with its source and quoted wording: FACTS.md.
+  Sources: University at Buffalo (UBNow); NOAA NESDIS K-12 Education; Cornell Cooperative Extension;
+  National Geographic Education; The Ohio State University Ohioline (quoted only).

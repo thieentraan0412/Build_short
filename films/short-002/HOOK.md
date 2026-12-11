@@ -1,5 +1,7 @@
 # SHORT-002 · Thiết kế hook 0–3 giây
 
+> **Cập nhật 23/11/2026 (dựng lại theo chuẩn 11/2026b, như SHORT-016):** chữ móc dời xuống giữa phía trên (`hookStack`, tâm y 640), máy đặt cao để mặt Flutter đứng dưới chữ; nhịp móc 0–3 s giữ nguyên. Bản hiện hành: [`TREATMENT.md`](TREATMENT.md) mục 2.
+
 Theo `Task.md` (*Thiết kế hook mở đầu thu hút cho YouTube Shorts*). Chỉ đổi phần mở 0,75–2,95 s. Phần soi kính, nhịp "ồ", sổ, gag, lời thoại, nhạc, thời lượng 22,0 s và **vòng lặp** (khung cuối nối vào khung đầu) giữ nguyên.
 Bản trước: `out/short-002-v2.mp4`, `out/film-v2.js`, `out/timeline-v2.js`, `out/mix-v2.py`.
 

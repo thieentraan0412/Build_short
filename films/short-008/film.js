@@ -1,14 +1,21 @@
 // SHORT-008 · A Light That Doesn't Get Hot?! — mọi khung hình là hàm thuần của t. Phim phát vòng lặp: khung cuối mở về khung đầu.
 // Bản B theo lượt nâng cấp 11/2026 (PHAN-TICH-SHORTS/KE-HOACH-NANG-CAP.md §4): kính lớn có máy trôi, bí mật xảy ra thành chuyển động
 // (buồng sáng trong đèn đuôi), câu cửa miệng có hành động (albumGulp), người nói có trên hình, phụ đề ở vùng an toàn (SAFE.subY).
+// (23/11/2026, chuẩn 11/2026b theo SHORT-016, QUALITY.md §8) nhân vật v2 + mặt luôn vui; chữ móc ở giữa phía trên (hookStack), máy đặt thấp
+// trong 3 s đầu để mặt Miss Loupe và Blink đứng dưới chữ; kính lớn ghi độ phóng / lia trong kính (loupe … { mag, pan }); điệp khúc 1 trong
+// buồng sáng: "mix" một tia, "pop" một tia to, "glow" bừng sáng, "almost no heat" nhiệt kế; điệp khúc 2 ở trại: Miss Loupe lại hơ tay,
+// đuôi Blink nháy đúng ba chữ "Mix, pop, glow", tay vẫn lấp lánh băng; phụ đề từ cardsOf (≤ 7 từ, từ nhấn).
+import { LOOK } from '/_shared/characters/look.js';
 import { C, REC, circle, ell, rrect, ground, popText, subFont, clamp, lerp, seg, back, eo, TAU } from '/_shared/kit.js';
 import { drawChar } from '/_shared/characters/stage.js';
 import { BY } from '/_shared/characters/cast/index.js';
 import { star } from '/_shared/characters/face.js';
-import { makeTalk, blinkAt, ex, rigPt, look, toScreen, loupe, zoomIn, ARM, badge, shadow, subtitle, LENS_UP, hookTitle, stickerMatchCut, snapFlash, SAFE, albumGulp } from '/_shared/episode.js';
+import { makeTalk, blinkAt, ex, rigPt, look, toScreen, loupe, zoomIn, ARM, badge, shadow, subtitle, LENS_UP, hookTitle, hookStack, stickerMatchCut, snapFlash, SAFE, albumGulp } from '/_shared/episode.js';
 import { N, groundY, FIRE, fireY, SEAT, campSky, camp, pebbles, twigs, glowDot, bigGlow, frost, breath, chamber, thermometer, burst, foreground } from './props.js';
 import { LINES, CARDS, DUR, HIT } from './timeline.js';
 import { track, ss, ei } from '/core/lib.js';
+LOOK.v = 2;
+LOOK.cheer = true;   // (11/2026) mặt nhân vật luôn vui tươi (QUALITY.md §5, stage.js cheerExpr)
 
 const K = keys => track(keys);
 const T = makeTalk(LINES);
@@ -18,6 +25,9 @@ const pulse = (t, list, a = .12, b = .1) => list.reduce((s, h) => s + Math.sin(M
 const decay = (t, list, k = 6) => list.reduce((s, h) => s + (t >= h ? Math.exp(-(t - h) * k) : 0), 0);
 const arc = (a, b, u, h) => [lerp(a[0], b[0], u), lerp(a[1], b[1], u) - h * 4 * u * (1 - u)];
 const line = id => LINES.find(l => l.id === id);
+// (11/2026b) không ai hát: màu biểu cảm của Miss Loupe lấy từ tune.mode của câu nói theo phách
+const lineAt = t => LINES.find(l => t >= l.t && t < l.t + l.dur + .1);
+const singExpr = t => { const l = lineAt(t); if (!l || l.who !== 'loupe') return null; const m = (l.tune || {}).mode || 'speak'; return m === 'sing' ? 'excited' : m === 'half-sing' ? 'happy' : m === 'sing-talk' ? 'explaining' : null; };
 
 /* ================= nhân vật ================= */
 // Blink ngồi trên đống que cỏ, mặt quay phải, đuôi (đèn) quay về phía Miss Loupe. Đèn đuôi theo rig (blink.js): [0, −.62 − lift, −.78]
@@ -60,7 +70,18 @@ function blinkCamp(t, gag = false) {
   s.glow = 1 + .15 * Math.sin(t * 3) + .8 * cover + 2.6 * bl; s.glowR = 160 + 80 * cover + 1300 * bl; s.glowA = .7 + .3 * bl; s.fly = .5 * bl;
   s.E = t >= L8.t - .1 && t < L8.t + L8.dur + .2 ? blinkE('confident', t, { look: [.2, -.1], fx: true }) : cover > .3 ? blinkE('shy', t, { fx: true }) : t > HIT.blaze[1] ? blinkE('laugh', t, { look: [-.5, 0] }) : blinkE(t > L7.t + .6 ? 'excited' : 'happy', t, { look: [-.7, 0] });
   s.fx = cover > .3 || bl > .2;
+  // (11/2026b) điệp khúc 2: đuôi nháy đúng "Mix", "pop", "glow" (mỗi chữ một nhịp sáng, to dần, Blink nhún); "almost no heat": Blink khúc khích
+  // nhìn tay Miss Loupe vẫn lấp lánh băng; câu hỏi kết: quay ra máy
+  const fl2 = flash2(t);
+  if (fl2.k > 0) { s.glow += 1.4 * fl2.k; s.glowR += 520 * fl2.k; s.glowA = Math.min(1, s.glowA + .3 * fl2.k); s.lift += .1 * fl2.k; s.fx = true; s.E = blinkE('excited', t, { look: [-.6, -.15] }); }
+  else if (t > HIT.frost2[0] && t < line('L09').t) s.E = blinkE('laugh', t, { look: [-.8, .15] });
+  else if (t >= line('L09').t - .1 && t < HIT.loop[0]) { s.yaw = lerp(s.yaw, .5, ss(seg(t, line('L09').t - .1, line('L09').t + .3))); s.E = blinkE('happy', t, { look: [0, 0] }); }
   return s;
+}
+// điệp khúc 2: nhịp sáng của đuôi ở ba chữ (k: 0..1, n: số nhịp đã qua)
+function flash2(t) {
+  let k = 0; HIT.ch2.forEach((h, i) => { if (t >= h - .03) k = Math.max(k, (.55 + .22 * i) * Math.exp(-(t - h) * (i < 2 ? 5 : 1.6))); });
+  return { k: t < HIT.ch2[0] - .03 || t > HIT.frost2[1] ? 0 : k };
 }
 // Miss Loupe trong trại (toạ độ cảnh): run, hơ tay, băng mọc, giật nảy, vẩy tay (móc); giơ kính; trong gag: khen, nheo mắt che kính, hỏi người xem
 function loupeCamp(t, gag = false) {
@@ -82,13 +103,18 @@ function loupeCamp(t, gag = false) {
   // gag: không còn băng; khen Blink (vẫy tay), nheo mắt che kính khi chói, cười, hỏi người xem; cuối phim lại chìa tay hơ
   const L7 = line('L07'), L9 = line('L09'), bl = ss(seg(t, HIT.blaze[0], HIT.blaze[0] + .3)) * (1 - ss(seg(t, HIT.blaze[1] - .4, HIT.blaze[1])));
   const warm = ss(seg(t, HIT.warm[0], HIT.warm[1])), talk = talkAt(t);
+  // (11/2026b) điệp khúc 2: chìa hai tay hơ đuôi Blink (như khung đầu); "almost no heat": băng lấp lánh lại trên tay, cô bật cười; câu hỏi: quay ra máy
+  const w2 = ss(seg(t, HIT.warm2[0], HIT.warm2[1])) * (1 - ss(seg(t, L9.t - .35, L9.t + .05))), fr2 = Math.sin(Math.PI * seg(t, HIT.frost2[0], HIT.frost2[1] + .5));
   s.pose = talk && t < L7.t + L7.dur + .1 ? ARM.wave : t >= L9.t - .1 && t < L9.t + L9.dur ? ARM.up : ARM.peer;
   if (bl > 0) s.pose = mixPose(s.pose, SHADE, bl);
+  if (w2 > 0) s.pose = mixPose(s.pose, WARM, w2);
   if (warm > 0) s.pose = mixPose(s.pose, WARM, warm);
-  s.yaw = lerp(t >= L9.t - .3 && t < HIT.warm[0] ? 0 : .2, LS.yaw, warm);
+  s.frost = .9 * fr2; s.x += 3 * Math.sin(t * 46) * fr2;                           // run khẽ khi băng lấp lánh
+  s.yaw = lerp(lerp(t >= L9.t - .3 && t < HIT.warm[0] ? 0 : .2, LS.yaw, w2), LS.yaw, warm);
   s.y -= 18 * Math.abs(Math.sin((t - HIT.blaze[1]) * 8)) * (t > HIT.blaze[1] && t < HIT.blaze[1] + .7 ? 1 : 0); s.rot = -.05 - .12 * bl;
-  s.name = bl > .2 ? 'surprised' : talk ? 'explaining' : t > HIT.blaze[1] && t < L9.t ? 'laugh' : 'happy';
-  s.look = bl > .2 ? [.9, -.2] : t >= L9.t - .2 && t < HIT.warm[0] ? [.05, .15] : [.85, .1];
+  s.y -= 10 * Math.abs(Math.sin((t - HIT.ch2[0]) * Math.PI * 2)) * w2 * (t < HIT.frost2[0] ? 1 : 0);   // nhún theo nhịp của điệp khúc
+  s.name = bl > .2 ? 'surprised' : fr2 > .3 ? 'laugh' : talk ? (singExpr(t) || 'explaining') : t > HIT.blaze[1] && t < L9.t ? 'laugh' : 'happy';
+  s.look = bl > .2 ? [.9, -.2] : w2 > .5 && t < L9.t - .3 ? [.85, .25] : t >= L9.t - .2 && t < HIT.warm[0] ? [.05, .15] : [.85, .1];
   return s;
 }
 function drawLoupeCamp(c, t, s) {
@@ -117,20 +143,23 @@ function campWorld(c, t, o = {}) {
   foreground(c, t);
 }
 function hookCam(t) {
-  const [cx, cy, z] = K([[-1, [560, 1080, 1.8]], [0, [560, 1080, 1.8]], [.45, [570, 1076, 1.95]], [HIT.jolt, [575, 1070, 2.0]], [2.3, [585, 1073, 2.0]], [HIT.flare[0], [600, 1070, 2.06]],
+  // (11/2026b) 3 s đầu máy đặt thấp (cy ≈ 915): chữ móc ở trời, mặt Miss Loupe và Blink ở dưới chữ (y 1000–1350); chữ rời đi thì máy về bố cục cũ
+  const [cx, cy, z] = K([[-1, [560, 915, 1.8]], [0, [560, 915, 1.8]], [.45, [566, 913, 1.86]], [HIT.jolt, [572, 908, 1.93]], [2.25, [580, 910, 1.93]], [HIT.titleOut[1] + .1, [597, 1066, 2.04]], [HIT.flare[0] + .25, [600, 1070, 2.06]],
     [HIT.flare[1] + .2, [592, 1070, 2.0]], [HIT.raise[0], [575, 1068, 1.95]], [HIT.zoom[0], [570, 1068, 1.9]], [HIT.zoom[0] + 1, [570, 1068, 1.9]]])(t);
   const sh = decay(t, [HIT.jolt], 9) + .6 * decay(t, [HIT.flare[0]], 7);
   return { cx: cx + 6 * Math.sin(t * 47) * sh, cy: cy + 5 * Math.sin(t * 39) * sh, z };
 }
-const TITLE = [{ text: 'NOT', y: 300, px: 210, fill: C.mintL, shadow: C.ink, t0: HIT.words[0] }, { text: 'HOT?!', y: 515, px: 230, fill: C.tang, shadow: C.ink, t0: HIT.words[1] }];
+// (11/2026b) chữ móc ở giữa phía trên (hookStack, tâm y 640, khối chữ khoảng y 400–880); máy đặt thấp trong 3 s đầu để mặt đứng dưới chữ
+const HOOK = hookStack([{ text: 'NOT', px: 210, fill: C.mintL, shadow: C.ink, t0: HIT.words[0] }, { text: 'HOT?!', px: 230, fill: C.tang, shadow: C.ink, t0: HIT.words[1] }], 640);   // nhích lên so với 'mid' để không đè vòng kính
+const TITLE = HOOK.lines;
 function sCamp(c, t, o = {}) {
   look(c, hookCam(t), () => campWorld(c, t));
   const wob = [HIT.jolt, HIT.flare[0]].reduce((a, h) => a + (t > h ? Math.sin((t - h) * 16) * Math.exp(-(t - h) * 5) * .07 : 0), 0);
-  if (!o.noTitle) hookTitle(c, TITLE, t, { gone: ss(seg(t, HIT.titleOut[0], HIT.titleOut[1])), cy: 400, wob });
+  if (!o.noTitle && t < HIT.titleOut[1] + .05) hookTitle(c, HOOK.lines, t, { gone: ss(seg(t, HIT.titleOut[0], HIT.titleOut[1])), cy: HOOK.cy, wob });
   if (!o.noText && t > HIT.jolt - .02 && t < HIT.jolt + 1.95) {   // "BRRR!" khi giật nảy (ngoài kính, để readcheck đo được)
     const pu = 1 + .12 * Math.sin(Math.PI * seg(t, HIT.jolt, HIT.jolt + .25));
-    c.save(); c.translate(810, 690); c.scale(pu, pu); c.rotate(.05 * Math.sin((t - HIT.jolt) * 30) * Math.exp(-(t - HIT.jolt) * 3)); c.translate(-810, -690);
-    popText(c, 'BRRR!', 810, 720, 130, C.mintL, C.ink, t, HIT.jolt, { step: .03, sh: 9 }); c.restore();
+    c.save(); c.translate(800, 300); c.scale(pu, pu); c.rotate(.05 * Math.sin((t - HIT.jolt) * 30) * Math.exp(-(t - HIT.jolt) * 3)); c.translate(-800, -300);   // (11/2026b) trên chữ móc
+    popText(c, 'BRRR!', 800, 330, 110, C.mintL, C.ink, t, HIT.jolt, { step: .03, sh: 8 }); c.restore();
   }
 }
 
@@ -148,19 +177,27 @@ function chamberState(t) {
   const lit = clamp(HIT.pops.filter(h => t > h).length / HIT.pops.length * .7 + .3 * Math.sin(Math.PI * seg(t, HIT.bloom - .1, HIT.bloom + 1.2)) + (t > HIT.bloom ? .3 : 0));
   return { t, pops: HIT.pops, bloom: HIT.bloom, lit };
 }
+// (11/2026b) độ phóng và lia trong kính (cho qa_musical.py, nhịp đổi hình): ngoài buồng sáng là độ phóng vào đèn đuôi / mặt Blink; trong
+// buồng sáng: đẩy sát vào lúc các tia "pop" nhanh dần, lùi ra ở "glow" (bừng sáng), lia sang nhiệt kế ở "almost no heat"
+function lensView(t, L) {
+  const io = inside(t), going = t < HIT.out[0], d = going ? ss(seg(t, HIT.zoom[0] + .2, HIT.dive[1])) : 1 - ss(seg(t, HIT.out[0], HIT.out[1] + .2));
+  const out = going ? lerp(1.5, 6, d * d) : lerp(1.15, 6, d * d);
+  const panL = ss(seg(t, HIT.therm[0], HIT.therm[1] + .3)) * (1 - ss(seg(t, HIT.out[0] - .3, HIT.out[0])));
+  const push = ss(seg(t, HIT.pops[2] - .25, HIT.pops[2] + .25)) * (1 - ss(seg(t, HIT.bloom - .15, HIT.bloom + .25)));
+  const k = (1 + .16 * push) * (1 - .12 * panL);
+  return { io, going, d, out, panL, push, k, mag: io >= .5 ? 6 * k : out, pan: L.x - 80 * panL };
+}
 function lensInside(c, t, L) {
-  const io = inside(t), cam = hookCam(HIT.zoom[0]), bs = blinkCamp(t), tp = tailOf(bs);
+  const io = inside(t), cam = hookCam(HIT.zoom[0]), bs = blinkCamp(t), tp = tailOf(bs), V = lensView(t, L);
   // ngoài buồng sáng: trại phóng to vào đèn đuôi (vào) hoặc vào mặt Blink (ra, nhịp "ồ")
   if (io < 1) {
-    const going = t < HIT.out[0], d = going ? ss(seg(t, HIT.zoom[0] + .2, HIT.dive[1])) : 1 - ss(seg(t, HIT.out[0], HIT.out[1] + .2));
-    const face = rigPt(bs.x, bs.y, bs.k, bs.yaw, 0, [0, -1.0, .8]), F = going ? tp : face;
-    const mag = going ? lerp(1.5, 6, d * d) : lerp(1.15, 6, d * d);
-    c.save(); zoomIn(L.x, L.y, mag * cam.z, F[0], F[1], () => campWorld(c, t, { noLoupe: true }))(c); c.restore();
+    const face = rigPt(bs.x, bs.y, bs.k, bs.yaw, 0, [0, -1.0, .8]), F = V.going ? tp : face;
+    c.save(); zoomIn(L.x, L.y, V.out * cam.z, F[0], F[1], () => campWorld(c, t, { noLoupe: true }))(c); c.restore();
   }
   if (io > 0) {                                                   // buồng sáng hiện ra từ tâm đèn, như cửa sổ tròn mở rộng
-    const R0 = L.r * .78, panL = ss(seg(t, HIT.therm[0] - .2, HIT.therm[1] + .3)) * (1 - ss(seg(t, HIT.out[0] - .3, HIT.out[0])));
+    const R0 = L.r * .78, panL = V.panL;
     c.save(); c.beginPath(); c.arc(L.x, L.y, lerp(8, L.r * 1.05, io), 0, TAU); c.clip();
-    chamber(c, L.x - 80 * panL, L.y - 10 * panL, R0 * (1 - .12 * panL), chamberState(t));
+    chamber(c, L.x - 80 * panL, L.y - 10 * panL + 20 * V.push, R0 * V.k, chamberState(t));
     // nhiệt kế trượt vào từ phải, run lập cập; vạch đỏ chỉ nhích một nấc ở chữ "heat" (FACTS §2)
     const th = ss(seg(t, HIT.therm[0], HIT.therm[1])) * (1 - ss(seg(t, HIT.out[0] - .2, HIT.out[0] + .1)));
     if (th > 0) {
@@ -175,9 +212,12 @@ function lensInside(c, t, L) {
 function sLens(c, t) {
   look(c, hookCam(t), () => campWorld(c, t, { noLoupe: true }));
   const L = lensBig(t), talk = talkAt(t), io = inside(t);
-  const name = t > HIT.bloom - .1 && t < HIT.bloom + .5 ? 'surprised' : talk ? 'explaining' : t > HIT.wink[0] ? 'laugh' : io > .5 ? 'excited' : 'happy';
+  const gap45 = t >= line('L04').t + line('L04').dur && t < line('L05').t;      // giữ biểu cảm giảng giải tới khi điệp khúc vào (đổi mặt đúng lúc có tiếng)
+  const name = t > HIT.bloom - .1 && t < HIT.bloom + .5 ? 'surprised' : talk ? (singExpr(t) || 'explaining') : gap45 ? 'explaining' : t > HIT.wink[0] ? 'laugh' : io > .5 ? 'excited' : 'happy';
+  const V = lensView(t, L);
   loupe(c, L.x, L.y, L.r, {
     E: ex(BY.loupe, name, { talk, look: L.big > .5 ? [.15, .35] : [.75, .1], blink: talk ? 0 : blinkAt(t) }), rot: lerp(-.1, -.05, L.big), pose: { ...ARM.peer, scarf: true },
+    mag: +V.mag.toFixed(3), pan: +V.pan.toFixed(1),                                  // (11/2026b) độ phóng và lia trong kính, cho qa_musical.py
     inside: L.big > .02 ? cc => lensInside(cc, t, L) : null,
   });
   // chữ hành động (ngoài kính, để readcheck đo được)
@@ -235,11 +275,14 @@ function sAlbum(c, t) {
 
 /* ================= GAG (16,35–22 s): "You're so bright, Blink!" — "I'm not glowing!", đuôi bùng chói ================= */
 function gagCam(t) {
-  const L9 = line('L09'), d = seg(t, HIT.flip[1], DUR), toBlink = ss(seg(t, HIT.shy[0] - .3, HIT.shy[1])) * (1 - ss(seg(t, HIT.blaze[1], HIT.blaze[1] + .5)));
-  const ask = ss(seg(t, L9.t - .3, L9.t + .4)), home = ss(seg(t, HIT.warm[0] - .2, HIT.loop[0]));
+  const L9 = line('L09'), L10 = line('L10'), d = seg(t, HIT.flip[1], DUR), toBlink = ss(seg(t, HIT.shy[0] - .3, HIT.shy[1])) * (1 - ss(seg(t, HIT.blaze[1], HIT.blaze[1] + .5)));
+  // (11/2026b) điệp khúc 2: lùi ra thấy cả hai (tay hơ, đuôi nháy); "almost no heat": đẩy vào đôi tay lấp lánh băng; câu hỏi: lia trái, đẩy vào Miss Loupe;
+  // chữ móc trở lại: về đúng khung đầu (hookCam(0)) cho vòng lặp
+  const ask = ss(seg(t, L9.t - .3, L9.t + .4)), home = ss(seg(t, HIT.recall, HIT.loop[0])), h0 = hookCam(-.01);
+  const c2 = ss(seg(t, L10.t - .35, L10.t + .3)) * (1 - ss(seg(t, HIT.frost2[0] - .1, HIT.frost2[0] + .35))), f2 = ss(seg(t, HIT.frost2[0] - .1, HIT.frost2[0] + .35)) * (1 - ask);
   const shake = decay(t, [HIT.blaze[0] + .1], 7);
-  const cx = 585 + 20 * Math.sin(d * 2.4) + 40 * toBlink - 10 * ask, cy = 1070 - 8 * d - 10 * toBlink, z = 1.9 + .15 * toBlink + .05 * ask;
-  return { cx: lerp(cx, 560, home) + 7 * Math.sin(t * 47) * shake, cy: lerp(cy, 1080, home) + 6 * Math.sin(t * 41) * shake, z: lerp(z, 1.8, home) };
+  const cx = 585 + 20 * Math.sin(d * 2.4) + 40 * toBlink - 25 * c2 - 60 * f2 - 70 * ask, cy = 1070 - 8 * d - 10 * toBlink - 20 * c2 + 15 * f2, z = 1.9 + .15 * toBlink - .12 * c2 + .2 * f2 + .12 * ask;
+  return { cx: lerp(cx, h0.cx, home) + 7 * Math.sin(t * 47) * shake, cy: lerp(cy, h0.cy, home) + 6 * Math.sin(t * 41) * shake, z: lerp(z, h0.z, home) };
 }
 function blazeA(t) { return ss(seg(t, HIT.blaze[0], HIT.blaze[0] + .35)) * (1 - ss(seg(t, HIT.blaze[1] - .45, HIT.blaze[1]))); }
 function sGag(c, t, o = {}) {
@@ -271,7 +314,7 @@ function glowIris(c, t) {
 function matchCut(c, t) {
   stickerMatchCut(c, t, { t0: HIT.zoomIn[0], t1: HIT.zoomOut[0], t2: HIT.zoomOut[1], lens: lensBig(HIT.zoomIn[0]), from: cc => sLens(cc, HIT.zoomIn[0]), to: (cc, tt) => sAlbum(cc, tt), slot: SLOT, fill: N.wall, draw: cc => { cc.scale(SLOT.r / 100, SLOT.r / 100); stickerArt(cc); } });
 }
-function recallTitle(c, t) { hookTitle(c, TITLE, -1, { gone: 1 - back(seg(t, HIT.recall, HIT.recall + .32), 2.4), cy: 400 }); }
+function recallTitle(c, t) { hookTitle(c, HOOK.lines, -1, { gone: 1 - back(seg(t, HIT.recall, HIT.recall + .32), 2.4), cy: HOOK.cy }); }   // đúng chỗ, đúng cỡ của khung đầu
 function pageFlip(c, t) {
   const u = ss(seg(t, HIT.flip[0], HIT.flip[1])), w = 1080 * (1 - u);
   sGag(c, Math.max(t, HIT.flip[1]));
@@ -291,6 +334,8 @@ export function drawFilm(c, t) {
   else { sHookAndLens(c, t); if (t >= HIT.snap) snapFlash(c, t, HIT.snap, lensBig(t)); }
   if (t >= HIT.recall) recallTitle(c, t);
   const l = CARDS.find(x => t >= x.t0 && t < x.t1);
-  if (l) subtitle(c, l, t, 495, SAFE.subY);                       // tâm 495: tấm hai dòng rộng nhất vẫn dừng trước cột nút phải (x 940)
+  if (l) subtitle(c, l, t, 500, SAFE.subY);                       // (11/2026b) tấm ≤ 7 từ, từ nhấn (subtitleEm); tâm 500: tấm hai dòng rộng nhất vẫn dừng trước cột nút phải (x 940)
   c.restore();
 }
+// cho poster.js và sheets.js
+export { campWorld, hookCam, TITLE, HOOK };

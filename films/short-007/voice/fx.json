@@ -1,26 +1,26 @@
 {
  "L02": {
-  "key": "My tummy can!|bf_lily|1|8",
-  "size": 44752
+  "key": "My tummy can!|bf_lily|0.85|8",
+  "size": 53758
  },
  "L05": {
   "key": "Look! No fire!|bf_lily|1|8",
   "size": 42098
  },
  "L08": {
-  "key": "I'm a little beetle!|bf_lily|1|8",
-  "size": 46238
+  "key": "I'm a little beetle!|bf_lily|0.8|8",
+  "size": 58956
  },
  "L11": {
-  "key": "No!|bf_lily|1|8",
-  "size": 24526
+  "key": "No, no!|bf_lily|0.85|8",
+  "size": 41152
  },
  "L12": {
-  "key": "Okay, yes.|bf_lily|1|8",
-  "size": 42568
+  "key": "Oh, okay, yes!|bf_lily|0.8|8",
+  "size": 64642
  },
  "L14": {
-  "key": "Light up, everyone!|bf_lily|1|8",
-  "size": 44648
+  "key": "Light up, everyone!|bf_lily|0.7|8",
+  "size": 68356
  }
 }

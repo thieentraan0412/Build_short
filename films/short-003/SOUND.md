@@ -1,5 +1,7 @@
 # SHORT-003 · Bảng cue âm thanh
 
+> **Cập nhật 23/11/2026 (dựng lại theo chuẩn 11/2026b, như SHORT-016):** phần dưới đây mô tả bản 24 s. Mốc thời gian của các cue đã dời theo timeline mới (25 s); các tiếng lặp được ghi thành chuỗi có chủ đích (`answer`, `notes`, `wave1/2`, `drum1/2`, `far3`, `albiecount`); thêm "tích" kính lia dọc chân, Albie đếm và "go!", bước chân Miss Loupe, trang sổ trượt lên, kính đưa tới cái tai và điệp khúc 2. Bảng hiện hành: [`SOUND-PLAN.md`](SOUND-PLAN.md) (sinh từ `out/music.json`, `events.json`, `out/scenes.json`), [`TREATMENT.md`](TREATMENT.md) mục 7, 8, A và H.
+
 Tiếng động lấy từ [`_shared/audio/toon.py`](../../_shared/audio/toon.py), nhạc cụ lấy từ [`_shared/audio/band.py`](../../_shared/audio/band.py). Không dùng mẫu âm thanh của bên thứ ba. Nhạc theo cảnh: [MUSIC.md](MUSIC.md).
 
 ## 3 giây đầu (hook)

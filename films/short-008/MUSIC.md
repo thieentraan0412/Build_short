@@ -1,5 +1,7 @@
 # SHORT-008 · Soundtrack Timeline
 
+> **Cập nhật 23/11/2026 (dựng lại theo chuẩn 11/2026b, như SHORT-016):** phần dưới đây mô tả bản 22 s. "Campfire Glow" giờ là một bài hát (La giáng trưởng, 6 phần 112–128 BPM, cảnh nhạc 112–132 BPM): 6/10 câu đọc vào phách, điệp khúc "Mix, pop, glow! Almost no heat!" ×2 (trumpet chơi giai điệu), chủ đề của tập là giai điệu điệp khúc; không còn móc rón rén ở Fa thứ, dừng nhịp "Watch this!", nhiệt kế 100 BPM, nhịp "ồ" 96 BPM, khen 104 BPM: mọi cảnh giọng trưởng ≥ 108 BPM; bùng chói là phi nước kiệu 132 BPM (trombone); thêm cảnh nhạc "điệp khúc 2" và lớp nền / năng lượng theo cảnh. Disco chiếm 35 % thời lượng. Phim dài 25 s. Bảng hiện hành: [`SOUND-PLAN.md`](SOUND-PLAN.md) (sinh từ `out/music.json`, `events.json`, `out/scenes.json`), [`TREATMENT.md`](TREATMENT.md) mục 7, 8, A và H.
+
 ## Lượt chống trùng giữa các tập (11/2026, lượt 2) · bản hiện hành
 
 Điệu riêng của tập: **disco** ("tiệc que phát sáng": ánh sáng mà không nóng), chiếm 25 % thời lượng.

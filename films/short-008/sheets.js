@@ -10,11 +10,12 @@ import { ex } from '/_shared/episode.js';
 function label(c, s, x, y, px = 26, f = C.ink, align = 'center') { c.font = subFont(px); c.fillStyle = f; c.textAlign = align; c.textBaseline = 'middle'; c.fillText(s, x, y); }
 const cell = (c, x, y, w, h, col) => rrect(c, x, y, w, h, 28, col);
 
+// (23/11/2026, chuẩn 11/2026b) nhân vật v2, mặt luôn vui (LOOK đặt trong film.js, file này import film.js)
 export function modelSheet(c) {
   ground(c, C.cream);
   label(c, 'SHORT-008 · A Light That Doesn\'t Get Hot?! · cast, props and key poses (shared rig, _shared/characters)', 40, 50, 36, C.ink, 'left');
   label(c, 'BLINK · sits on the twig "campfire"; tail lamp faces Miss Loupe · shy = covers face', 40, 108, 26, C.grape, 'left');
-  const B = [['happy, glow 1', 'happy', { glow: 1 }, 1.3], ['"Watch this!" flare', 'excited', { glow: 2.9, fly: .6, lift: .14 }, .45], ['shy (covers face)', 'shy', { glow: 1.8, legsUp: [[-.25, -1.05, .95], 0, 0, [.25, -1.05, .95], 0, 0] }, .35], ['"I\'m not glowing!"', 'confident', { glow: 3.6, fly: .5, lift: .2 }, .35]];
+  const B = [['happy, glow 1', 'happy', { glow: 1 }, 1.3], ['"Watch me shine!" flare', 'excited', { glow: 2.9, fly: .6, lift: .14 }, .45], ['shy (covers face)', 'shy', { glow: 1.8, legsUp: [[-.25, -1.05, .95], 0, 0, [.25, -1.05, .95], 0, 0] }, .35], ['"I\'m not glowing!"', 'confident', { glow: 3.6, fly: .5, lift: .2 }, .35]];
   B.forEach(([n, e, p, yaw], i) => { const x = 170 + i * 300; cell(c, x - 140, 130, 280, 340, N.sky0); drawChar(c, BY.blink, { x, y: 400, k: 105, yaw, showFx: true, expr: ex(BY.blink, e, { fx: true }), pose: p }); label(c, n, x, 445, 20, C.cream); });
   label(c, 'INSIDE THE TAIL LAMP · yellow drops (luciferin) + blue bubbles (oxygen) meet a pink fan (luciferase) → POP of light', 40, 510, 24, C.honeyD, 'left');
   cell(c, 40, 535, 760, 520, N.sky0);

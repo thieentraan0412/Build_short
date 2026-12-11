@@ -1,23 +1,35 @@
 1
-00:00:00,100 --> 00:00:03,830
-Could you glow without getting hot? Watch this!
+00:00:02,680 --> 00:00:03,880
+Watch me shine!
 
 2
-00:00:03,900 --> 00:00:08,951
-Let's zoom in! Tiny bits mix together and make light!
+00:00:03,949 --> 00:00:05,149
+Let's zoom in!
 
 3
-00:00:09,000 --> 00:00:11,625
-Light with almost no heat!
+00:00:05,648 --> 00:00:08,408
+Tiny bits mix together and make light!
 
 4
-00:00:13,000 --> 00:00:15,897
-Six legs? In you go!
+00:00:08,880 --> 00:00:11,800
+Mix, pop, glow! Almost no heat!
 
 5
-00:00:16,500 --> 00:00:19,909
-You're so bright, Blink! I'm not glowing!
+00:00:13,750 --> 00:00:16,250
+Six legs? In you go!
 
 6
-00:00:20,200 --> 00:00:22,000
+00:00:16,570 --> 00:00:18,250
+You're so bright, Blink!
+
+7
+00:00:18,510 --> 00:00:19,790
+I'm not glowing!
+
+8
+00:00:19,880 --> 00:00:22,800
+Mix, pop, glow! Almost no heat!
+
+9
+00:00:22,880 --> 00:00:24,620
 What would YOU light up?

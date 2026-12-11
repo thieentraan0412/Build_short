@@ -1,32 +1,84 @@
 [
  {
-  "t0": 0.1,
-  "t1": 4.435,
-  "text": "What if you said hello with a sniff? That's how I say hi!"
+  "t0": 2.9,
+  "t1": 4.32,
+  "text": "That's how I say hi!",
+  "em": [
+   "how"
+  ]
  },
  {
-  "t0": 4.5,
-  "t1": 8.908,
-  "text": "Let's zoom in! Their antennae are like noses!"
+  "t0": 4.635,
+  "t1": 5.835,
+  "text": "Let's zoom in!",
+  "em": [
+   "zoom"
+  ]
  },
  {
-  "t0": 8.95,
-  "t1": 13.002,
-  "text": "Same smell? Same home! Hey, who's that?"
+  "t0": 5.858,
+  "t1": 7.918,
+  "text": "Their antennae are like noses!",
+  "em": [
+   "antennae",
+   "noses"
+  ]
  },
  {
-  "t0": 13.6,
-  "t1": 15.4,
-  "text": "Nope!"
+  "t0": 8.29,
+  "t1": 10.43,
+  "text": "Same smell? Same home!",
+  "em": [
+   "smell",
+   "home"
+  ]
  },
  {
-  "t0": 16,
-  "t1": 18.897000000000002,
-  "text": "Six legs? In you go!"
+  "t0": 11.25,
+  "t1": 12.49,
+  "text": "Hey, who's that?"
  },
  {
-  "t0": 19.3,
-  "t1": 24,
-  "text": "Hello, lens! You don't smell like home! How do YOU say hi?"
+  "t0": 13.05,
+  "t1": 14.25,
+  "text": "Nope!",
+  "em": [
+   "nope"
+  ]
+ },
+ {
+  "t0": 15.3,
+  "t1": 17.8,
+  "text": "Six legs? In you go!",
+  "em": [
+   "legs"
+  ]
+ },
+ {
+  "t0": 19.05,
+  "t1": 20.47,
+  "text": "You don't smell like home!",
+  "em": [
+   "smell",
+   "home"
+  ]
+ },
+ {
+  "t0": 20.594,
+  "t1": 22.954,
+  "text": "Same smell? Same home!",
+  "em": [
+   "smell",
+   "home"
+  ]
+ },
+ {
+  "t0": 22.975,
+  "t1": 24.575,
+  "text": "How do YOU say hi?",
+  "em": [
+   "you",
+   "hi"
+  ]
  }
 ]

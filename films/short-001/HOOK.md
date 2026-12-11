@@ -1,5 +1,7 @@
 # SHORT-001 · Thiết kế hook 0–3 giây
 
+> **Cập nhật 23/11/2026 (dựng lại theo chuẩn 11/2026b):** nhịp móc 0–3 s giữ nguyên (chạm thử kem, giẫm bẹp, Miss Loupe bật lên, Flutter sà xuống); chữ móc nay ở giữa phía trên (`hookStack`, tâm y 640) và rời đi 2,3–2,6 s, gót bàn chân ở khung 0 cao hơn (y 440), "Butterflies can!" đọc vào phách rồi logo 0,8 s lao vào kính ở 3,95 s. Xem [`TREATMENT.md`](TREATMENT.md) mục 2.
+
 Theo `Task.md` (*Thiết kế hook mở đầu thu hút cho YouTube Shorts*). Chỉ đổi phần mở 0–3,5 s. Tựa, ba bí mật, cảnh sổ, gag kết, toàn bộ lời thoại, nhạc và thời lượng 52,0 s giữ nguyên.
 Bản trước: `out/short-001-v2.mp4`, `out/film-v2.js`, `out/timeline-v2.js`, `out/mix-v2.py`.
 

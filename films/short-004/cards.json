@@ -1,62 +1,147 @@
 [
  {
-  "t0": 0.1,
-  "t1": 3.954,
-  "text": "Could you smell with your fingers? Ants can! Well, sort of!"
+  "t0": 2.38,
+  "t1": 3.82,
+  "text": "Ants can! Well, sort of!",
+  "em": [
+   "ants"
+  ]
  },
  {
-  "t0": 4.125,
-  "t1": 6.4319999999999995,
-  "text": "Big secrets of tiny bugs!"
+  "t0": 5.066,
+  "t1": 7.046,
+  "text": "This is Crumb, the ant!",
+  "em": [
+   "crumb",
+   "ant"
+  ]
  },
  {
-  "t0": 6.5,
-  "t1": 9.899000000000001,
-  "text": "This is Crumb, the ant! Let's zoom in!"
+  "t0": 7.209,
+  "t1": 8.409,
+  "text": "Let's zoom in!",
+  "em": [
+   "zoom"
+  ]
  },
  {
-  "t0": 10,
-  "t1": 12.192,
-  "text": "Ants sniff with their antennae!"
+  "t0": 8.816,
+  "t1": 11.636,
+  "text": "Ants sniff with their antennae!",
+  "em": [
+   "sniff",
+   "antennae"
+  ]
  },
  {
-  "t0": 13.5,
-  "t1": 15.3,
-  "text": "Tap, tap, hello!"
+  "t0": 12.03,
+  "t1": 13.23,
+  "text": "Tap, tap, hello!",
+  "em": [
+   "tap",
+   "tap",
+   "hello"
+  ]
  },
  {
-  "t0": 17,
-  "t1": 19.828000000000003,
-  "text": "So, they follow a map? Nope!"
+  "t0": 14.747,
+  "t1": 16.227,
+  "text": "So, they follow a map?",
+  "em": [
+   "follow"
+  ]
  },
  {
-  "t0": 20.2,
-  "t1": 22.29,
-  "text": "They follow a smell trail!"
+  "t0": 16.816,
+  "t1": 17.86,
+  "text": "Nope!"
  },
  {
-  "t0": 30.3,
-  "t1": 32.636,
-  "text": "Some ants keep tiny cows!"
+  "t0": 17.88,
+  "t1": 19.9,
+  "text": "They follow a smell trail!",
+  "em": [
+   "smell",
+   "trail"
+  ]
  },
  {
-  "t0": 38,
-  "t1": 40.897,
-  "text": "Six legs? In you go!"
+  "t0": 20.13,
+  "t1": 23.03,
+  "text": "Sniff with antennae, follow the trail!",
+  "em": [
+   "sniff",
+   "antennae",
+   "trail"
+  ]
  },
  {
-  "t0": 41.2,
-  "t1": 44.328,
-  "text": "Can I hold the lens? Not yet!"
+  "t0": 25.687,
+  "t1": 27.947,
+  "text": "Some ants keep tiny cows!",
+  "em": [
+   "ants",
+   "cows"
+  ]
  },
  {
-  "t0": 47.5,
-  "t1": 49.3,
-  "text": "I can carry it!"
+  "t0": 28.098,
+  "t1": 29.918,
+  "text": "They give sweet drops, like milk!",
+  "em": [
+   "sweet",
+   "milk"
+  ]
  },
  {
-  "t0": 50.55,
-  "t1": 52,
-  "text": "What can YOU smell right now?"
+  "t0": 31.45,
+  "t1": 33.95,
+  "text": "Six legs? In you go!",
+  "em": [
+   "legs"
+  ]
+ },
+ {
+  "t0": 34.85,
+  "t1": 36.25,
+  "text": "Can I hold the lens?",
+  "em": [
+   "lens"
+  ]
+ },
+ {
+  "t0": 36.45,
+  "t1": 38.05,
+  "text": "Not yet, Crumb!",
+  "em": [
+   "yet"
+  ]
+ },
+ {
+  "t0": 38.8,
+  "t1": 40.12,
+  "text": "I can carry it!",
+  "em": [
+   "carry"
+  ]
+ },
+ {
+  "t0": 42.13,
+  "t1": 45.03,
+  "text": "Sniff with antennae, follow the trail!",
+  "em": [
+   "sniff",
+   "antennae",
+   "trail"
+  ]
+ },
+ {
+  "t0": 45.13,
+  "t1": 47.11,
+  "text": "What can YOU smell right now?",
+  "em": [
+   "you",
+   "smell"
+  ]
  }
 ]

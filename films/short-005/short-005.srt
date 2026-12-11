@@ -1,23 +1,39 @@
 1
-00:00:00,100 --> 00:00:04,435
-What if you said hello with a sniff? That's how I say hi!
+00:00:02,900 --> 00:00:04,320
+That's how I say hi!
 
 2
-00:00:04,500 --> 00:00:08,908
-Let's zoom in! Their antennae are like noses!
+00:00:04,635 --> 00:00:05,835
+Let's zoom in!
 
 3
-00:00:08,950 --> 00:00:13,002
-Same smell? Same home! Hey, who's that?
+00:00:05,858 --> 00:00:07,918
+Their antennae are like noses!
 
 4
-00:00:13,600 --> 00:00:15,400
-Nope!
+00:00:08,290 --> 00:00:10,430
+Same smell? Same home!
 
 5
-00:00:16,000 --> 00:00:18,897
-Six legs? In you go!
+00:00:11,250 --> 00:00:12,490
+Hey, who's that?
 
 6
-00:00:19,300 --> 00:00:24,000
-Hello, lens! You don't smell like home! How do YOU say hi?
+00:00:13,050 --> 00:00:14,250
+Nope!
+
+7
+00:00:15,300 --> 00:00:17,800
+Six legs? In you go!
+
+8
+00:00:19,050 --> 00:00:20,470
+You don't smell like home!
+
+9
+00:00:20,594 --> 00:00:22,954
+Same smell? Same home!
+
+10
+00:00:22,975 --> 00:00:24,575
+How do YOU say hi?

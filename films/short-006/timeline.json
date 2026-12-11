@@ -1,92 +1,470 @@
 {
  "bpm": 120,
- "dur": 22,
+ "dur": 25,
  "secs": [
   {
    "id": "stem",
    "t0": 0,
-   "t1": 12.25
+   "t1": 12.95
   },
   {
    "id": "album",
-   "t0": 12.25,
-   "t1": 16.55
+   "t0": 12.95,
+   "t1": 16.9
   },
   {
    "id": "gag",
-   "t0": 16.55,
-   "t1": 22
+   "t0": 16.9,
+   "t1": 25
   }
  ],
  "lines": [
   {
    "id": "L01",
+   "emo": "curious",
    "who": "loupe",
-   "t": 0.1,
+   "text": "What if your pet made you sweets?",
+   "em": [
+    "pet",
+    "sweets"
+   ],
+   "t": 0.13,
    "dur": 1.984,
-   "card": 1,
-   "text": "What if your pet made you sweets?"
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 59,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 59,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 61,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.87,
+      "d": 0.25,
+      "m": 59,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.12,
+      "d": 0.25,
+      "m": 56,
+      "syl": 4,
+      "w": 4
+     },
+     {
+      "t": 1.37,
+      "d": 0.25,
+      "m": 59,
+      "syl": 5,
+      "w": 5
+     },
+     {
+      "t": 1.62,
+      "d": 0.5,
+      "m": 64,
+      "syl": 6,
+      "w": 6
+     }
+    ]
+   }
   },
   {
    "id": "L02",
+   "emo": "proud",
    "who": "crumb",
-   "t": 2.25,
+   "t": 2.35,
    "dur": 0.903,
-   "card": 1,
    "text": "My pet does!",
+   "em": [
+    "pet"
+   ],
    "pace": 1
   },
   {
    "id": "L03",
+   "emo": "excited",
    "who": "loupe",
-   "t": 3.8,
-   "dur": 0.999,
-   "card": 2,
    "text": "Let's zoom in!",
-   "catch": true
+   "em": [
+    "zoom"
+   ],
+   "catch": true,
+   "t": 3.756,
+   "dur": 0.999,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2381,
+      "m": 57,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3581,
+      "d": 0.2381,
+      "m": 59,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.5962,
+      "d": 0.4762,
+      "m": 61,
+      "syl": 2,
+      "w": 2
+     }
+    ]
+   }
   },
   {
    "id": "L04",
+   "emo": "surprised",
    "who": "loupe",
-   "t": 5.45,
+   "text": "Some ants tap aphids for sweet drops!",
+   "em": [
+    "tap",
+    "aphids",
+    "sweet"
+   ],
+   "t": 5.28,
    "dur": 2.95,
-   "card": 2,
-   "text": "Some ants tap aphids for sweet drops!"
+   "tune": {
+    "mode": "sing-talk",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2679,
+      "m": 59,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3879,
+      "d": 0.2679,
+      "m": 59,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.6557,
+      "d": 0.2679,
+      "m": 61,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.9236,
+      "d": 0.2679,
+      "m": 59,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.1914,
+      "d": 0.2679,
+      "m": 56,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 1.4593,
+      "d": 0.2679,
+      "m": 54,
+      "syl": 5,
+      "w": 4
+     },
+     {
+      "t": 1.7271,
+      "d": 0.5357,
+      "m": 56,
+      "syl": 6,
+      "w": 5
+     },
+     {
+      "t": 2.2629,
+      "d": 0.8036,
+      "m": 52,
+      "syl": 7,
+      "w": 6
+     }
+    ]
+   }
   },
   {
    "id": "L05",
+   "emo": "excited",
    "who": "loupe",
-   "t": 9.15,
-   "dur": 2.159,
-   "card": 3,
-   "text": "Like milking tiny cows!"
+   "text": "Tap, tap! Like milking tiny cows!",
+   "em": [
+    "tap",
+    "milking",
+    "cows"
+   ],
+   "say": "Tap, tap! Like milking tiny cows!",
+   "was": "Like milking tiny cows!",
+   "why": "thành điệp khúc 6 từ: \"Tap, tap!\" là hai cú gõ râu làm giọt ngọt bật ra (bí mật thành chuyển động), \"like\" giữ phép so sánh của nguồn (FACTS.md §2); nhắc lại ở gag để trẻ đọc theo",
+   "t": 9.13,
+   "dur": 3.014,
+   "tune": {
+    "mode": "sing",
+    "pre": 0.12,
+    "chorus": "cows",
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.5,
+      "m": 59,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.62,
+      "d": 0.5,
+      "m": 59,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 1.37,
+      "d": 0.25,
+      "m": 56,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 1.62,
+      "d": 0.25,
+      "m": 59,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.87,
+      "d": 0.25,
+      "m": 61,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 2.12,
+      "d": 0.25,
+      "m": 59,
+      "syl": 5,
+      "w": 4
+     },
+     {
+      "t": 2.37,
+      "d": 0.25,
+      "m": 56,
+      "syl": 6,
+      "w": 4
+     },
+     {
+      "t": 2.62,
+      "d": 0.5,
+      "m": 52,
+      "syl": 7,
+      "w": 5
+     }
+    ]
+   }
   },
   {
    "id": "L06",
+   "emo": "proud",
    "who": "albie",
-   "t": 13.35,
+   "t": 13.9,
    "dur": 2.297,
-   "card": 4,
    "text": "Six legs? In you go!",
+   "em": [
+    "legs"
+   ],
    "catch": true
   },
   {
    "id": "L07",
+   "emo": "excited",
    "who": "crumb",
-   "t": 17.6,
+   "t": 17.75,
    "dur": 0.857,
-   "card": 5,
    "text": "Wait! Come back!",
+   "em": [
+    "wait"
+   ],
    "pace": 1
   },
   {
-   "id": "L08",
+   "id": "L09",
+   "emo": "happy",
    "who": "loupe",
-   "t": 19.75,
-   "dur": 1.137,
-   "card": 6,
-   "text": "What would YOUR pet make?",
-   "pace": 1
+   "text": "Tap, tap! Like milking tiny cows!",
+   "em": [
+    "tap",
+    "milking",
+    "cows"
+   ],
+   "say": "Tap, tap! Like milking tiny cows!",
+   "t": 19.13,
+   "dur": 3.014,
+   "tune": {
+    "mode": "sing",
+    "pre": 0.12,
+    "chorus": "cows",
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.5,
+      "m": 59,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.62,
+      "d": 0.5,
+      "m": 59,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 1.37,
+      "d": 0.25,
+      "m": 56,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 1.62,
+      "d": 0.25,
+      "m": 59,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.87,
+      "d": 0.25,
+      "m": 61,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 2.12,
+      "d": 0.25,
+      "m": 59,
+      "syl": 5,
+      "w": 4
+     },
+     {
+      "t": 2.37,
+      "d": 0.25,
+      "m": 56,
+      "syl": 6,
+      "w": 4
+     },
+     {
+      "t": 2.62,
+      "d": 0.5,
+      "m": 52,
+      "syl": 7,
+      "w": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "L08",
+   "emo": "happy",
+   "who": "loupe",
+   "text": "What sweets would YOUR pet make?",
+   "say": "What sweets would your pet make?",
+   "em": [
+    "sweets",
+    "your"
+   ],
+   "cta": true,
+   "was": "What would YOUR pet make? (tốc độ .9)",
+   "why": "thêm \"sweets\" của câu móc (từ khoá của bí mật trong câu hỏi kết, qa_musical); đọc ở tốc độ lời dẫn .765 thay .9 (chậm, rõ cho trẻ 4–8 tuổi), vẫn ≤ 2 s; `say` chữ thường để Kokoro không đánh vần YOUR",
+   "t": 22.38,
+   "dur": 1.927,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 56,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 59,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 59,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.87,
+      "d": 0.25,
+      "m": 61,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.12,
+      "d": 0.25,
+      "m": 59,
+      "syl": 4,
+      "w": 4
+     },
+     {
+      "t": 1.37,
+      "d": 0.75,
+      "m": 59,
+      "syl": 5,
+      "w": 5
+     }
+    ]
+   }
   }
  ],
  "hit": {
@@ -97,6 +475,10 @@
   "crash": [
    0,
    0.4
+  ],
+  "titleOut": [
+   2.3,
+   2.65
   ],
   "tap0": -0.4,
   "pop0": -0.3,
@@ -112,101 +494,427 @@
    3.75
   ],
   "lensIn": [
-   3.2,
-   3.6
+   3,
+   3.4
   ],
   "zoom": [
    4.85,
    5.35
   ],
   "taps": [
-   5.7,
-   6.1
+   5.74,
+   6.14
   ],
   "giggle": [
-   5.75,
-   6.5
+   5.79,
+   6.54
   ],
   "swell": [
-   6.5,
-   8.45
+   6.96,
+   9.94
   ],
-  "pop": 8.5,
+  "wide": 8.18,
+  "chTaps": [
+   9.13,
+   9.69
+  ],
+  "pop": 9.99,
   "fly": [
-   8.5,
-   9.05
+   9.99,
+   10.54
   ],
-  "merge": 9.05,
+  "merge": 10.54,
   "hug2": [
-   9.25,
-   9.55
+   10.74,
+   11.04
   ],
   "pull": [
-   9,
-   9.5
+   10.49,
+   10.99
   ],
   "cow": [
-   9.35,
-   9.85
+   10.25,
+   10.75
   ],
-  "clonk": 9.5,
-  "cowOff": [
-   11.35,
-   11.65
-  ],
+  "clonk": 10.4,
   "aww": [
-   11.45,
-   11.95
+   12.194,
+   12.694
+  ],
+  "cowOff": [
+   12.594,
+   12.894
   ],
   "wink": [
-   11.8,
-   12.1
+   12.494,
+   12.794
   ],
-  "snap": 12.15,
+  "snap": 12.85,
   "zoomIn": [
-   12.25,
-   12.55
+   12.95,
+   13.25
   ],
   "zoomOut": [
-   12.55,
-   12.9
+   13.25,
+   13.6
   ],
-  "stamp": 13.05,
+  "stamp": 13.75,
+  "counts": [
+   13.9,
+   14.26
+  ],
   "run": [
-   13.7,
-   14.4
+   14.3,
+   15
   ],
   "crouch": [
-   14.4,
-   14.7
+   15,
+   15.25
   ],
   "jump": [
-   14.7,
-   15.2
+   15.12,
+   15.62
   ],
-  "splash": 15.2,
-  "mini": 15.6,
+  "splash": 15.62,
+  "mini": 16.02,
   "flip": [
-   16.05,
-   16.55
+   16.45,
+   16.9
   ],
   "walkG": [
-   16.55,
-   17.3
+   16.9,
+   17.5
   ],
-  "slip": 17.35,
+  "slip": 17.55,
   "bounce": [
-   17.85,
-   18.35
+   18,
+   18.4
   ],
-  "hitLens": 18.8,
-  "home": 19.3,
-  "laugh": 19.3,
-  "recall": 21,
-  "lift": 21.05,
+  "hitLens": 18.7,
+  "home": 19.05,
+  "ch2Taps": [
+   19.13,
+   19.69
+  ],
+  "cow2": [
+   20.25,
+   20.75
+  ],
+  "clonk2": 20.4,
+  "cow2Off": [
+   22.58,
+   22.88
+  ],
+  "recall": 24.3,
+  "lift": 24.3,
   "loop": [
-   21.25,
-   22
+   24.5,
+   25
+  ]
+ },
+ "standard": "2026-11b",
+ "song": {
+  "key": "E",
+  "tonic": 4,
+  "film": 120,
+  "parts": [
+   {
+    "t0": 0,
+    "t1": 3.4,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "E B"
+   },
+   {
+    "t0": 3.4,
+    "t1": 5.4,
+    "bpm": 126,
+    "beat": 0.47619,
+    "origin": 3.4,
+    "meter": 4,
+    "chords": "A E"
+   },
+   {
+    "t0": 5.4,
+    "t1": 8.5,
+    "bpm": 112,
+    "beat": 0.535714,
+    "origin": 5.4,
+    "meter": 4,
+    "chords": "E C#m A B"
+   },
+   {
+    "t0": 8.5,
+    "t1": 12.85,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "E A"
+   },
+   {
+    "t0": 12.85,
+    "t1": 19,
+    "bpm": 116,
+    "beat": 0.517241,
+    "origin": 12.85,
+    "meter": 4,
+    "chords": "A E"
+   },
+   {
+    "t0": 19,
+    "t1": 25,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "E A E B"
+   }
+  ],
+  "chart": [
+   [
+    0,
+    2,
+    "E"
+   ],
+   [
+    2,
+    3.4,
+    "B"
+   ],
+   [
+    3.4,
+    5.305,
+    "A"
+   ],
+   [
+    5.305,
+    5.4,
+    "E"
+   ],
+   [
+    5.4,
+    7.543,
+    "E"
+   ],
+   [
+    7.543,
+    8.5,
+    "C#m"
+   ],
+   [
+    8.5,
+    10,
+    "E"
+   ],
+   [
+    10,
+    12,
+    "A"
+   ],
+   [
+    12,
+    12.85,
+    "E"
+   ],
+   [
+    12.85,
+    14.919,
+    "A"
+   ],
+   [
+    14.919,
+    16.988,
+    "E"
+   ],
+   [
+    16.988,
+    19,
+    "A"
+   ],
+   [
+    19,
+    20,
+    "E"
+   ],
+   [
+    20,
+    22,
+    "A"
+   ],
+   [
+    22,
+    24,
+    "E"
+   ],
+   [
+    24,
+    25,
+    "B"
+   ]
+  ],
+  "motif": [
+   {
+    "b": 0,
+    "d": 1,
+    "s": 7
+   },
+   {
+    "b": 1,
+    "d": 1,
+    "s": 7
+   },
+   {
+    "b": 2.5,
+    "d": 0.5,
+    "s": 4
+   },
+   {
+    "b": 3,
+    "d": 0.5,
+    "s": 7
+   },
+   {
+    "b": 3.5,
+    "d": 0.5,
+    "s": 9
+   }
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "t0": 0,
+   "t1": 2.9,
+   "what": "Giọt ngọt bật lên từ đuôi chú rệp, bay vòng vào tay Crumb; \"What if your pet made you sweets?\" — Crumb ôm giọt ngọt, quay ra: \"My pet does!\""
+  },
+  {
+   "id": "setup",
+   "t0": 2.9,
+   "t1": 5.28,
+   "what": "Crumb nuốt chửng giọt ngọt; Miss Loupe nhảy vào: \"Let's zoom in!\", kính lớn bật lên"
+  },
+  {
+   "id": "discovery",
+   "t0": 5.28,
+   "t1": 12.85,
+   "what": "Trong kính: râu Crumb gõ lên trán rệp, rệp khúc khích, giọt ngọt phồng ở đuôi · điệp khúc 1: hai cú gõ \"Tap, tap!\" → POP!, giọt bay vào tay Crumb; đốm bò và chuông \"CLONK!\""
+  },
+  {
+   "id": "surprise",
+   "t0": 12.85,
+   "t1": 19.13,
+   "what": "Sticker; Albie đếm chân: \"Six legs? In you go!\", Crumb nhảy ùm vào trang · gag: giọt ngọt trượt khỏi đầu Crumb, nảy tưng tưng \"BOING!\", \"Wait! Come back!\", trúng kính Miss Loupe, nảy về lưng rệp"
+  },
+  {
+   "id": "payoff",
+   "t0": 19.13,
+   "t1": 22.38,
+   "what": "Điệp khúc 2: Crumb gõ chú rệp lần nữa, rệp khúc khích, đốm bò và chuông hiện lại; Miss Loupe vỗ tay theo (trẻ đọc theo), nhạc chơi giai điệu"
+  },
+  {
+   "id": "cta",
+   "t0": 22.38,
+   "t1": 25,
+   "what": "\"What sweets would YOUR pet make?\" Miss Loupe quay ra hỏi; chữ móc trở lại; giọt ngọt nảy về phía máy, vòng tròn mật mở ra khung đầu"
+  }
+ ],
+ "shots": [
+  {
+   "t": 0,
+   "kind": "trung, ngang chiếc lá; máy lao vào, giọt ngọt bật lên, chữ móc ở giữa phía trên",
+   "why": "hành động ở khung 0, chữ móc nảy"
+  },
+  {
+   "t": 1.05,
+   "kind": "đẩy nhanh vào Crumb chụp giọt ngọt",
+   "why": "nhân vật phản ứng bằng hành động"
+  },
+  {
+   "t": 2.15,
+   "kind": "Crumb ôm giọt ngọt quay ra máy, máy lùi nhẹ",
+   "why": "\"My pet does!\": bí ẩn (thú cưng làm ra kẹo?)"
+  },
+  {
+   "t": 4.85,
+   "kind": "Miss Loupe nhảy vào từ bên trái, kính lớn bật lên giữa khung",
+   "why": "\"Let's zoom in!\": vào bí mật"
+  },
+  {
+   "t": 5.74,
+   "kind": "phóng trong kính vào râu Crumb và trán rệp: gõ, rệp khúc khích",
+   "why": "bí mật 1: kiến gõ râu lên rệp"
+  },
+  {
+   "t": 7.16,
+   "kind": "lia trong kính sang đuôi rệp, phóng ×1,8: giọt ngọt phồng dần",
+   "why": "\"sweet drops\": thấy giọt ngọt ra đời"
+  },
+  {
+   "t": 8.18,
+   "kind": "kính lùi ra ×0,92 thấy cả râu Crumb lẫn giọt ngọt ở đuôi: hai cú gõ đúng \"Tap, tap!\" → POP!",
+   "why": "điệp khúc 1: bí mật thành nhịp, khoảnh khắc wow"
+  },
+  {
+   "t": 10.45,
+   "kind": "phóng nhẹ vào chú rệp: đốm bò và chuông bật lên, CLONK!; rồi phóng vào Crumb ôm giọt ngọt (nhịp \"ồ\")",
+   "why": "nói rõ phép so sánh \"tiny cows\""
+  },
+  {
+   "t": 12.85,
+   "kind": "kính \"chụp\" → match cut qua sticker → trang sổ",
+   "why": "chuyển cảnh kính → sổ có chuyển động nối"
+  },
+  {
+   "t": 14.3,
+   "kind": "Crumb chạy vào trang sổ từ bên phải",
+   "why": "câu cửa miệng có hành động"
+  },
+  {
+   "t": 15.62,
+   "kind": "đẩy nhẹ: Crumb nhảy ùm vào trang đúng \"go!\", gợn sóng",
+   "why": "\"In you go!\""
+  },
+  {
+   "t": 16.45,
+   "kind": "lật trang về chiếc lá",
+   "why": "mở gag"
+  },
+  {
+   "t": 17.55,
+   "kind": "rung máy, BOING!: giọt ngọt trượt khỏi đầu Crumb",
+   "why": "gag: giọt ngọt nảy như quả bóng"
+  },
+  {
+   "t": 19.23,
+   "kind": "đẩy vào giữa Crumb và chú rệp: gõ râu lần nữa đúng \"Tap, tap!\"",
+   "why": "điệp khúc 2: trẻ đọc theo, nhạc chơi giai điệu"
+  },
+  {
+   "t": 20.45,
+   "kind": "đốm bò và chuông hiện lại trên chú rệp, CLONK!; Miss Loupe vỗ tay",
+   "why": "nhắc lại phép so sánh"
+  },
+  {
+   "t": 22.38,
+   "kind": "lia trái, đẩy vào Miss Loupe quay ra hỏi",
+   "why": "câu hỏi kết cho trẻ trả lời to"
+  },
+  {
+   "t": 24.3,
+   "kind": "chữ móc trở lại; giọt ngọt nảy về phía máy, vòng tròn mật mở ra khung đầu",
+   "why": "vòng lặp liền"
+  }
+ ],
+ "secret": {
+  "kw": [
+   "tap",
+   "aphids",
+   "sweet",
+   "drops",
+   "cows"
   ]
  }
 }

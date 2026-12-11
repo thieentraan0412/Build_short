@@ -1,145 +1,163 @@
-"""Âm thanh của SHORT-002 → out/mix.wav (48 kHz stereo): nhạc theo từng cảnh ("Calypso picnic" ở giọng G, MUSIC.md) trên lưới 120 BPM, tiếng động theo events.json, nền, giọng.
-python mix.py   (cần timeline.json + voice/*.wav từ tools/lines.mjs và core/tts/tts.py, events.json từ core/render/events.mjs)
-Nhạc cụ, tiếng ngân của Flutter: _shared/audio/band.py; tiếng động hoạt hình: _shared/audio/toon.py (dùng chung cho mọi tập).
-Không dùng mẫu âm thanh của bên thứ ba. Bảng cue âm thanh (hình ↔ tiếng): SOUND.md.
-Phim phát vòng lặp: hai nốt steel pan cuối phim (21,0 · 21,5) nối với nốt đầu phim (0,0, hợp âm D) và cú dậm chân ở 0,5 s (hợp âm G);
-mọi đuôi tiếng vượt quá 22 s (còi rơi, vang, nốt ngân) được gấp về đầu phim, nên điểm lặp không bị ngắt."""
+"""Âm thanh của SHORT-002 → out/mix.wav (48 kHz stereo) và stems (chuẩn 11/2026b theo SHORT-016, _shared/QUALITY.md §4, §8, §10).
+python mix.py   (cần timeline.json + voice/*.wav từ tools/lines.mjs, _shared/tools/voice_regen.py; events.json từ core/render/events.mjs)
+- Nhạc: "Calypso Picnic" (Sol trưởng; calypso trống thép là điệu riêng của tập). Lớp nhịp theo cảnh _shared/audio/groove.py với
+  song=TL['song'] (cảnh chồng câu theo phách dùng chords='song' và BPM của phần bài hát) + accomp=True + G.theme (chủ đề của tập = điệp khúc
+  "Sweet on the feet? Out comes the straw!"). Không ai hát (§8.3): giai điệu điệp khúc do nhạc cụ hát chính của cảnh chơi (sáo).
+- Giữ các điểm nhấn viết tay của bản 22 s: xylophone vút theo cái vòi bật ra, khựng một móc đơn khi mắt Flutter phồng to, mô-típ bí mật
+  đô–mi–sol (celesta) ở chữ SWEET!, tiếng giày "kít kít", marimba chạy lên ở cú "chụp", tiếng ngân "Mmm!" của Flutter.
+- Âm thanh theo cảnh 4 lớp (§10): SCENES (năng lượng calm / normal / high / peak, lớp nền), EMO_DB, ambience.beds, out/scenes.json.
+Không dùng mẫu âm thanh của bên thứ ba. Phim phát vòng lặp: cuối phim ở hợp âm Rê (bậc năm), dẫn về hợp âm Sol ở 0,0 và cú dậm chân ở 0,5 s;
+mọi đuôi tiếng vượt quá 25 s (còi rơi, vang, nốt ngân) được gấp về đầu phim."""
 import os, sys, json, numpy as np, soundfile as sf, soxr
 HERE = os.path.dirname(os.path.abspath(__file__))
 LIB = os.environ.get('LIB') or os.path.abspath(os.path.join(HERE, '..', '..'))
 sys.path.insert(0, os.path.join(LIB, 'core', 'audio')); sys.path.insert(0, os.path.join(LIB, '_shared', 'audio'))
-from sfx import SR, t_, env_exp, bp, lp, hp, noise, norm, brown, whoosh, thump, ding, pop, click, step, compress, limit, add
-from band import fade, mf, pluck, marimba, bassn, kick, clap, hat, shaker, bell, horn, pad, riser, glide, mmm
-from band import pizz, xylo, flute, steel, tuba, claves, celesta, harp, secret   # nhạc cụ của lượt nhạc nền theo cảnh (MUSIC.md)
+from sfx import SR, t_, env_exp, bp, lp, hp, noise, norm, brown, whoosh, thump, ding, pop, click, step, compress, add
+from band import fade, mf, pluck, marimba, bassn, kick, clap, bell, pad, riser, glide, mmm
+from band import pizz, xylo, flute, steel, tuba, claves, celesta, harp, secret, vibes, triangle, timpani
 import toon as T
+from groove import Groove
+import ambience as AMB                                   # Lớp 4: nền theo bối cảnh
+sys.path.insert(0, os.path.join(LIB, '_shared'))
+from emote import EMO_DB, CHORUS_DB                      # Lớp 1: độ to theo cảm xúc của câu
+from scipy.ndimage import maximum_filter1d, uniform_filter1d
 
 TL = json.load(open(os.path.join(HERE, 'timeline.json'), encoding='utf-8'))
 EV = json.load(open(os.path.join(HERE, 'events.json'), encoding='utf-8'))['ev']
-BEAT = 60 / TL['bpm']; BAR = BEAT * 4; DUR = TL['dur']; N = int((DUR + .05) * SR); N0 = int(DUR * SR)
-NW = N + int(2.5 * SR)                          # nhạc và tiếng động được viết dài hơn phim, phần dư gấp về đầu (vòng lặp)
-at = lambda bar, beat=0: (bar * 4 + beat) * BEAT
+HIT = TL['hit']; BEAT = 60 / TL['bpm']; DUR = TL['dur']; N = int((DUR + .05) * SR); N0 = int(DUR * SR); NW = N + int(2.5 * SR)
+B = {k: np.zeros((NW if k in ('mus', 'fx') else N, 2)) for k in ('mus', 'fx', 'amb')}
+LINES = TL['lines']; L = {l['id']: l for l in LINES}
+end = lambda i: L[i]['t'] + L[i]['dur']
+endm = lambda i: L[i]['t'] + max(n['t'] + n['d'] for n in L[i]['tune']['notes']) + .1 if L[i].get('tune') else end(i)
+def speaking(t, pad_=.05, d=0.): return any(l['t'] - pad_ <= t + d and t < l['t'] + l['dur'] + pad_ for l in LINES)
+def mixl(*xs): n = max(len(x) for x in xs); return sum(np.pad(x, (0, n - len(x))) for x in xs)
 rng = np.random.default_rng(11)
-B = {k: np.zeros((NW if k in ('mus', 'fx') else N, 2)) for k in ('mus', 'fx', 'amb', 'vox')}
-def mixl(*xs):
-    n = max(len(x) for x in xs); return sum(np.pad(x, (0, n - len(x))) for x in xs)
+P_ZOOM, P_SPOTS, P_CH1, P_CH2 = [p['t0'] for p in TL['song']['parts']][1:]
+CTA0 = round(L['L09']['t'] - .13, 2)                      # cảnh câu hỏi kết bắt đầu ngay trước câu (cùng phần E của bài)
+CH1_END = HIT['lensOut']
 
 
-# ---------- nhạc: "Calypso picnic" ở giọng G (MUSIC.md) — khác SHORT-001 về giọng, điệu và nhạc cụ ----------
-# Trống thép (steel pan), bass tresillo 3+3+2, phách gỗ son clave; marimba và ukulele của ban nhạc kênh vẫn có mặt.
-# Mô-típ bí mật đô–mi–sol (band.secret) ở giọng G khi điểm nếm sáng. Vòng lặp: hai nốt cuối phim (21,0 · 21,5) + nốt đầu phim (0,0, hợp âm D)
-# dẫn vào cú dậm chân (0,5 s, hợp âm G); đuôi tiếng sau 22 s được gấp về đầu phim như cũ.
-# v5 (nhạc nền sinh động, MUSIC.md): lớp nhịp theo cảnh (_shared/audio/groove.py) đổi điệu ở mỗi cảnh: calypso → pop nảy khi kéo xa →
-# trống thép rải khi soi (kể cả chữ "sweet") → calypso đầy khi tia ngọt chạy lên và cái vòi → nửa nhịp ấm ở "Wow" → shuffle ukulele ở sổ → calypso khi Flutter bay vào →
-# rón rén ở gag → calypso về khung đầu. Lớp nhịp thưa dưới lời, chen câu đáp vào khoảng trống, có dấu ở chỗ đổi cảnh.
-from groove import Groove
+# ---------- nhạc: bảng cảnh (Sound Design Plan) theo bài hát ----------
 mus = B['mus']
-HIT = TL['hit']
-# khựng (ngắt nhạc): lúc mắt Flutter phồng to sau cú bung vòi; lúc Flutter vừa đậu lên trang, ngay trước "NOT my pages!"
-REST = ((1.0, 1.2), (HIT['land'], HIT['land'] + .18))   # khựng ngắn (một móc đơn) khi mắt phồng to, nhịp chạy tiếp ngay
+REST = ((1.0, 1.2),)                                      # khựng một móc đơn khi mắt Flutter phồng to sau cú bung vòi
 def M(x, t, g=1., pan=0.):
     if any(a - .02 <= t < b - .02 for a, b in REST): return
     add(mus, x, t, g, pan)
-def seq(inst, ns, t0, step, g=1., pan=0., d=None, ramp=0.):
+def seq(inst, ns, t0, step_, g=1., pan=0., d=None, ramp=0.):
     for i, n in enumerate(ns):
-        if n: M(inst(n, d) if d else inst(n), t0 + i * step, g * (1 + ramp * i), pan)
-def strum(inst, ns, t, g=.55, d=None, spread=.014):
+        if n: M(inst(n, d) if d else inst(n), t0 + i * step_, g * (1 + ramp * i), pan)
+def strum(inst, ns, t, g=.45, d=None, spread=.014):
     for k, n in enumerate(ns): M(inst(n, d) if d else inst(n), t + k * spread, g, -.35 + .7 * k / max(1, len(ns) - 1))
-def cymbal(t, g=.25, br=4500): M(T.cymbal(1.6, 1., br), t, g, .15)
-G_, C_, D_, EM = (43, (67, 71, 74)), (48, (67, 72, 76)), (50, (66, 69, 74)), (40, (67, 71, 76))
 
-# — lớp nhịp theo cảnh (v5): bảng ở MUSIC.md —
-LINES = TL['lines']
-AVOID = [(HIT['sproing'] - .05, 1.25), (1.4, 2.3), (at(2) - .45, at(2)), (HIT['tap'] - .05, HIT['tap'] + .7), (HIT['sweet'] - .05, HIT['sweet'] + .5),
-         (HIT['sigA'] - .05, HIT['sigA'] + 1.0), (HIT['straw'] - .05, HIT['straw'] + .5), (HIT['shrug'] - .05, HIT['shrug'] + .6),
-         (HIT['fly'], HIT['land'] + .2), (HIT['land'] + .15, HIT['land'] + .6), (11.1, 11.7), (HIT['mmm'] - .05, HIT['mmm'] + .65), (HIT['recall'] - .05, DUR)]   # sáo viết tay sau "straw"; "Mmm!" đứng một mình
-# Sound Design Plan (11/2026, QUALITY.md §4, SOUND-PLAN.md): mỗi cảnh một phong cách nhạc, một BPM, một nhạc cụ hát chính, một cách chuyển.
-# Giữ 120 BPM ở cú dậm chân (nối vòng lặp, các nốt viết tay theo lưới phim) và ở cảnh kết về khung đầu; các cảnh giữa đổi BPM theo nội dung.
-G = Groove(M, BEAT, LINES, seed=2, avoid=AVOID, plan=True)
-G.mark('nối vòng lặp', 0, HIT['stomp'], 'break', 'D', '', 1, mood='suspense', arc='open', what='Khung 0: chân Flutter nhấc lên, chữ móc nảy',
-       emo='tò mò', why='Nửa giây đầu chỉ có hợp âm Rê nối từ cuối phim và tiếng pop của chữ, để cú dậm chân sau đó bật ra.')
-G.sec('dậm chân · calypso', HIT['stomp'], HIT['pull'], 'calypso', 'G', 'G', bass='bassn', comp='steel', lead='xylo', kit='latin', energy=2, cue=False,
-      bpm=120, mood='playful', arc='open', what='Flutter dậm chân lên bánh, vòi bật ra "sproing": "What if your socks could taste your snack?"',
-      emo='bất ngờ, buồn cười', why='Calypso trống thép là màu picnic của tập; xylophone vút theo cái vòi bật ra, khựng một móc đơn khi mắt Flutter phồng to.')
-G.sec('kéo xa · pop nảy', HIT['pull'], HIT['tap'], 'bounce', 'G', 'G', bass='bassn', comp='pluck', lead='pianohi', kit='toy', energy=3,
-      bpm=128, mood='happy', arc='open', what='Máy kéo xa, Miss Loupe giơ kính: "Let\'s zoom in!"', emo='háo hức',
-      why='Nhanh lên 128 BPM, ukulele và piano sáng cho lời mời "zoom in" vui như mở quà.')
-G.sec('soi · trống thép rải', HIT['tap'], HIT['sigA'], 'float', 'G', 'G,C Em,C', bass='bassn', arp='steel', lead='celesta', kit='latin', energy=2,
-      bpm=104, mood='magic', arc='build', what='Trong kính: bàn chân chạm bánh, điểm nếm sáng lên: "Its feet have tiny taste spots." – "It\'s sweet!"',
-      emo='kỳ diệu, khám phá', why='Chậm lại 104 BPM để nhìn kỹ: trống thép rải như giọt sáng, celesta chơi mô-típ bí mật đúng lúc điểm nếm bừng lên.')
-G.sec('tia ngọt · calypso đầy', HIT['sigA'], HIT['lensOut'], 'calypso', 'G', 'D G', bass='bassn', comp='steel', lead='flute', kit='bongo', energy=3, g=.85,
-      bpm=126, mood='bouncy', arc='peak', what='Tia "ngọt" chạy từ chân lên đầu: "So out comes its curly straw!" – cái vòi duỗi ra hút',
-      emo='phấn khích', why='Cao trào của bí mật: calypso đầy 126 BPM, bongo và bass móc đơn dồn theo tia ngọt chạy lên, sáo bay theo cái vòi duỗi ra.')
-G.sec('Wow · nửa nhịp ấm', HIT['lensOut'], 12.4, 'sway', 'G', 'G Em', bass='bassn', comp='harp', lead='vibes', kit='tri', energy=1,
-      bpm=108, mood='cute', arc='end', what='Kính lùi ra, Miss Loupe: "Wow!" – Flutter nhún vai', emo='ấm áp, thán phục',
-      why='Sau cao trào là một hơi thở: nửa nhịp đung đưa, đàn hạc và vibraphone mềm, triangle nhẹ cho chữ "Wow" đáng yêu.')
-G.sec('giày · chụp sticker', 12.4, HIT['stamp'], 'break', 'C', 'C', cue=False, mood='suspense', arc='end', what='Đôi giày "nếm" thử, kính chụp, sticker bay vào sổ',
-      emo='bất ngờ', why='Gần như ngắt nhạc để nghe tiếng giày và cú chụp; marimba chạy lên và đàn hạc vuốt (viết tay) đưa máy xuyên qua kính.')
-G.sec('sổ · ukulele nắng', HIT['stamp'], HIT['fly'], 'sunny', 'G', 'G C', bass='bassn', comp='pluck', lead='toypiano', kit='clap', energy=2,
-      bpm=116, mood='happy', arc='end', what='Sticker dán vào sổ; Albie: "Six legs? In you go!"', emo='vui, tự hào',
-      why='Ukulele quạt và vỗ tay cho niềm vui sưu tầm; piano đồ chơi đáp sau câu của Albie; dưới giọng trầm của Albie không có bass.')
-G.sec('Flutter bay vào', HIT['fly'], HIT['land'], 'gallop', 'D', 'D', bass='bassn', comp='marimba', lead='flute', kit='latin', energy=3, fills=False,
-      bpm=132, mood='bouncy', arc='end', what='Flutter bay vụt vào trang sổ', emo='háo hức',
-      why='Phi ngựa 132 BPM trong 0,8 s, sáo vút lên láy theo cánh bướm (viết tay).')
-G.sec('gag · rình rập', HIT['land'], 20.4, 'sneak', 'Em', 'Em C', bass='tuba', comp='pizz', lead='bassoon', kit='comic', energy=1, cue=False,
-      bpm=108, mood='funny', arc='end', what='Flutter đậu lên trang, hút thử: Albie "Not my pages!" – Flutter "Mmm!"',
-      emo='hài hước, tinh nghịch', why='Rình rập hài 108 BPM: tuba staccato, mõ hai cao độ, bassoon "bùm" sau "Not my pages!", rồi để "Mmm!" đứng một mình.')
-G.sec('câu hỏi · về khung đầu', 20.4, DUR, 'calypso', 'G', 'G', bass='bassn', comp='pluck', lead='marimba', kit='pop', energy=2, reprise=True,
-      bpm=120, mood='happy', arc='end', what='"What would YOUR feet taste?" – Flutter bay lên, về khung đầu', emo='háo hức, mời gọi',
-      why='Calypso của móc trở lại ở 120 BPM cho vòng lặp liền; giai điệu sang marimba, đệm ukulele, bộ gõ pop để khác cú dậm chân mở đầu.')
-G.answer(1.45, HIT['curl'], at(2) - .38, 11.15, HIT['shrug'], HIT['fly'] + .1, HIT['land'] + .19, at(10, 2))   # câu đáp viết tay bên dưới ("hm?", "hử?", sáo bay vào…)
-G.play(); os.makedirs(os.path.join(HERE, 'out'), exist_ok=True); G.save(os.path.join(HERE, 'out', 'music.json'), color='"Calypso picnic" (Sol trưởng)')
+AVOID = [(HIT['sproing'] - .05, 1.25), (1.4, 2.0), (HIT['tap'] - .05, HIT['tap'] + .3), (end('L03'), L['L05']['t']),
+         (HIT['shoe'][0] - .1, HIT['zoomOut'][1] + .2), (HIT['fly'], HIT['land'] + .6), (end('L08'), L['L10']['t']),
+         (HIT['mmm'] - .05, HIT['mmm'] + .65), (HIT['recall'] - .05, DUR)]
+G = Groove(M, BEAT, LINES, meter=4, seed=2, avoid=AVOID, plan=True, song=TL['song'], accomp=True)
+# chủ đề của tập (accomp): điệp khúc "SWEET on the FEET? … OUT comes the STRAW!" — rê rê mi rê, mi rê si sol, nhịp móc kép (gấp đôi tốc độ của
+# điệp khúc) để vừa khoảng trống ~0,9 s giữa điệp khúc 1 và "Wow!" (phim gần như nói liền)
+G.theme([7, 7, 9, 7, 9, 7, 4, 0], [0, .5, 1, 1.5, 2.5, 3, 3.5, 4], every=10., first=False)
+G.sec('móc · dậm chân, vòi bung', 0, P_ZOOM, 'calypso', 'G', 'song', bass='bassn', comp='steel', lead='xylo', kit='latin', energy=2, cue=False,
+      bpm=120, mood='playful', arc='open', what='Flutter dậm chân lên miếng dưa, cái vòi tự bung ra "sproing": "What if your socks could taste your snack?" (đọc vào phách)',
+      emo='bất ngờ, buồn cười', why='Điệu riêng của tập: calypso trống thép (bass tresillo, son clave) là màu picnic; xylophone vút theo cái vòi bật ra, khựng một móc đơn khi mắt Flutter phồng to.')
+G.sec('"Let\'s zoom in!"', P_ZOOM, P_SPOTS, 'bounce', 'G', 'song', bass='bassn', comp='pluck', lead='pianohi', kit='toy', energy=3,
+      bpm=128, mood='happy', arc='open', what='Máy kéo xa, Miss Loupe trượt vào: "Let\'s zoom in!" (câu cửa miệng, vào phách), kính phóng vào bàn chân', emo='háo hức',
+      why='Pop nảy 128 BPM, ukulele chặn hợp âm của bài; piano sáng đáp sau câu cửa miệng như mở quà.')
+G.sec('kính · điểm nếm sáng', P_SPOTS, P_CH1, 'float', 'G', 'song', bass='upright', comp='pizz', arp='steel', lead='celesta', kit='tri', energy=2, tr='gliss',
+      bpm=108, mood='magic', arc='build', what='Trong kính: điểm nếm sáng lần lượt trên ba bàn chân, kính lia theo: "Its feet have tiny taste spots." (đọc vào phách); nước dưa dâng: SWEET!',
+      emo='kỳ diệu, khám phá', why='Rải lơ lửng 108 BPM (vẫn tươi): trống thép rải như giọt sáng, celesta chơi mô-típ bí mật đô–mi–sol ngay khi chữ SWEET! bật ra.')
+G.sec('điệp khúc 1 · tia ngọt, vòi duỗi', P_CH1, CH1_END, 'calypso', 'G', 'song', bass='bassn', comp='steel', lead='flute', kit='bongo', energy=3, tr='riser',
+      bpm=120, mood='bouncy', arc='peak', what='Điệp khúc lần 1 "Sweet on the feet? Out comes the straw!": tia "ngọt" chạy từ chân lên đầu, cái vòi duỗi ra hút nước dưa',
+      emo='phấn khích, vỡ lẽ', why='Cao trào của bí mật: calypso đầy với bongo, sáo chơi giai điệu điệp khúc dưới câu (đi quanh Rê rồi rải xuống Sol như cái vòi duỗi xuống); vỗ tay phách 2 và 4.')
+G.sec('"Wow!" · nhìn xuống giày', CH1_END, HIT['shoe'][0] - .1, 'twinkle', 'G', 'G Em', bass='bassn', comp='pluck', lead='glock', kit='tri', energy=2,
+      bpm=112, mood='cute', arc='end', what='Kính rời bướm, máy đẩy vào Miss Loupe: "Wow!", cô nhìn xuống đôi giày của mình', emo='ấm áp, thán phục',
+      why='Hộp nhạc lấp lánh 112 BPM sau cao trào: glockenspiel hát lại chủ đề của tập (giai điệu điệp khúc, nhanh gấp đôi) ngay khi kính rời đi, ukulele gảy nhẹ, triangle cho chữ "Wow" đáng yêu.')
+G.mark('giày "kít kít"', HIT['shoe'][0] - .1, HIT['snap'], 'break', 'G', 'pizz xylo', 2, mood='funny', arc='end',
+       what='Miss Loupe nhấc giày gõ hai cái "kít kít"… chẳng nếm được gì, nhún vai rồi cười', emo='buồn cười',
+       why='Khựng hài 0,9 s: nhạc dừng để nghe tiếng giày, pizzicato "hm?" và xylophone "hử?" đáp (viết tay); không có hồi hộp.')
+G.mark('chụp → sổ', HIT['snap'], HIT['stamp'], 'jingle', 'G', 'marimba harp', 2, mood='happy', arc='end', what='Kính "chụp" Flutter, máy xuyên qua mặt kính, sticker hiện trên trang sổ',
+       emo='háo hức', why='Tiếng "chụp" của ban nhạc kênh: marimba chạy lên, đàn hạc vuốt qua mặt kính rồi vuốt xuống khi máy lùi ra.')
+G.sec('sổ · Albie đếm chân', HIT['stamp'], HIT['fly'], 'sunny', 'G', 'G C', bass='bassn', comp='banjo', lead='kazoo', kit='clap', energy=2,
+      bpm=116, mood='happy', arc='end', what='Sticker "Taste with feet" dán vào sổ; Albie đếm chân bằng đầu trang: "Six legs? In you go!", nảy lên đúng "go!"',
+      emo='vui, tự hào', why='Banjo quạt và vỗ tay cho niềm vui sưu tầm; kazoo đáp sau câu cửa miệng như Albie khoe; dưới giọng trầm của Albie lớp nhịp tự bỏ bass.')
+G.sec('gag · Flutter đậu lên trang', HIT['fly'], P_CH2, 'polka', 'G', 'D G', bass='tuba', comp='pizz', lead='bassoon', kit='comic', energy=2, tr='run',
+      bpm=126, mood='funny', arc='end', what='Flutter bay vụt vào, đậu lên trang giấy-tay của Albie; Albie giơ trang lên: "Not my pages!" (nói)',
+      emo='hài hước, tinh nghịch', why='Polka hài 126 BPM: sáo vút theo cánh bướm bay vào (viết tay), tuba và pizzicato nảy, bassoon "bùm" sau "Not my pages!".')
+G.sec('điệp khúc 2 · vòi lại duỗi', P_CH2, CTA0, 'calypso', 'G', 'song', bass='bassn', comp='steel', lead='flute', kit='bongo', energy=3, tr='pickup',
+      bpm=120, mood='bouncy', arc='end', reprise=True, what='Miss Loupe trượt vào, soi kính vào chân Flutter trên trang: điểm nếm sáng, vòi duỗi ra hút góc trang; điệp khúc lần 2; "Mmm!"',
+      emo='vui, đọc theo', why='Nhắc lại đúng nhạc của điệp khúc lần 1 (reprise): sáo chơi lại giai điệu điệp khúc để trẻ nhận ra và đọc theo.')
+G.sec('câu hỏi · về khung đầu', CTA0, DUR, 'gallop', 'G', 'song', bass='bassn', comp='marimba', lead='xylo', kit='pop', energy=2,
+      bpm=120, mood='happy', arc='end', what='"What would YOUR feet taste?" (đọc vào phách); trang sổ trượt lên, chữ móc trở lại; Flutter bay vụt vào ống kính',
+      emo='háo hức, mời gọi', why='Phi ngựa (nhịp kép) 120 BPM theo cú bay vào ống kính; kết trên hợp âm Rê nên vòng lặp về Sol của cú dậm chân ở khung đầu.')
+G.answer(1.45, HIT['curl'], HIT['shrug'] + .1, HIT['fly'] + .1, end('L08') + .05, HIT['mmm'] + .62)   # câu đáp viết tay bên dưới
+G.play()
+os.makedirs(os.path.join(HERE, 'out'), exist_ok=True)
+G.save(os.path.join(HERE, 'out', 'music.json'), color='"Calypso Picnic" (Sol trưởng, calypso trống thép; điệp khúc "Sweet on the feet? Out comes the straw!" ở sáo)')
 
-# — Hook 0–2,45 s: dậm chân → tò mò, khựng khi mắt phồng to → "hả?" —
-M(kick(.8), 0., .35); M(bassn(50, .3), 0., .6); M(T._ting(mf(98), .5), 0., .16, .4); M(steel(74, .5), 0., .3, .2)   # nốt đầu phim (D) nối từ cuối phim
-ts = HIT['stomp']; M(kick(), ts, 1.1); M(bassn(43, .5), ts, 1.2); strum(steel, (67, 71, 74, 79), ts, .5, .6); M(xylo(79), ts + .01, .35, .2); cymbal(ts, .16, 5000)
-seq(xylo, (74, 79, 83), HIT['sproing'], .045, .42, .25)                   # vòi bật ra: xylophone vút lên, rồi khựng 1,0–1,2 s
-seq(pizz, (71, 74), 1.45, .12, .42, -.15, d=.18)                           # cúi nhìn cái vòi: "hm?"
-seq(pizz, (74, 71, 67), HIT['curl'], .12, .38, -.15, d=.18)               # vòi cuộn lại
-
-# — Soi trong kính 4–10,3 s: khám phá → "sweet" → tia ngọt → cái vòi —
-seq(steel, (74, 76, 79), at(2) - .38, .12, .4, .25)                        # câu dẫn trước "Its feet have tiny taste spots"
-secret(M, celesta, 79, HIT['tap'], .17, .4, .35)                           # điểm nếm sáng: mô-típ bí mật ở giọng G
-tsw = HIT['sweet']                                                         # "It's sweet!": hợp âm C bừng lên
-M(kick(.8), tsw, .8); M(bassn(48, .5), tsw, 1.0); M(xylo(84), tsw, .2, .25); M(xylo(88), tsw + .07, .18, .25); cymbal(tsw, .12, 5500)   # nhỏ, để chữ "sweet" rõ
-M(pad([62, 69, 72], 1.1), HIT['sigA'], .6)                                 # tia "ngọt" chạy lên: D7 chờ, bass móc đơn dồn
-seq(pizz, (50,) * 8, HIT['sigA'], BEAT / 4, .24, 0., d=.14, ramp=.08)
-seq(harp, (67, 71, 74, 79), HIT['straw'], .1, .2, -.2, d=.8)              # vòi duỗi ra: đàn hạc rải G đi lên
-
-# — Nhịp "ồ" 10,3–14 s: ấm, rồi gần như ngắt nhạc cho tiếng giày —
-M(pad([64, 67, 71], 1.6), HIT['lensOut'], .5); M(flute(71, .8), 11.15, .38, .2)   # sáo vào sau chữ "straw" (QA: nốt Si nằm giữa dải giọng)
-M(pad([64, 67, 72], 2.4), 11.5, .7); M(flute(72, .5), 11.2, .3, .2)
-seq(xylo, (71, 67), HIT['shrug'], .25, .4, .3)                             # nhún vai: "hử?"
-seq(marimba, (67, 69, 71, 74, 79), HIT['snap'] + .04, .07, .5, .2, ramp=.1)   # v4: "chụp": marimba chạy lên
+# — Móc 0–2,45 s: dậm chân → vòi bật ra (xylophone vút, khựng) → cúi nhìn "hm?" → vòi cuộn —
+ts = HIT['stomp']; M(kick(), ts, 1.0); M(bassn(43, .5), ts, 1.1); strum(steel, (67, 71, 74, 79), ts, .45, .6); M(T.cymbal(1.6, 1., 5000), ts, .14, .15)
+seq(xylo, (74, 79, 83), HIT['sproing'], .045, .42, .25)
+seq(pizz, (71, 74), 1.45, .12, .4, -.15, d=.18)
+seq(pizz, (74, 71, 67), HIT['curl'], .12, .36, -.15, d=.18)
+# — Kính bật vào bàn chân: đàn hạc vuốt lên —
+M(T.gliss(67, 91, .45, .24, 'harp'), HIT['zoom'], .8)
+# — SWEET!: mô-típ bí mật đô–mi–sol ở giọng Sol (celesta), hợp âm Sol bừng lên —
+secret(M, celesta, 79, HIT['sweet'] + .05, .17, .4, .35)
+M(kick(.8), HIT['sweet'], .7); M(bassn(43, .5), HIT['sweet'], .9); M(xylo(86), HIT['sweet'], .18, .25); M(T.cymbal(1.6, 1., 5500), HIT['sweet'], .12, .1)
+# — Điệp khúc 1: riser → chũm chọe + timpani mở cao trào; vỗ tay phách 2 và 4 dưới hai lần điệp khúc —
+M(riser(.4, .9), P_CH1 + .2, .35); M(timpani(43, .8, 1.0), L['L05']['t'] + .12, .45)
+for c0 in (L['L05']['t'] + .12, L['L10']['t'] + .12):
+    for k in (1, 3, 5, 7):
+        M(clap(.9), c0 + k * .5, .26, -.2); M(clap(.7), c0 + k * .5 + .012, .16, .25)
+# — (khoảng giữa điệp khúc 1 và "Wow!": glockenspiel hát chủ đề của tập, lớp nhịp tự đặt) · nhún vai "hử?"; "chụp": marimba chạy lên, đàn hạc vuốt —
+seq(pizz, (67, 71), HIT['shoe'][0] + .3, .12, .32, -.1, d=.16)          # giữa hai tiếng giày: "hm?"
+seq(xylo, (79, 74), HIT['shrug'] + .1, .2, .38, .3)                    # nhún vai: "hử?"
+seq(marimba, (67, 71, 74, 79, 83), HIT['snap'] + .04, .07, .5, .2, ramp=.1)
 M(T.gliss(79, 100, HIT['zoomIn'][1] - HIT['zoomIn'][0], .28, 'harp'), HIT['zoomIn'][0], .9)
 M(T.gliss(96, 79, HIT['zoomOut'][1] - HIT['zoomOut'][0], .2, 'harp'), HIT['zoomOut'][0], .7)
+ti = HIT['stamp']; M(kick(.9), ti, .8); strum(steel, (71, 74, 79, 83), ti, .4, .5); M(xylo(91), ti + .02, .28, .3)
+M(celesta(91, .8), HIT['go'] + .02, .3, -.2); M(celesta(95, .8), HIT['go'] + .1, .22, -.2)   # "go!": sticker lắc, sao nhỏ
+# — Flutter bay vào: sáo vút lên, láy; đậu lên trang: "ối!" hợp âm Sol ngắn + tuba —
+seq(flute, (74, 76, 79, 81, 83, 86, 83, 86), HIT['fly'] + .1, .085, .36, .3, d=.12)
+strum(pizz, (67, 71, 74), HIT['land'] + .19, .45, .16); M(tuba(43, .4, .6, bend=-3), HIT['land'] + .19, .45)
+seq(lambda m, d: tuba(m, d), (43, 38), end('L08') + .05, .14, .4, -.1, d=.12)   # bassoon/tuba "bùm" sau "Not my pages!"
+# — "Mmm!": đáp bằng vibraphone đi lên; chữ móc trở lại: hợp âm Sol nhỏ; cuối phim: Rê → (vòng lặp) Sol ở 0,0 —
+seq(vibes, (79, 83, 86), HIT['mmm'] + .62, .1, .3, .2, d=.4)
+strum(pluck, (67, 71, 74, 79), HIT['recall'] + .3, .22, .6)
+M(steel(74, .45), DUR - .5, .32, .2); M(steel(78, .45), DUR - .25, .3, .2); M(bassn(50, .3), DUR - .25, .8)
 
-ti = HIT['stamp']; M(kick(.9), ti, .9); cymbal(ti, .3, 4500); strum(steel, (67, 71, 74, 79), ti, .4, .6)   # v4: nhấn ở cú dán sticker
 
-# — Sổ 14–18 s: sticker; Albie (lớp nhịp: shuffle ukulele, không bè trầm dưới giọng trầm của Albie); Flutter bay vào —
-tst = HIT['stamp']; strum(steel, (71, 74, 79, 83), tst, .45, .5); M(xylo(91), tst + .02, .3, .3); M(kick(.6), tst, .5)
-seq(flute, (74, 76, 79, 81, 83, 86, 83, 86), HIT['fly'] + .1, .085, .4, .3, d=.12)   # Flutter bay vào: sáo vút lên, láy
-
-# — Gag 18–21,25 s: khựng → "NOT my pages!" → "Mmm!" → nhịp vui trở lại —
-strum(pizz, (64, 67, 71), HIT['land'] + .19, .5, .16); M(tuba(40, .4, .6, bend=-3), HIT['land'] + .19, .5)   # "ối!": hợp âm Em ngắn
-seq(steel, (71, 72), at(10, 2), BEAT, .5, .2)                              # vòng lặp: hai nốt cuối phim → nốt D ở 0,0 → G ở 0,5
-M(bassn(50, .3), at(10, 3), .9); M(claves(), at(10, 3), .4, .3)
-
-# — cường độ theo cảnh (chuyển mềm 0,3 s) —
-LEVEL = ((0, .72), (HIT['pull'], .95), (at(2), .85), (tsw, .8), (HIT['sigA'], .9), (HIT['lensOut'], .75), (12., .6), (HIT['snap'], 1.0), (ti, .85), (ti + .3, .78),   # v4: dâng ở cú chụp và chữ móc trở lại
-         (HIT['fly'], 1.), (HIT['land'], .8), (HIT['mmm'], .85), (20.4, .6), (HIT['recall'] + .8, .9))   # dưới câu hỏi kết: hạ nhạc để lời rõ
+# — cường độ theo cảnh (chuyển mềm 0,3 s): dâng ở khám phá / bất ngờ, hạ dưới lời (≈ 0,8 dưới câu theo phách, thấp hơn dưới câu nói) —
+LEVEL = ((0, .92), (.15, .8), (HIT['stomp'], 1.0), (HIT['stomp'] + .3, .8), (endm('L01') - .1, .95), (L['L02']['t'], .8), (end('L02'), .95), (HIT['zoom'] + .4, .95),
+         (L['L03']['t'], .78), (end('L03'), 1.0), (L['L05']['t'], .82), (end('L05'), 1.0), (L['L06']['t'], .62), (end('L06'), .9), (HIT['snap'], 1.0),
+         (HIT['stamp'] + .3, .8), (L['L07']['t'], .56), (end('L07'), .95), (HIT['land'], 1.0), (L['L08']['t'], .56), (end('L08'), .95),
+         (L['L10']['t'], .82), (end('L10'), .95), (L['L09']['t'], .74), (end('L09'), 1.0))
 tt = np.arange(len(mus)) / SR; lev = np.full(len(mus), LEVEL[0][1])
 for (t, g), (_, g0) in zip(LEVEL[1:], LEVEL[:-1]): lev = np.where(tt >= t - .15, np.where(tt < t + .15, g0 + (g - g0) * (tt - t + .15) / .3, g), lev)
 mus *= lev[:, None]
 
 
+# ---------- thiết kế âm thanh theo cảnh: mỗi cảnh một mức năng lượng và một lớp nền (QUALITY.md §10) ----------
+SCENES = [('hook', 0, P_ZOOM, 'high', 'meadow'), ('zoom', P_ZOOM, P_SPOTS, 'normal', 'meadow'), ('spots', P_SPOTS, P_CH1, 'calm', 'meadow'),
+          ('chorus1', P_CH1, CH1_END, 'peak', 'meadow'), ('wow', CH1_END, HIT['zoomIn'][0], 'normal', 'meadow'),
+          ('album', HIT['zoomIn'][0], HIT['fly'], 'normal', 'paper_room'), ('gag', HIT['fly'], P_CH2, 'high', 'meadow'),
+          ('chorus2', P_CH2, CTA0, 'high', 'meadow'), ('cta', CTA0, DUR, 'normal', 'meadow')]
+EDB = {'calm': -8., 'normal': -3., 'high': 1.5, 'peak': 3.}                # dB cho nhạc và nền (tiếng động: một nửa)
+VDB = {'calm': -2., 'normal': 0., 'high': 1., 'peak': 1.5}                # giọng cũng theo cảnh, nhẹ hơn nhạc
+def energy_gain(n, k=1., table=None):
+    t_s = np.arange(n) / SR; g = np.zeros(n); table = table or EDB
+    for _, a, b, en, _a in SCENES: g[(t_s >= a) & (t_s < b)] = table[en] * k
+    g = uniform_filter1d(g, int(.5 * SR)); return 10 ** (g / 20)
+
+
 # ---------- tiếng động theo sự kiện ----------
 fx = B['fx']
+def fade_safe(x): n = min(len(x), int(.01 * SR)); x = x.copy(); x[:n] *= np.linspace(0, 1, n); x[len(x) - n:] *= np.linspace(1, 0, n); return x
 def wings(d):
-    tt = t_(d); return lp(noise(d), 1400) * (.5 + .5 * np.sin(2 * np.pi * 12 * tt)) ** 2 * np.sin(np.pi * tt / d) * .35
+    tt = t_(d); return fade_safe(lp(noise(d), 1400) * (.5 + .5 * np.sin(2 * np.pi * 12 * tt)) ** 2 * np.sin(np.pi * tt / d) * .35)
 def bubbles(d):
     x = np.zeros(int(d * SR))
     for k in range(int(d * 9)):
-        s = int(rng.uniform(0, d - .06) * SR); b = glide(rng.uniform(700, 1400), rng.uniform(1500, 2400), .05, .25); x[s:s + len(b)] += b
+        s = int(rng.uniform(0, d - .06) * SR); b = glide(rng.uniform(1500, 2400), rng.uniform(2600, 3600), .05, .22); x[s:s + len(b)] += b
     return x
 def stamp(): return mixl(thump(.8, 95) * .7, hp(noise(.07), 1200) * env_exp(.07, .012) * .6)
 def squish():                                   # chân dậm lên miếng dưa mọng nước
@@ -149,114 +167,137 @@ def splash():
     for k in range(7):
         s = int(rng.uniform(0, .3) * SR); b = glide(rng.uniform(900, 1600), rng.uniform(2000, 3200), .045, .22); x[s:s + len(b)] += b
     return x
-def signal(d):                                  # tia "ngọt": chuỗi chuông đi lên theo tia sáng
+def signal(d):                                  # tia "ngọt": chuỗi chuông đi lên theo tia sáng (dưới điệp khúc: nhỏ, dải cao)
     x = np.zeros(int((d + .9) * SR))
-    for i, n in enumerate((79, 81, 84, 86, 88, 91)):
+    for i, n in enumerate((84, 86, 88, 91, 93, 96)):
         s = int(i * d / 6 * SR); b = bell(n, .5 + .06 * i, .7); x[s:s + len(b)] += b[:len(x) - s]
     return x
 def squeak(v=.5):                               # giày gõ: tiếng "kít" cao su
     tt = t_(.11); f = 1500 + 900 * np.sin(np.pi * tt / .11)
     return mixl(fade(np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * tt / .11) * .35, .003, .02) * v, step(.4) * .3)
+def tastespot(n):                               # một điểm nếm sáng lên: "ting" cao, lên dần theo từng bàn chân (dưới lời: dải cao, nhỏ)
+    return mixl(T.tink(.35, 4400 + 500 * n), np.pad(T._ting(mf(96 + 2 * n), .35, .3), (int(.02 * SR), 0)))
 SFX = {
+    'titlepop': lambda e: mixl(T.bubble(1600, .5, .06, 2.4), np.pad(T._ting(mf(103), .5, .35), (int(.02 * SR), 0))),
+    'wordpop': lambda e: mixl(T.boing(220 + 120 * e.get('n', 0), .35, .3, 2.4, 16.), np.pad(pop(.6) * .45, (int(.02 * SR), 0)), T.bubble(1300 + 500 * e.get('n', 0), .35, .05, 2.4)),
+    'flutter': lambda e: wings(e.get('d', .6)),
     'squish': lambda e: squish(), 'splash': lambda e: splash(),
     'punch': lambda e: T.swish(.3, .3, 1500, 6000, True, .85, .1),                                      # máy đẩy cận
-    'shrink': lambda e: T.whistle(2400, 1200, .3, .2),     # chữ móc thu lại
-    'swipe': lambda e: T.swipe(e.get('d', .3), .32, True, e.get('lo', 1500), e.get('hi', 5500)),
-    'tink': lambda e: T.tink(.3),
-    'titlepop': lambda e: mixl(T.bubble(1600, .5, .06, 2.4), np.pad(T._ting(mf(103), .5, .35), (int(.02 * SR), 0))),   # chữ móc bật ra ở khung đầu
-    'swishout': lambda e: T.swish(.5, .22, 1500, 5000, False),                                 # dưới chữ "curly straw": dải cao, nhỏ (QA)
-    'push': lambda e: T.swish(.8, .18, 250, 1500, True, .75, .6),
-    'wonder': lambda e: T.sparkle(1.1, .5, 91, 108, 9, 4, 'down'),
-    'lensiris': lambda e: mixl(T.swirl(.5, .45, 5, 800, 3400), T.swell(.5, .55, 79, 103)),       # kết thúc đúng 14,0
-    'page': lambda e: mixl(T.paper(.35, .45, 5, 1), T.bubble(520, .3, .09)),
-    'ding': lambda e: T.ding(e.get('m', 88), .4, .7),
-    'paper': lambda e: T.paper(.22, .3, 4, 3),
-    'flyby': lambda e: T.swish(.4, .5, 300, 2400, True, .85),
-    'spot': lambda e: mixl(T.swirl(.45, .45, 6, 700, 3000), T.revcymbal(.45, .3)),                # dâng đến đúng điểm lặp
-    'descend': lambda e: T.whistle(1300, 700, e.get('d', .45), .22),
     'sproing': lambda e: mixl(glide(300, 1100, .22, .32, .08), np.pad(pop(.6) * .4, (int(.2 * SR), 0))),
     'curl': lambda e: glide(900, 350, e.get('d', .45), .2, .05),
+    'tink': lambda e: T.tink(.3),
     'pullback': lambda e: mixl(whoosh(.9, .6) * .8, lp(noise(.9), 300) * np.sin(np.pi * t_(.9) / .9) * .2),
-    'whoosh': lambda e: whoosh(e.get('d', .35), e.get('v', .5)),
-    'zoom': lambda e: mixl(riser(.6, 1.), T.whistle(420, 1250, .55, .15)),
+    'shrink': lambda e: T.whistle(2400, 1200, .3, .2),                                                   # chữ móc thu lại
+    'swipe': lambda e: T.swipe(e.get('d', .3), .32, True, e.get('lo', 1500), e.get('hi', 5500)),
+    'zoom': lambda e: mixl(riser(.5, .9), T.whistle(420, 1250, .5, .12)),
     'tap': lambda e: mixl(step(.7), thump(.3, 140) * .5),
-    'sparkle': lambda e: mixl(*(np.pad(bell(n, .6, .9), (int(i * .07 * SR), 0)) for i, n in enumerate((88, 91, 95)))) * .6,   # dưới câu "Its feet have tiny taste spots" (QA)
-    'bubbles': lambda e: bubbles(e.get('d', 1.)) * .45,
+    'tastespot': lambda e: tastespot(e.get('n', 0)),
+    'bubbles': lambda e: bubbles(e.get('d', 1.)) * .4,
     'chime': lambda e: mixl(ding(.55) * .5, bell(84, .7)),
-    'signal': lambda e: signal(e.get('d', .9)) * .6,                                           # nằm dưới câu "So out comes its curly straw!": nhỏ lại (QA)
-    'slide': lambda e: glide(2400, 5200, e.get('d', .8), .1, .02),                             # vòi duỗi: còi trượt trên dải giọng, nhỏ (bản cũ 500–1400 Hz che lời)
+    'textpop': lambda e: T.textpop(.7, e.get('m', 86)),
+    'chorus': lambda e: mixl(T.sparkle(.55, .2, 92, 104, 5, 3, 'up'), T.tink(.3)),
+    'signal': lambda e: signal(e.get('d', .9)) * .45,
+    'slide': lambda e: glide(2400, 5200, e.get('d', .8), .1, .02),                                      # vòi duỗi: còi trượt ở dải cao, nhỏ (dưới lời)
     'slurp': lambda e: mixl(glide(900, 380, .35, .14), bp(noise(.35), 600, 2200) * np.sin(np.pi * t_(.35) / .35) * .08),
+    'swishout': lambda e: T.swish(.5, .22, 1500, 5000, False),
+    'push': lambda e: T.swish(e.get('d', .7), .18, 250, 1500, True, .75, .6),
+    'wonder': lambda e: T.sparkle(1.1, .5, 91, 108, 9, 4, 'down'),
     'squeak': lambda e: squeak(e.get('v', .5)),
-    'boing': lambda e: glide(260, 520, .35, .3 * e.get('v', .5) / .5, .06),
-    'stamp': lambda e: stamp(),
-    'flutter': lambda e: wings(e.get('d', .6)),
-    'land': lambda e: mixl(step(.5) * .6, np.pad(glide(320, 640, .25, .25, .04), (int(.02 * SR), 0))),
-    'mmm': lambda e: mmm(1.),
+    'shrugboing': lambda e: glide(260, 520, .35, .24, .06),
     'swish': lambda e: T.swish(e.get('d', .45), e.get('v', .4), e.get('lo', 350), e.get('hi', 2600), e.get('up', True)),
-    'wordpop': lambda e: mixl(T.boing(220 + 120 * e.get('n', 0), .35, .3, 2.4, 16.), np.pad(pop(.6) * .45, (int(.02 * SR), 0)), T.bubble(1300 + 500 * e.get('n', 0), .35, .05, 2.4)),
     'snap': lambda e: mixl(click(1., .25) * .8, np.pad(click(.8, .2) * .5, (int(.045 * SR), 0)), np.pad(T.sparkle(.45, .3, 93, 108, 6, 7, 'up'), (int(.06 * SR), 0))),
     'zoomin': lambda e: mixl(T.swish(e.get('d', .3), .42, 600, 5200, True, .15, .25), riser(e.get('d', .3), .4)),
     'zoomout': lambda e: mixl(T.swish(e.get('d', .35), .3, 500, 3800, False, .25, .2), np.pad(T.paper(.3, .35, 5, 4), (int(.1 * SR), 0))),
-    'recall': lambda e: SFX['titlepop'](e) * .6,                 # chữ móc trở lại giữa câu hỏi kết: chỉ một tiếng "ting" nhỏ ở dải cao (không che lời)
+    'page': lambda e: mixl(T.paper(.35, .45, 5, 1), T.bubble(520, .3, .09)),
+    'stamp': lambda e: stamp(),
+    'ding': lambda e: T.ding(e.get('m', 88), .4, .7),
+    'countA': lambda e: mixl(T.blip(84 + 3 * e.get('n', 0), .3), T.block(91 + 2 * e.get('n', 0), .22)),     # Albie đếm chân (dưới lời: ngắn, dải cao)
+    'gohop': lambda e: mixl(T.boing(240, .3, .3, 2.2, 15.), np.pad(T.sparkle(.5, .25, 93, 105, 6, 4, 'up'), (int(.05 * SR), 0))),
+    'land': lambda e: mixl(step(.5) * .6, np.pad(glide(320, 640, .25, .25, .04), (int(.02 * SR), 0))),
+    'paper': lambda e: T.paper(.22, .3, 4, 3),
+    'boing': lambda e: glide(260, 520, .35, .3 * e.get('v', .5) / .5, .06),
+    'pageglow': lambda e: T.sparkle(.6, .2, 94, 106, 6, 5, 'up'),                                       # điểm nếm sáng trên trang (dưới điệp khúc: dải cao)
+    'mmm': lambda e: mmm(1.),
+    'pageup': lambda e: mixl(T.paper(e.get('d', .3), .35, 6, 2), T.swish(e.get('d', .3), .2, 900, 4200, True)),
+    'recall': lambda e: mixl(T.bubble(1600, .3, .06, 2.4), np.pad(T.boing(260, .3, .2, 2.4, 16.), (int(.1 * SR), 0))) * .7,
+    'flyby': lambda e: T.swish(.4, .5, 300, 2400, True, .85),
+    'eyeiris': lambda e: mixl(T.swirl(.45, .45, 6, 700, 3000), T.revcymbal(.45, .3)),                    # vòng đốm mắt dâng đến đúng điểm lặp
+    'descend': lambda e: T.whistle(1300, 700, e.get('d', .45), .22),
 }
 missing = sorted({e['type'] for e in EV} - SFX.keys())
 if missing: sys.exit(f'mix.py: no sound for event types {missing}')
-# đường gửi vang: tiếng lấp lánh và tiếng chuyển cảnh có đuôi vang mềm, không tắt cụt
-VERB = {'sparkle': .5, 'chime': .4, 'signal': .4, 'wonder': .6, 'lensiris': .6, 'spot': .2, 'ding': .4, 'tink': .5, 'swipe': .3,
-        'page': .3, 'shrink': .3, 'zoom': .3, 'mmm': .15, 'sproing': .25}
+VERB = {'chime': .4, 'signal': .4, 'wonder': .6, 'eyeiris': .2, 'ding': .4, 'tink': .5, 'swipe': .3, 'page': .3, 'shrink': .3, 'zoom': .3, 'mmm': .15,
+        'sproing': .25, 'titlepop': .3, 'textpop': .25, 'chorus': .3, 'tastespot': .35, 'pageglow': .35}
 snd = np.zeros(NW)
 for e in EV:
     x = SFX[e['type']](e); add(fx, x, e['t'], 1., e.get('pan', 0))
     if e['type'] in VERB: s0 = int(e['t'] * SR); k = min(len(x), NW - s0); snd[s0:s0 + k] += x[:k] * VERB[e['type']]
 fx += T.verb(snd, 1.1) * .35
+fx *= energy_gain(len(fx), .5)[:, None]                  # tiếng động theo năng lượng cảnh (một nửa mức của nhạc)
+# câu móc nằm giữa chuỗi tiếng của cú dậm chân và cái vòi bung (0,5–2,4 s): tiếng động dưới câu nhỏ đi 4 dB để lời rõ ≥ 12 dB
+_hk = np.zeros(len(fx)); _hk[int(L['L01']['t'] * SR):int(end('L01') * SR)] = 1
+fx *= (1 - .37 * uniform_filter1d(_hk, int(.1 * SR)))[:, None]
 
 
-# ---------- vòng lặp: phần dư sau 22 s cộng vào đầu phim, rồi cắt về đúng độ dài ----------
+# ---------- vòng lặp: phần dư sau 25 s cộng vào đầu phim ----------
 for k in ('mus', 'fx'):
     b = B[k]; tail = b[N0:].copy(); b[:len(tail)] += tail; B[k] = b[:N].copy()
 mus, fx = B['mus'], B['fx']
 
 
-# ---------- nền: gió vườn suốt phim ----------
-amb = B['amb']
-d = DUR; tt = t_(d)
-add(amb, (lp(brown(d), 700) * .5 + bp(noise(d), 2000, 6000) * .01) * np.minimum(1, tt / .05) * .06, 0, 1., 0)
+# ---------- Lớp 4 – nền theo bối cảnh: bãi picnic buổi trưa (meadow: gió cỏ, chim xa né lời), trang sổ (paper_room) ----------
+amb = B['amb']; amb += AMB.beds(DUR, [(a, b, nm) for _, a, b, _e, nm in SCENES], speaking=speaking, seed=2)[:len(amb)]
 
 
-# ---------- giọng ----------
+# ---------- giọng (mọi câu là giọng TTS gốc, không hát; không vang phòng / lọc trên giọng Miss Loupe, QUALITY.md §9.10) ----------
 vox = np.zeros(N)
-for L in TL['lines']:
-    y, sr = sf.read(os.path.join(HERE, 'voice', L['id'] + '.wav'))
+def _lvl(y): a = np.abs(y); act = y[a > a.max() * .1] if len(y) else y; return 20 * np.log10(np.sqrt(np.mean(act ** 2)) + 1e-9) if len(act) else -99.
+VY = {}
+for Ln in LINES:
+    y, sr = sf.read(os.path.join(HERE, 'voice', Ln['id'] + '.wav'))
     if y.ndim > 1: y = y.mean(1)
-    y = soxr.resample(y, sr, SR); s = int(L['t'] * SR); e = min(N, s + len(y)); vox[s:e] += y[:e - s]
-vox = compress(norm(vox, .9), thr=.22, ratio=3.5)
-vox = norm(vox, .85)
-B['vox'][:, 0] = B['vox'][:, 1] = vox
+    VY[Ln['id']] = soxr.resample(y, sr, SR)
+LV = {k: _lvl(y) for k, y in VY.items()}
+MED = {w: float(np.median([LV[l['id']] for l in LINES if l['who'] == w])) for w in {l['who'] for l in LINES}}
+for Ln in LINES:
+    y = VY[Ln['id']] * 10 ** (float(np.clip(MED[Ln['who']] - LV[Ln['id']], -6, 6)) / 20)
+    sg = Ln.get('tune') or {}; y = y * 10 ** ((EMO_DB.get(Ln.get('emo'), 0.) + (CHORUS_DB if sg.get('chorus') else 0.)) / 20)   # điệp khúc nói theo phách to hơn
+    s = int(Ln['t'] * SR); e = min(N, s + len(y)); vox[s:e] += y[:e - s]
+vox = norm(compress(norm(vox, .9), thr=.22, ratio=2.5), .85)
+vox = vox * energy_gain(len(vox), 1., VDB)                 # giọng theo năng lượng cảnh (êm −2 dB … cao trào +1,5 dB)
 
 
-# ---------- trộn ----------
+# ---------- trộn: nhạc lùi dưới giọng (dưới câu theo phách lùi ít hơn), lời rõ ≥ 11 dB, master −14 LUFS ----------
 def rms(x): x = x[np.abs(x).max(1) > 1e-4] if x.ndim > 1 else x[np.abs(x) > 1e-4]; return float(np.sqrt(np.mean(x ** 2))) if len(x) else 0.
-mus *= .075 / max(rms(mus), 1e-9)               # nhạc thấp hơn giọng khoảng 10 dB
-fx *= .55 / max(np.abs(fx).max(), 1e-9)
-from scipy.ndimage import maximum_filter1d, uniform_filter1d
+_e = np.sqrt(uniform_filter1d((mus ** 2).mean(1), int(.6 * SR)) + 1e-14); _ref = np.percentile(_e[_e > 1e-5], 70)
+mus = mus * uniform_filter1d(np.clip((_ref / np.maximum(_e, 1e-7)) ** .5, 1, 4), int(.3 * SR))[:, None]   # không có lỗ im của nhạc
+mus *= .075 / max(rms(mus), 1e-9); fx *= .55 / max(np.abs(fx).max(), 1e-9); amb *= .022 / max(rms(amb), 1e-9)
+mus *= energy_gain(len(mus))[:, None]; amb *= energy_gain(len(amb), .6)[:, None]
+SEC = json.load(open(os.path.join(HERE, 'out', 'music.json'), encoding='utf-8')).get('sections', [])
+json.dump({'scenes': [dict(id=i, t0=round(a, 3), t1=round(b, 3), energy=en, amb=nm, music_db=EDB[en], voice_db=VDB[en],
+                           voice=[dict(id=l['id'], who=l['who'], emo=l.get('emo'), mode=(l.get('tune') or {}).get('mode', 'speak'), text=l['text']) for l in LINES if a <= l['t'] + l['dur'] / 2 < b],
+                           music=[S_['name'] for S_ in SEC if S_['t0'] < b - .05 and S_['t1'] > a + .05],
+                           sfx=sorted({e['type'] for e in EV if a <= e['t'] < b})) for i, a, b, en, nm in SCENES]},
+          open(os.path.join(HERE, 'out', 'scenes.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 ve = uniform_filter1d(maximum_filter1d(np.abs(vox), int(.05 * SR)), int(.25 * SR))
-B['mus'] = mus = T.duck(mus, ve, .82, .55)          # nhạc nhường giọng: dải chữ 300–4000 Hz −15 dB, bass/kick/lớp sáng −7 dB
-B['fx'] = fx = T.duck(fx, ve, .6, .3)                 # tiếng động nhường giọng: dải chữ −8 dB, phần còn lại −3 dB
-mix = B['mus'] + B['fx'] + B['amb'] + B['vox']
+tunem = np.zeros(len(ve))
+for l in LINES:
+    if l.get('tune'): tunem[int(l['t'] * SR):int((l['t'] + l['dur']) * SR)] = 1
+ve_m = ve * (1 - .12 * uniform_filter1d(tunem, int(.2 * SR)))     # dưới câu theo phách nhạc lùi nông hơn câu nói, vẫn ≥ 6 dB (qa_musical)
+mid_m = (.66 - .16 * uniform_filter1d(tunem, int(.2 * SR)))[:, None]
+mus = T.duck(mus, ve_m, mid_m, .3); fx = T.duck(fx, ve, .6, .3); amb = T.duck(amb, ve, .7, .5)
+mus, GUARD = T.speech_guard(mus, fx, vox, LINES, 12.)          # lần dựng 1 ở 11 dB: câu móc và hai điệp khúc chỉ hơn nền 10,4–11,3 dB (CẦN NGHE)
+print('speech_guard:', ', '.join(f'{k} {s_:.1f} dB → −{c:.1f} dB' for k, s_, c in GUARD) or 'không câu nào phải hạ')
+# vang phòng nhỏ cho Albie (không cho Miss Loupe: giọng cô khô như SHORT-015)
+_nl = np.zeros(N)
+for Ln in LINES:
+    if Ln['who'] != 'loupe': _nl[int(Ln['t'] * SR):int((Ln['t'] + Ln['dur']) * SR)] = 1
+_nl = uniform_filter1d(_nl, int(.03 * SR))
+V = np.stack([vox, vox], 1) + T.verb(hp(vox * _nl, 250), .6, 4500) * .12
+mix = mus + fx + amb + V
 mix = np.tanh(mix * 1.1) / 1.1
-# khâu cuối: chặn đỉnh thật ở độ to + 12,3 dB, để loudnorm của mux.sh nâng tuyến tính lên −14 LUFS mà đỉnh vẫn ≤ −1,2 dBTP
-mix, I_mix, ceil_db = T.master(mix, 11.6); print(f'master: {I_mix:.1f} LUFS, true-peak ceiling {ceil_db:.1f} dBFS')   # crest 11,6: chừa đỉnh cho AAC (SHORT-004; lượt nhạc nền sinh động 11/2026)
-# mép đầu file: fade-in 20 ms. Khung đầu là phách nối vòng lặp nên mẫu đầu không bằng 0, và bộ mã AAC vọt đỉnh ở mép file
-# (đo được −0,4 dBTP ở 13 ms, trong khi loudnorm ra −1,5). 20 ms chỉ làm mềm đầu cú kick; trình phát khởi động lại khi lặp chứ không nối liền từng mẫu.
+mix, I_mix, ceil_db = T.master(mix, 10.5); print(f'master: {I_mix:.1f} LUFS, true-peak ceiling {ceil_db:.1f} dBFS')
 nf = int(.02 * SR); mix[:nf] *= np.linspace(0, 1, nf)[:, None]
-os.makedirs(os.path.join(HERE, 'out'), exist_ok=True)
 sf.write(os.path.join(HERE, 'out', 'mix.wav'), mix.astype(np.float32), SR, subtype='PCM_24')
-for k in ('mus', 'fx', 'vox'): sf.write(os.path.join(HERE, 'out', f'stem_{k}.wav'), B[k].astype(np.float32), SR, subtype='PCM_16')   # để kiểm lời có bị che không
-
-from scipy.signal import welch
-f, p = welch(mix.mean(1), SR, nperseg=8192); low = p[(f >= 20) & (f < 120)].mean(); rest = p[(f >= 120) & (f < 8000)].mean()
-print(f'low band 20–120 Hz vs 120–8000 Hz: {10 * np.log10(low / rest):+.1f} dB (per-Hz density)')
-for name, a, b in (('mở', 0, 2.5), ('soi', 2.5, 10.3), ('ồ', 10.3, 14), ('sổ', 14, 18), ('gag', 18, 22)):
-    i, j = int(a * SR), int(b * SR)
-    print(f'{name:5s}', '  '.join(f'{k}={20 * np.log10(max(rms(B[k][i:j]), 1e-9)):6.1f}' for k in ('mus', 'fx', 'amb', 'vox')), 'dBFS rms')
+for k, x in (('mus', mus), ('fx', fx), ('amb', amb), ('vox', V)): sf.write(os.path.join(HERE, 'out', f'stem_{k}.wav'), x.astype(np.float32), SR, subtype='PCM_16')
 print('out/mix.wav', f'{len(mix) / SR:.2f} s')

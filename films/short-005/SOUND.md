@@ -1,5 +1,7 @@
 # SHORT-005 · Bảng cue âm thanh
 
+> **Cập nhật 23/11/2026 (chuẩn 11/2026b):** bảng cue dưới đây là của bản 24 s. Bản hiện hành (25 s) có thêm: Albie đếm chân (`countA`, chuỗi), nảy ở "go!", Crumb ló vào trang sổ, Crumb vẫy cái kính (thay câu "Hello, lens!"), Miss Loupe bật lên với kính, hai cú chạm râu của điệp khúc 2, Crumb vẫy người xem, Miss Loupe bay lên. Bảng đầy đủ sinh tự động từ `events.json` ở [`SOUND-PLAN.md`](SOUND-PLAN.md) (SFX Timeline).
+
 Tiếng động lấy từ [`_shared/audio/toon.py`](../../_shared/audio/toon.py) và các hàm riêng trong `mix.py`. Nhạc cụ lấy từ [`_shared/audio/band.py`](../../_shared/audio/band.py). Không dùng mẫu âm thanh của bên thứ ba. Nhạc theo cảnh: [MUSIC.md](MUSIC.md).
 
 ## 3 giây đầu (hook)

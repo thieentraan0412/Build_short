@@ -1,0 +1,91 @@
+[
+ {
+  "id": "L01",
+  "text": "How do bees stay warm in winter?",
+  "voice": "af_heart",
+  "speed": 0.765,
+  "kw": [
+   "warm",
+   "winter"
+  ]
+ },
+ {
+  "id": "L02",
+  "text": "Let's zoom in!",
+  "voice": "af_heart",
+  "speed": 0.9,
+  "kw": [
+   "zoom"
+  ]
+ },
+ {
+  "id": "L03",
+  "text": "Bees huddle up and shiver!",
+  "voice": "af_heart",
+  "speed": 0.765,
+  "kw": [
+   "huddle",
+   "shiver"
+  ]
+ },
+ {
+  "id": "L04",
+  "text": "Shiver! Shiver! Bees make heat!",
+  "voice": "af_heart",
+  "speed": 0.765,
+  "asr": "Shiver, shiver! Bees make heat!",
+  "kw": [
+   "shiver",
+   "heat"
+  ]
+ },
+ {
+  "id": "L05",
+  "text": "Their wings stay still!",
+  "voice": "af_heart",
+  "speed": 0.765,
+  "kw": [
+   "wings",
+   "still"
+  ]
+ },
+ {
+  "id": "L06",
+  "text": "Want my scarf, Waggle?",
+  "voice": "af_heart",
+  "speed": 0.765,
+  "kw": [
+   "scarf"
+  ]
+ },
+ {
+  "id": "L07",
+  "text": "Room for everyone!",
+  "voice": "af_heart",
+  "speed": 0.765,
+  "kw": [
+   "everyone"
+  ]
+ },
+ {
+  "id": "L08",
+  "text": "Shiver! Shiver! Bees make heat!",
+  "voice": "af_heart",
+  "speed": 0.765,
+  "asr": "Shiver, shiver! Bees make heat!",
+  "kw": [
+   "shiver",
+   "heat"
+  ]
+ },
+ {
+  "id": "L09",
+  "text": "Can YOU shiver like a bee?",
+  "voice": "af_heart",
+  "speed": 0.702,
+  "kw": [
+   "you",
+   "shiver"
+  ]
+ }
+]

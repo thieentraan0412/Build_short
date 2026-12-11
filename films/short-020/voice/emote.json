@@ -1,0 +1,47 @@
+{
+ "L01": {
+  "emo": "curious",
+  "k": 1.4,
+  "range_before": 10.5,
+  "range_after": 7.3,
+  "median_hz": 145.3,
+  "em_words": 2,
+  "version": 1
+ },
+ "L03": {
+  "emo": "excited",
+  "k": 0.9,
+  "range_before": 6.3,
+  "range_after": 7.4,
+  "median_hz": 252.2,
+  "em_words": 1,
+  "version": 1
+ },
+ "L09": {
+  "emo": "proud",
+  "k": 0.5,
+  "range_before": 10.2,
+  "range_after": 11.1,
+  "median_hz": 79.1,
+  "em_words": 1,
+  "version": 1
+ },
+ "L10": {
+  "emo": "happy",
+  "k": 0.5,
+  "range_before": 8.8,
+  "range_after": 9.1,
+  "median_hz": 149.2,
+  "em_words": 0,
+  "version": 1
+ },
+ "L14": {
+  "emo": "excited",
+  "k": 0.9,
+  "range_before": 6.0,
+  "range_after": 8.2,
+  "median_hz": 250.3,
+  "em_words": 1,
+  "version": 1
+ }
+}

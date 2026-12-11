@@ -1,0 +1,890 @@
+{
+ "bpm": 120,
+ "dur": 24,
+ "secs": [
+  {
+   "id": "hook",
+   "t0": 0,
+   "t1": 2.8
+  },
+  {
+   "id": "count",
+   "t0": 2.8,
+   "t1": 5.4
+  },
+  {
+   "id": "bzzt",
+   "t0": 5.4,
+   "t1": 7.75
+  },
+  {
+   "id": "ice",
+   "t0": 7.75,
+   "t1": 10
+  },
+  {
+   "id": "chorus1",
+   "t0": 10,
+   "t1": 13
+  },
+  {
+   "id": "melt",
+   "t0": 13,
+   "t1": 18
+  },
+  {
+   "id": "chorus2",
+   "t0": 18,
+   "t1": 21.25
+  },
+  {
+   "id": "cta",
+   "t0": 21.25,
+   "t1": 24
+  }
+ ],
+ "lines": [
+  {
+   "id": "L01",
+   "emo": "curious",
+   "who": "loupe",
+   "text": "Six arms... is it a bug?",
+   "em": [
+    "arms",
+    "bug"
+   ],
+   "t": 0.38,
+   "dur": 2.282,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.5,
+      "m": 50,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.62,
+      "d": 0.5,
+      "m": 47,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 1.37,
+      "d": 0.25,
+      "m": 50,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 1.62,
+      "d": 0.25,
+      "m": 50,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.87,
+      "d": 0.25,
+      "m": 52,
+      "syl": 4,
+      "w": 4
+     },
+     {
+      "t": 2.12,
+      "d": 0.25,
+      "m": 54,
+      "syl": 5,
+      "w": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "L02",
+   "emo": "excited",
+   "who": "dot",
+   "pace": 0.8,
+   "text": "One, two, three, four, five, six!",
+   "em": [
+    "six"
+   ],
+   "t": 3.149,
+   "dur": 2.345,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.4688,
+      "m": 62,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.5888,
+      "d": 0.4688,
+      "m": 62,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 1.0575,
+      "d": 0.4688,
+      "m": 64,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 1.5263,
+      "d": 0.4688,
+      "m": 64,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.995,
+      "d": 0.4688,
+      "m": 66,
+      "syl": 4,
+      "w": 4
+     },
+     {
+      "t": 2.4638,
+      "d": 0.4688,
+      "m": 67,
+      "syl": 5,
+      "w": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "L03",
+   "emo": "playful",
+   "who": "albie",
+   "t": 5.95,
+   "dur": 1.62,
+   "text": "BZZT! Not a bug!",
+   "say": "Buzz! Not a bug!",
+   "asr": "Buzz! Not a bug!",
+   "em": [
+    "not",
+    "bug"
+   ],
+   "catch": true,
+   "why": "Kokoro đánh vần \"BZZT\" thành \"B-Z-Z-T\" (small.en nghe từng chữ cái); \"Buzz!\" qua cả hai Whisper (thử 05/12/2026), phụ đề giữ đúng câu cửa miệng. Từ nhấn \"Not\" + \"bug\" (nhấn tương phản: NOT a bug); không nhấn \"BZZT\" vì Whisper nghe \"Buzz\", qa không tìm ra từ khoá"
+  },
+  {
+   "id": "L04",
+   "emo": "calm",
+   "who": "loupe",
+   "text": "It's a tiny ice crystal!",
+   "em": [
+    "ice",
+    "crystal"
+   ],
+   "t": 7.898,
+   "dur": 2.012,
+   "tune": {
+    "mode": "sing-talk",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2679,
+      "m": 50,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3879,
+      "d": 0.2679,
+      "m": 50,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.6557,
+      "d": 0.2679,
+      "m": 50,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.9236,
+      "d": 0.2679,
+      "m": 52,
+      "syl": 3,
+      "w": 2
+     },
+     {
+      "t": 1.1914,
+      "d": 0.2679,
+      "m": 55,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 1.4593,
+      "d": 0.2679,
+      "m": 54,
+      "syl": 5,
+      "w": 4
+     },
+     {
+      "t": 1.7271,
+      "d": 0.2679,
+      "m": 50,
+      "syl": 6,
+      "w": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "L05",
+   "emo": "happy",
+   "who": "loupe",
+   "text": "Six icy arms, not six legs!",
+   "em": [
+    "six",
+    "icy",
+    "arms",
+    "legs"
+   ],
+   "was": "Six arms are not six legs. (Albie, đề cương)",
+   "why": "thành điệp khúc của Miss Loupe: thêm \"icy\" (bí mật: đó là băng), trẻ đọc theo được hai lần",
+   "t": 10.13,
+   "dur": 2.854,
+   "tune": {
+    "mode": "sing",
+    "pre": 0.12,
+    "chorus": "icy",
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 50,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 50,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 47,
+      "syl": 2,
+      "w": 1
+     },
+     {
+      "t": 0.87,
+      "d": 0.5,
+      "m": 55,
+      "syl": 3,
+      "w": 2
+     },
+     {
+      "t": 1.62,
+      "d": 0.25,
+      "m": 52,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 1.87,
+      "d": 0.25,
+      "m": 52,
+      "syl": 5,
+      "w": 4
+     },
+     {
+      "t": 2.12,
+      "d": 1,
+      "m": 50,
+      "syl": 6,
+      "w": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "L06",
+   "emo": "surprised",
+   "emo_k": 1.2,
+   "who": "dot",
+   "pace": 0.8,
+   "t": 16.05,
+   "dur": 1.779,
+   "text": "Now... zero arms!",
+   "em": [
+    "zero"
+   ],
+   "was": "...Zero arms.",
+   "why": "\"Zero arms.\" chỉ 2 từ (tấm phụ đề quá ngắn); \"Um...\" bị nghe \"and\", \"Oops!\" bị base.en nghe \"Loops\" (thử 05/12/2026)"
+  },
+  {
+   "id": "L07",
+   "emo": "happy",
+   "who": "loupe",
+   "text": "Six icy arms, not six legs!",
+   "em": [
+    "six",
+    "icy",
+    "arms",
+    "legs"
+   ],
+   "t": 18.13,
+   "dur": 2.854,
+   "tune": {
+    "mode": "sing",
+    "pre": 0.12,
+    "chorus": "icy",
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 50,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 50,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 47,
+      "syl": 2,
+      "w": 1
+     },
+     {
+      "t": 0.87,
+      "d": 0.5,
+      "m": 55,
+      "syl": 3,
+      "w": 2
+     },
+     {
+      "t": 1.62,
+      "d": 0.25,
+      "m": 52,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 1.87,
+      "d": 0.25,
+      "m": 52,
+      "syl": 5,
+      "w": 4
+     },
+     {
+      "t": 2.12,
+      "d": 1,
+      "m": 50,
+      "syl": 6,
+      "w": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "L08",
+   "emo": "happy",
+   "who": "loupe",
+   "text": "Can YOU count its arms?",
+   "say": "Can you count its arms?",
+   "em": [
+    "you",
+    "count",
+    "arms"
+   ],
+   "cta": true,
+   "t": 21.38,
+   "dur": 1.676,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 47,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 48,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.5,
+      "m": 50,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 1.12,
+      "d": 0.5,
+      "m": 52,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.62,
+      "d": 0.75,
+      "m": 50,
+      "syl": 4,
+      "w": 4
+     }
+    ]
+   }
+  }
+ ],
+ "hit": {
+  "words": [
+   0,
+   0.12
+  ],
+  "land": 0,
+  "startle": [
+   1,
+   1.5
+  ],
+  "dotPop": [
+   2.4,
+   2.75
+  ],
+  "titleOut": [
+   2.65,
+   3
+  ],
+  "push1": [
+   2.85,
+   3.3
+  ],
+  "pull1": [
+   5.4,
+   5.85
+  ],
+  "albieHops": [
+   5.3,
+   5.55
+  ],
+  "buzz": 5.6,
+  "xmark": 6.7,
+  "push2": [
+   7.45,
+   7.9
+  ],
+  "mag": [
+   8,
+   8.6
+  ],
+  "hex": [
+   8.4,
+   9.8
+  ],
+  "ice": 8.5,
+  "pull2": [
+   9.75,
+   10.2
+  ],
+  "tiltUp": [
+   13,
+   13.5
+  ],
+  "cloud": [
+   13.15,
+   13.7
+  ],
+  "sun": 13.55,
+  "spindle": [
+   13.1,
+   13.95
+  ],
+  "tiltDown": [
+   13.85,
+   14.25
+  ],
+  "melt": [
+   14.35,
+   15.2
+  ],
+  "slide": [
+   15.25,
+   15.75
+  ],
+  "plip": 15.95,
+  "dotLook": 15.95,
+  "pull3": [
+   17.55,
+   18.05
+  ],
+  "covers": [
+   18.45,
+   18.95,
+   19.4
+  ],
+  "push3": [
+   19.35,
+   19.85
+  ],
+  "dotJump": [
+   19.5,
+   19.85
+  ],
+  "push4": [
+   20.95,
+   21.4
+  ],
+  "fall": [
+   22.4,
+   24
+  ],
+  "home": [
+   22.6,
+   23.9
+  ],
+  "recall": 22.9,
+  "loop": [
+   23.4,
+   24
+  ]
+ },
+ "standard": "2026-11b",
+ "song": {
+  "key": "G",
+  "tonic": 7,
+  "film": 120,
+  "parts": [
+   {
+    "t0": 0,
+    "t1": 2.8,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "G D"
+   },
+   {
+    "t0": 2.8,
+    "t1": 7.75,
+    "bpm": 128,
+    "beat": 0.46875,
+    "origin": 2.8,
+    "meter": 4,
+    "chords": "G C"
+   },
+   {
+    "t0": 7.75,
+    "t1": 10,
+    "bpm": 112,
+    "beat": 0.535714,
+    "origin": 7.75,
+    "meter": 4,
+    "chords": "C G"
+   },
+   {
+    "t0": 10,
+    "t1": 18,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "G C D G"
+   },
+   {
+    "t0": 18,
+    "t1": 21.25,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "G C D G"
+   },
+   {
+    "t0": 21.25,
+    "t1": 24,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "G D"
+   }
+  ],
+  "chart": [
+   [
+    0,
+    2,
+    "G"
+   ],
+   [
+    2,
+    2.8,
+    "D"
+   ],
+   [
+    2.8,
+    4.675,
+    "G"
+   ],
+   [
+    4.675,
+    6.55,
+    "C"
+   ],
+   [
+    6.55,
+    7.75,
+    "G"
+   ],
+   [
+    7.75,
+    9.893,
+    "C"
+   ],
+   [
+    9.893,
+    10,
+    "G"
+   ],
+   [
+    10,
+    12,
+    "G"
+   ],
+   [
+    12,
+    14,
+    "C"
+   ],
+   [
+    14,
+    16,
+    "D"
+   ],
+   [
+    16,
+    18,
+    "G"
+   ],
+   [
+    18,
+    20,
+    "G"
+   ],
+   [
+    20,
+    21.25,
+    "C"
+   ],
+   [
+    21.25,
+    22,
+    "G"
+   ],
+   [
+    22,
+    24,
+    "D"
+   ]
+  ],
+  "motif": [
+   {
+    "b": 0,
+    "d": 0.5,
+    "s": 7
+   },
+   {
+    "b": 0.5,
+    "d": 0.5,
+    "s": 7
+   },
+   {
+    "b": 1,
+    "d": 0.5,
+    "s": 4
+   },
+   {
+    "b": 1.5,
+    "d": 1,
+    "s": 12
+   }
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "t0": 0,
+   "t1": 2.9,
+   "what": "Bông tuyết đậu lên kính của Miss Loupe; \"Six arms... is it a bug?\"; cô giật mình nảy lùi; Dot ló lên ở vành kính"
+  },
+  {
+   "id": "setup",
+   "t0": 2.9,
+   "t1": 5.4,
+   "what": "Máy đẩy vào kính: Dot giơ chân chỉ từng cánh, \"One, two, three, four, five, six!\", mỗi số một cánh sáng"
+  },
+  {
+   "id": "discovery",
+   "t0": 5.4,
+   "t1": 13,
+   "what": "Albie nhảy vào: \"BZZT! Not a bug!\" · kính phóng vào tâm: lưới lục giác của băng, \"It's a tiny ice crystal!\" (ICE!) · điệp khúc 1: sáu cánh nháy, Dot giơ sáu chân"
+  },
+  {
+   "id": "surprise",
+   "t0": 13,
+   "t1": 18,
+   "what": "Nắng ló ra (mặt trời gài từ cảnh BZZT): sáu cánh co lại, bông tuyết thành giọt nước rơi \"tách\" lên má Miss Loupe; Dot: \"Now... zero arms!\""
+  },
+  {
+   "id": "payoff",
+   "t0": 18,
+   "t1": 21.38,
+   "what": "Tuyết lại rơi: ba bông đậu lên bìa sổ tím của Albie; điệp khúc 2, Dot nhảy lên Albie giơ sáu chân; nhạc chơi giai điệu"
+  },
+  {
+   "id": "cta",
+   "t0": 21.38,
+   "t1": 24,
+   "what": "\"Can YOU count its arms?\" (trẻ đáp \"Six!\"): bông tuyết mới rơi xuống kính; chữ móc trở lại; khung cuối nối khung đầu"
+  }
+ ],
+ "shots": [
+  {
+   "t": 0,
+   "kind": "cận kính: bông tuyết vừa chạm mặt kính, vòng sáng",
+   "why": "hành động ở khung 0, chữ móc"
+  },
+  {
+   "t": 1,
+   "kind": "rung máy, Miss Loupe giật mình nảy lùi",
+   "why": "phản ứng bằng hành động"
+  },
+  {
+   "t": 2.4,
+   "kind": "lia nhẹ sang phải: Dot ló lên ở vành kính",
+   "why": "bí ẩn: ai sẽ đếm?"
+  },
+  {
+   "t": 2.85,
+   "kind": "đẩy vào sát kính",
+   "why": "Dot bắt đầu đếm: vào bí mật"
+  },
+  {
+   "t": 4.35,
+   "kind": "kính lia theo cánh đang đếm, Dot nhún theo số",
+   "why": "không đứng hình khi đếm"
+  },
+  {
+   "t": 5.4,
+   "kind": "lùi ra trung: hàng rào, trời có mây che mặt trời; Albie nhảy vào",
+   "why": "câu cửa miệng có hành động; gài mặt trời cho gag"
+  },
+  {
+   "t": 6.7,
+   "kind": "đẩy nhẹ vào Albie, dấu X cạnh kính",
+   "why": "\"Not a bug!\""
+  },
+  {
+   "t": 7.45,
+   "kind": "đẩy vào kính, mặt kính tối lại",
+   "why": "vào tâm băng"
+  },
+  {
+   "t": 8.35,
+   "kind": "độ phóng trong kính 1 → 1,5: lưới lục giác, chữ ICE!",
+   "why": "\"ice crystal\" xảy ra thành hình"
+  },
+  {
+   "t": 9.75,
+   "kind": "lùi ra hai người: kính + Dot; sáu cánh nháy",
+   "why": "điệp khúc 1"
+  },
+  {
+   "t": 11.75,
+   "kind": "lia sang Dot giơ sáu chân",
+   "why": "\"not six legs\""
+  },
+  {
+   "t": 13,
+   "kind": "ngẩng lên trời: mây trôi, nắng bừng; Spindle ló xuống",
+   "why": "bất ngờ (đạo cụ đã gài)"
+  },
+  {
+   "t": 13.85,
+   "kind": "hạ về cận kính: tia nắng, sáu cánh co lại",
+   "why": "gag xảy ra trên đạo cụ to"
+  },
+  {
+   "t": 15.25,
+   "kind": "lia xuống theo giọt nước, \"tách\" lên má",
+   "why": "gag (tiếp)"
+  },
+  {
+   "t": 16.05,
+   "kind": "đẩy vào Dot nhìn mặt kính trống",
+   "why": "kết gag bằng câu đếm"
+  },
+  {
+   "t": 17.55,
+   "kind": "lùi ra rộng: tuyết lại rơi",
+   "why": "mở điệp khúc 2"
+  },
+  {
+   "t": 19.35,
+   "kind": "đẩy vào bìa tím của Albie có ba bông tuyết; Dot nhảy lên",
+   "why": "điệp khúc 2: trẻ đọc theo, thấy sáu cánh trên nền tối"
+  },
+  {
+   "t": 20.95,
+   "kind": "đẩy vào Miss Loupe chỉ ra người xem",
+   "why": "CTA"
+  },
+  {
+   "t": 22.6,
+   "kind": "ngẩng theo bông tuyết rơi, về khung đầu",
+   "why": "vòng lặp liền"
+  }
+ ],
+ "secret": {
+  "kw": [
+   "arms",
+   "ice",
+   "icy",
+   "legs",
+   "six"
+  ]
+ }
+}

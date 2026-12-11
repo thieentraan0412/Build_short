@@ -1,189 +1,945 @@
 {
  "bpm": 120,
- "dur": 52,
+ "dur": 48,
  "secs": [
   {
    "id": "hook",
-   "bar": 0,
-   "bars": 2,
    "t0": 0,
-   "t1": 4
+   "t1": 3.85
   },
   {
    "id": "title",
-   "bar": 2,
-   "bars": 1,
-   "t0": 4,
-   "t1": 6
+   "t0": 3.85,
+   "t1": 4.65
   },
   {
    "id": "meet",
-   "bar": 3,
-   "bars": 5,
-   "t0": 6,
-   "t1": 16
+   "t0": 4.65,
+   "t1": 14.35
   },
   {
    "id": "trail",
-   "bar": 8,
-   "bars": 6,
-   "t0": 16,
-   "t1": 28
+   "t0": 14.35,
+   "t1": 24.2
   },
   {
    "id": "farm",
-   "bar": 14,
-   "bars": 4,
-   "t0": 28,
-   "t1": 36
+   "t0": 24.2,
+   "t1": 30.4
   },
   {
    "id": "album",
-   "bar": 18,
-   "bars": 5,
-   "t0": 36,
-   "t1": 46
+   "t0": 30.4,
+   "t1": 34.6
   },
   {
    "id": "gag",
-   "bar": 23,
-   "bars": 3,
-   "t0": 46,
-   "t1": 52
+   "t0": 34.6,
+   "t1": 48
   }
  ],
  "lines": [
   {
    "id": "L01",
+   "emo": "curious",
    "who": "loupe",
-   "t": 0.1,
-   "dur": 1.604,
-   "card": 1,
-   "text": "Could you smell with your fingers?"
+   "text": "Could you smell with your fingers?",
+   "em": [
+    "smell",
+    "fingers"
+   ],
+   "t": 0.13,
+   "dur": 1.938,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 57,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 57,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 60,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.87,
+      "d": 0.25,
+      "m": 60,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.12,
+      "d": 0.25,
+      "m": 62,
+      "syl": 4,
+      "w": 4
+     },
+     {
+      "t": 1.37,
+      "d": 0.25,
+      "m": 60,
+      "syl": 5,
+      "w": 5
+     },
+     {
+      "t": 1.62,
+      "d": 0.5,
+      "m": 65,
+      "syl": 6,
+      "w": 5
+     }
+    ]
+   }
   },
   {
    "id": "L02",
+   "emo": "excited",
+   "emote": false,
    "who": "crumb",
-   "t": 2,
+   "text": "Ants can! Well, sort of!",
+   "em": [
+    "ants"
+   ],
+   "t": 2.38,
    "dur": 1.354,
-   "card": 1,
-   "text": "Ants can! Well, sort of!"
-  },
-  {
-   "id": "L03",
-   "who": "loupe",
-   "t": 4.125,
-   "dur": 1.707,
-   "card": 2,
-   "text": "Big secrets of tiny bugs!"
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 65,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 60,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.87,
+      "d": 0.25,
+      "m": 62,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 1.12,
+      "d": 0.25,
+      "m": 60,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.37,
+      "d": 0.5,
+      "m": 60,
+      "syl": 4,
+      "w": 4
+     }
+    ]
+   }
   },
   {
    "id": "L04",
+   "emo": "happy",
    "who": "loupe",
-   "t": 6.5,
-   "dur": 1.417,
-   "card": 3,
-   "text": "This is Crumb, the ant!"
+   "text": "This is Crumb, the ant!",
+   "em": [
+    "crumb",
+    "ant"
+   ],
+   "t": 5.066,
+   "dur": 1.786,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2679,
+      "m": 60,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3879,
+      "d": 0.2679,
+      "m": 57,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.6557,
+      "d": 0.5357,
+      "m": 65,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 1.1914,
+      "d": 0.2679,
+      "m": 62,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.4593,
+      "d": 0.8036,
+      "m": 60,
+      "syl": 4,
+      "w": 4
+     }
+    ]
+   }
   },
   {
    "id": "L05",
+   "emo": "excited",
    "who": "loupe",
-   "t": 8.3,
-   "dur": 0.999,
-   "card": 3,
    "text": "Let's zoom in!",
-   "catch": true
+   "em": [
+    "zoom"
+   ],
+   "catch": true,
+   "t": 7.209,
+   "dur": 0.999,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2679,
+      "m": 58,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3879,
+      "d": 0.2679,
+      "m": 60,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.6557,
+      "d": 0.5357,
+      "m": 62,
+      "syl": 2,
+      "w": 2
+     }
+    ]
+   }
   },
   {
    "id": "L06",
+   "emo": "surprised",
    "who": "loupe",
-   "t": 10,
-   "dur": 1.592,
-   "card": 4,
-   "text": "Ants sniff with their antennae!"
+   "text": "Ants sniff with their antennae!",
+   "em": [
+    "sniff",
+    "antennae"
+   ],
+   "t": 8.816,
+   "dur": 2,
+   "tune": {
+    "mode": "sing-talk",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2679,
+      "m": 60,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3879,
+      "d": 0.2679,
+      "m": 57,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.6557,
+      "d": 0.2679,
+      "m": 60,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.9236,
+      "d": 0.2679,
+      "m": 62,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.1914,
+      "d": 0.2679,
+      "m": 60,
+      "syl": 4,
+      "w": 4
+     },
+     {
+      "t": 1.4593,
+      "d": 0.2679,
+      "m": 57,
+      "syl": 5,
+      "w": 4
+     },
+     {
+      "t": 1.7271,
+      "d": 0.5357,
+      "m": 60,
+      "syl": 6,
+      "w": 4
+     }
+    ]
+   }
   },
   {
    "id": "L07",
+   "emo": "excited",
+   "emo_k": 0.6,
    "who": "crumb",
-   "t": 13.5,
+   "text": "Tap, tap, hello!",
+   "em": [
+    "tap",
+    "hello"
+   ],
+   "t": 12.03,
    "dur": 1.077,
-   "card": 5,
-   "text": "Tap, tap, hello!"
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2679,
+      "m": 60,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3879,
+      "d": 0.2679,
+      "m": 60,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.6557,
+      "d": 0.2679,
+      "m": 57,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.9236,
+      "d": 0.5357,
+      "m": 65,
+      "syl": 3,
+      "w": 2
+     }
+    ]
+   }
   },
   {
    "id": "L08",
+   "emo": "curious",
+   "emo_k": 1.15,
    "who": "crumb",
-   "t": 17,
+   "text": "So, they follow a map?",
+   "em": [
+    "follow"
+   ],
+   "t": 14.747,
    "dur": 1.261,
-   "card": 6,
-   "text": "So, they follow a map?"
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2586,
+      "m": 60,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3786,
+      "d": 0.2586,
+      "m": 60,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.6372,
+      "d": 0.2586,
+      "m": 62,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.8959,
+      "d": 0.2586,
+      "m": 60,
+      "syl": 3,
+      "w": 2
+     },
+     {
+      "t": 1.1545,
+      "d": 0.2586,
+      "m": 57,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 1.4131,
+      "d": 0.5172,
+      "m": 60,
+      "syl": 5,
+      "w": 4
+     }
+    ]
+   }
   },
   {
    "id": "L09",
+   "emo": "playful",
    "who": "loupe",
-   "t": 18.6,
-   "dur": 0.628,
-   "card": 6,
    "text": "Nope!",
-   "catch": true
+   "catch": true,
+   "t": 16.816,
+   "dur": 0.628,
+   "tune": {
+    "mode": "sing-talk",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2586,
+      "m": 60,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3786,
+      "d": 0.5172,
+      "m": 53,
+      "syl": 0,
+      "w": 0
+     }
+    ]
+   }
   },
   {
    "id": "L10",
+   "emo": "surprised",
    "who": "loupe",
-   "t": 20.2,
-   "dur": 1.49,
-   "card": 7,
-   "text": "They follow a smell trail!"
+   "text": "They follow a smell trail!",
+   "em": [
+    "smell",
+    "trail"
+   ],
+   "t": 17.88,
+   "dur": 1.857,
+   "tune": {
+    "mode": "sing-talk",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 57,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 60,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 60,
+      "syl": 2,
+      "w": 1
+     },
+     {
+      "t": 0.87,
+      "d": 0.25,
+      "m": 62,
+      "syl": 3,
+      "w": 2
+     },
+     {
+      "t": 1.12,
+      "d": 0.25,
+      "m": 60,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 1.37,
+      "d": 0.5,
+      "m": 65,
+      "syl": 5,
+      "w": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "L03",
+   "emo": "happy",
+   "who": "loupe",
+   "text": "Sniff with antennae, follow the trail!",
+   "em": [
+    "sniff",
+    "antennae",
+    "trail"
+   ],
+   "was": "Big secrets of tiny bugs! (câu của nhạc hiệu 2 s, đã bỏ)",
+   "why": "điệp khúc mới gom bí mật 1 và 2 (chuẩn 11/2026b): đọc theo được, nhạc cụ chơi giai điệu dưới câu; logo 0,8 s không lời",
+   "t": 20.13,
+   "dur": 2.688,
+   "tune": {
+    "mode": "sing",
+    "pre": 0.12,
+    "chorus": "sniff",
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 53,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 53,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 57,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.87,
+      "d": 0.25,
+      "m": 60,
+      "syl": 3,
+      "w": 2
+     },
+     {
+      "t": 1.12,
+      "d": 0.5,
+      "m": 62,
+      "syl": 4,
+      "w": 2
+     },
+     {
+      "t": 1.87,
+      "d": 0.25,
+      "m": 60,
+      "syl": 5,
+      "w": 3
+     },
+     {
+      "t": 2.12,
+      "d": 0.25,
+      "m": 57,
+      "syl": 6,
+      "w": 3
+     },
+     {
+      "t": 2.37,
+      "d": 0.25,
+      "m": 55,
+      "syl": 7,
+      "w": 4
+     },
+     {
+      "t": 2.62,
+      "d": 0.5,
+      "m": 53,
+      "syl": 8,
+      "w": 5
+     }
+    ]
+   }
   },
   {
    "id": "L11",
+   "emo": "surprised",
    "who": "loupe",
-   "t": 30.3,
-   "dur": 1.736,
-   "card": 8,
-   "text": "Some ants keep tiny cows!"
+   "text": "Some ants keep tiny cows!",
+   "em": [
+    "ants",
+    "cows"
+   ],
+   "t": 25.687,
+   "dur": 2.178,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2679,
+      "m": 60,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3879,
+      "d": 0.2679,
+      "m": 60,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.6557,
+      "d": 0.2679,
+      "m": 57,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.9236,
+      "d": 0.2679,
+      "m": 60,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.1914,
+      "d": 0.2679,
+      "m": 62,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 1.4593,
+      "d": 0.8036,
+      "m": 65,
+      "syl": 5,
+      "w": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "L17",
+   "emo": "excited",
+   "who": "crumb",
+   "text": "They give sweet drops, like milk!",
+   "em": [
+    "sweet",
+    "milk"
+   ],
+   "was": "(không có)",
+   "why": "nói rõ nghĩa ẩn dụ \"tiny cows\" cho trẻ 4–8 tuổi (QUALITY.md §3); nguồn: kiến \"milk\" giọt ngọt (honeydew) từ rệp (FACTS.md §4)",
+   "t": 28.098,
+   "dur": 1.665,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2679,
+      "m": 57,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3879,
+      "d": 0.2679,
+      "m": 60,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.6557,
+      "d": 0.2679,
+      "m": 62,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.9236,
+      "d": 0.5357,
+      "m": 60,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.4593,
+      "d": 0.2679,
+      "m": 57,
+      "syl": 4,
+      "w": 4
+     },
+     {
+      "t": 1.7271,
+      "d": 0.5357,
+      "m": 65,
+      "syl": 5,
+      "w": 5
+     }
+    ]
+   }
   },
   {
    "id": "L12",
+   "emo": "proud",
    "who": "albie",
-   "t": 38,
+   "t": 31.45,
    "dur": 2.297,
-   "card": 9,
    "text": "Six legs? In you go!",
+   "em": [
+    "legs"
+   ],
    "catch": true
   },
   {
    "id": "L13",
+   "emo": "curious",
    "who": "crumb",
-   "t": 41.2,
+   "t": 34.85,
    "dur": 1.343,
-   "card": 10,
-   "text": "Can I hold the lens?"
+   "text": "Can I hold the lens?",
+   "em": [
+    "lens"
+   ]
   },
   {
    "id": "L14",
+   "emo": "playful",
    "who": "loupe",
-   "t": 42.9,
-   "dur": 0.828,
-   "card": 10,
-   "text": "Not yet!"
+   "t": 36.45,
+   "dur": 1.38,
+   "text": "Not yet, Crumb!",
+   "em": [
+    "yet"
+   ],
+   "was": "Not yet!",
+   "why": "tấm phụ đề 2 từ là quá ngắn (không phải thán từ); thêm tên Crumb cho ấm"
   },
   {
    "id": "L15",
+   "emo": "excited",
    "who": "crumb",
-   "t": 47.5,
+   "t": 38.8,
    "dur": 1.042,
-   "card": 11,
-   "text": "I can carry it!"
+   "text": "I can carry it!",
+   "em": [
+    "carry"
+   ]
+  },
+  {
+   "id": "L18",
+   "emo": "happy",
+   "who": "loupe",
+   "text": "Sniff with antennae, follow the trail!",
+   "em": [
+    "sniff",
+    "antennae",
+    "trail"
+   ],
+   "t": 42.13,
+   "dur": 2.688,
+   "tune": {
+    "mode": "sing",
+    "pre": 0.12,
+    "chorus": "sniff",
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 53,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 53,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 57,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.87,
+      "d": 0.25,
+      "m": 60,
+      "syl": 3,
+      "w": 2
+     },
+     {
+      "t": 1.12,
+      "d": 0.5,
+      "m": 62,
+      "syl": 4,
+      "w": 2
+     },
+     {
+      "t": 1.87,
+      "d": 0.25,
+      "m": 60,
+      "syl": 5,
+      "w": 3
+     },
+     {
+      "t": 2.12,
+      "d": 0.25,
+      "m": 57,
+      "syl": 6,
+      "w": 3
+     },
+     {
+      "t": 2.37,
+      "d": 0.25,
+      "m": 55,
+      "syl": 7,
+      "w": 4
+     },
+     {
+      "t": 2.62,
+      "d": 0.5,
+      "m": 53,
+      "syl": 8,
+      "w": 5
+     }
+    ]
+   }
   },
   {
    "id": "L16",
+   "emo": "happy",
    "who": "loupe",
-   "t": 50.55,
-   "dur": 1.396,
-   "card": 12,
    "text": "What can YOU smell right now?",
-   "pace": 1
+   "say": "What can you smell right now?",
+   "em": [
+    "you",
+    "smell"
+   ],
+   "cta": true,
+   "was": "What can YOU smell right now? (tốc độ .9)",
+   "why": "câu hỏi kết cho trẻ trả lời to; đọc ở tốc độ lời dẫn .765 như SHORT-015, vẫn ≤ 2 s; chữ YOU viết hoa trên phụ đề, TTS đọc chữ thường",
+   "t": 45.13,
+   "dur": 1.738,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 60,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 60,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 62,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.87,
+      "d": 0.25,
+      "m": 60,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.12,
+      "d": 0.25,
+      "m": 57,
+      "syl": 4,
+      "w": 4
+     },
+     {
+      "t": 1.37,
+      "d": 0.5,
+      "m": 65,
+      "syl": 5,
+      "w": 5
+     }
+    ]
+   }
   }
  ],
  "hit": {
@@ -196,101 +952,611 @@
    1.3
   ],
   "pop": 1.75,
-  "lensHook": 2.9,
-  "walk1": [
-   6,
-   7.6
+  "titleOut": [
+   2.05,
+   2.35
   ],
-  "lupIn": 7.6,
-  "zoom": 9.35,
-  "scent": 9.6,
-  "lensOut": 12,
+  "slots": 2.35,
+  "lupIn": 2.55,
+  "raise": 3.3,
+  "sting": [
+   3.85,
+   4.65
+  ],
+  "walk1": [
+   4.65,
+   5.7
+  ],
+  "lupIn2": [
+   4.7,
+   5.15
+  ],
+  "put": [
+   6.55,
+   6.9
+  ],
+  "zoom": 7.95,
+  "scent": 8.25,
+  "lensOut": 11,
   "ant2": [
-   12,
-   12.9
+   11,
+   11.75
   ],
   "taps": [
-   13,
-   13.25
+   12.07,
+   12.49
   ],
   "ant2Out": [
-   14.8,
-   15.5
+   13.3,
+   13.85
   ],
-  "map": 16.6,
-  "nope": 18.6,
+  "snap1": 13.25,
+  "fly1": [
+   13.35,
+   13.8
+  ],
+  "stamp1": 13.85,
+  "iris1": [
+   13.85,
+   14.35
+  ],
+  "map": 14.45,
+  "xmark": 16.9062,
   "rest": [
-   19.4,
-   20
+   17.15,
+   17.6
   ],
-  "trail": 20,
+  "trail": 17.6,
   "slide": [
-   22,
-   27
+   19.2,
+   23.05
   ],
   "rollo": [
-   24.4,
-   26.2
+   21.55,
+   22.95
   ],
   "freeze": [
-   25,
-   25.7
+   22.3,
+   22.8
+  ],
+  "snap2": 23.1,
+  "fly2": [
+   23.2,
+   23.65
+  ],
+  "stamp2": 23.7,
+  "iris2": [
+   23.7,
+   24.2
   ],
   "aphidTap": [
-   29,
-   29.2
+   24.6,
+   24.82
   ],
-  "drop": 29.6,
-  "sip": 30,
-  "cows": 31.65,
+  "drop": 25.05,
+  "sip": 25.45,
   "spindle": [
-   33.3,
-   33.8
+   26.3,
+   26.85
   ],
   "drop2": [
-   33.9,
-   34.35
+   29.45,
+   29.85
   ],
   "aim": [
-   34.85,
-   35.2
+   29.9,
+   30.2
   ],
-  "snap": 35.3,
+  "snap3": 30.3,
   "zoomIn": [
-   35.4,
-   35.7
+   30.4,
+   30.7
   ],
   "zoomOut": [
-   35.7,
-   36.05
+   30.7,
+   31.05
   ],
-  "irisB": 35.7,
-  "stamp": [
-   36.5,
-   37,
-   37.5
+  "stamp3": 31.2,
+  "slotsDown": [
+   31.05,
+   31.45
   ],
-  "sayIn": 39.4,
+  "counts": [
+   31.8,
+   32.05,
+   32.3
+  ],
+  "gulp": 33.25,
+  "mini": 33.4,
+  "flip": [
+   34.15,
+   34.6
+  ],
+  "gagSniff": 37.85,
   "gagWalk": [
-   46,
-   47.3
+   37.95,
+   38.7
   ],
-  "gagSniff": 46.6,
   "lift": [
-   48.6,
-   49.2
+   38.85,
+   39.45
   ],
-  "topple": 49.4,
-  "splat": 49.75,
-  "laugh": 50.2,
+  "topple": 39.7,
+  "splat": 40.05,
+  "laugh": 40.45,
   "finger": [
-   50.6,
-   51.3
+   40.7,
+   41.2
   ],
-  "recall": 51,
+  "fsniff": [
+   41.3,
+   41.6
+  ],
+  "fingerOut": [
+   41.85,
+   42.35
+  ],
+  "march2": [
+   41.9,
+   45
+  ],
+  "recall": 46.3,
   "loopIris": [
-   51.3,
-   52
+   46.75,
+   48
+  ]
+ },
+ "standard": "2026-11b",
+ "song": {
+  "key": "F",
+  "tonic": 5,
+  "film": 120,
+  "parts": [
+   {
+    "t0": 0,
+    "t1": 4.65,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "F Bb"
+   },
+   {
+    "t0": 4.65,
+    "t1": 14.35,
+    "bpm": 112,
+    "beat": 0.535714,
+    "origin": 4.65,
+    "meter": 4,
+    "chords": "F Bb C F"
+   },
+   {
+    "t0": 14.35,
+    "t1": 17.75,
+    "bpm": 116,
+    "beat": 0.517241,
+    "origin": 14.35,
+    "meter": 4,
+    "chords": "Bb F"
+   },
+   {
+    "t0": 17.75,
+    "t1": 24.2,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "Bb F F C"
+   },
+   {
+    "t0": 24.2,
+    "t1": 30.4,
+    "bpm": 112,
+    "beat": 0.535714,
+    "origin": 24.2,
+    "meter": 4,
+    "chords": "Bb F F C"
+   },
+   {
+    "t0": 30.4,
+    "t1": 41.6,
+    "bpm": 124,
+    "beat": 0.483871,
+    "origin": 30.4,
+    "meter": 4,
+    "chords": "F C Bb C"
+   },
+   {
+    "t0": 41.6,
+    "t1": 48,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "Bb F C F"
+   }
+  ],
+  "chart": [
+   [
+    0,
+    2,
+    "F"
+   ],
+   [
+    2,
+    4,
+    "Bb"
+   ],
+   [
+    4,
+    4.65,
+    "F"
+   ],
+   [
+    4.65,
+    6.793,
+    "F"
+   ],
+   [
+    6.793,
+    8.936,
+    "Bb"
+   ],
+   [
+    8.936,
+    11.079,
+    "C"
+   ],
+   [
+    11.079,
+    13.221,
+    "F"
+   ],
+   [
+    13.221,
+    14.35,
+    "F"
+   ],
+   [
+    14.35,
+    16.419,
+    "Bb"
+   ],
+   [
+    16.419,
+    17.75,
+    "F"
+   ],
+   [
+    17.75,
+    18,
+    "Bb"
+   ],
+   [
+    18,
+    20,
+    "F"
+   ],
+   [
+    20,
+    22,
+    "F"
+   ],
+   [
+    22,
+    24,
+    "C"
+   ],
+   [
+    24,
+    24.2,
+    "Bb"
+   ],
+   [
+    24.2,
+    26.343,
+    "Bb"
+   ],
+   [
+    26.343,
+    28.486,
+    "F"
+   ],
+   [
+    28.486,
+    30.4,
+    "F"
+   ],
+   [
+    30.4,
+    32.335,
+    "F"
+   ],
+   [
+    32.335,
+    34.271,
+    "C"
+   ],
+   [
+    34.271,
+    36.206,
+    "Bb"
+   ],
+   [
+    36.206,
+    38.142,
+    "C"
+   ],
+   [
+    38.142,
+    40.077,
+    "F"
+   ],
+   [
+    40.077,
+    41.6,
+    "C"
+   ],
+   [
+    41.6,
+    42,
+    "Bb"
+   ],
+   [
+    42,
+    44,
+    "F"
+   ],
+   [
+    44,
+    46,
+    "C"
+   ],
+   [
+    46,
+    48,
+    "F"
+   ]
+  ],
+  "motif": [
+   {
+    "b": 0,
+    "d": 0.5,
+    "s": 0
+   },
+   {
+    "b": 0.5,
+    "d": 0.5,
+    "s": 0
+   },
+   {
+    "b": 1,
+    "d": 0.5,
+    "s": 4
+   },
+   {
+    "b": 1.5,
+    "d": 0.5,
+    "s": 7
+   },
+   {
+    "b": 2,
+    "d": 1,
+    "s": 9
+   }
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "t0": 0,
+   "t1": 2.05,
+   "what": "Vụn bánh tự bước đi, ngón tay The Giant \"ngửi\" hai lần, Crumb bật lên nhấc bổng vụn bánh: \"Could you smell with your fingers?\""
+  },
+  {
+   "id": "setup",
+   "t0": 2.05,
+   "t1": 8.816,
+   "what": "\"Ants can! Well, sort of!\"; ba ô sticker trống; logo lao vào kính; Crumb ra mắt: \"This is Crumb, the ant!\"; \"Let's zoom in!\""
+  },
+  {
+   "id": "discovery",
+   "t0": 8.816,
+   "t1": 34.6,
+   "what": "Hạt mùi bay vào đầu râu · hai râu chạm \"Tap, tap, hello!\" · \"So, they follow a map?\" \"Nope!\": đường mùi sáng trong kính, đàn kiến diễu hành (điệp khúc 1), Rollo lăn ngang · chiếc lá: rệp nhả giọt ngọt, \"Some ants keep tiny cows!\" \"They give sweet drops, like milk!\" · sổ: \"Six legs? In you go!\""
+  },
+  {
+   "id": "surprise",
+   "t0": 34.6,
+   "t1": 42.13,
+   "what": "Gag: \"Can I hold the lens?\" \"Not yet, Crumb!\" → Crumb vác bổng cây kem của tập 1, kem đổ ụp lên kính; ngón tay The Giant thò xuống \"ngửi\" kem"
+  },
+  {
+   "id": "payoff",
+   "t0": 42.13,
+   "t1": 45.13,
+   "what": "Điệp khúc lần 2: đàn kiến diễu hành vào theo phách tới vệt kem, sticker râu và đường mùi bật lên (nhạc cụ chơi giai điệu)"
+  },
+  {
+   "id": "cta",
+   "t0": 45.13,
+   "t1": 48,
+   "what": "\"What can YOU smell right now?\" (trẻ trả lời to); chữ móc trở lại; kính nở ra khung đầu (vụn bánh tự bước đi)"
+  }
+ ],
+ "shots": [
+  {
+   "t": 0,
+   "kind": "trung, sát mặt đất; vụn bánh tự bước đi, chữ móc ở trời",
+   "why": "hành động ở khung 0"
+  },
+  {
+   "t": 1,
+   "kind": "máy đẩy nhẹ, ngón tay cúi xuống \"ngửi\"",
+   "why": "phản ứng gắn với câu hỏi"
+  },
+  {
+   "t": 1.75,
+   "kind": "giật máy: Crumb bật lên hất chữ móc",
+   "why": "bất ngờ: dưới vụn bánh là một chú kiến"
+  },
+  {
+   "t": 2.75,
+   "kind": "Miss Loupe trồi lên, máy lùi",
+   "why": "bí ẩn chưa giải, chuẩn bị lao vào kính"
+  },
+  {
+   "t": 3.85,
+   "kind": "logo lao vào kính",
+   "why": "nhận diện kênh ≤ 0,8 s"
+  },
+  {
+   "t": 4.65,
+   "kind": "khu vườn: Crumb vác vụn bánh đi vào, máy lia theo",
+   "why": "Crumb ra mắt"
+  },
+  {
+   "t": 6.55,
+   "kind": "máy đẩy vào Crumb đặt vụn bánh xuống",
+   "why": "chuẩn bị soi râu"
+  },
+  {
+   "t": 7.95,
+   "kind": "kính phóng vào đầu râu",
+   "why": "\"Let's zoom in!\" → bí mật 1"
+  },
+  {
+   "t": 10,
+   "kind": "lia trong kính dọc đường hạt mùi, đầu râu lóe sáng",
+   "why": "bí mật xảy ra thành chuyển động"
+  },
+  {
+   "t": 11,
+   "kind": "kính rút về, máy đẩy về phía hai con kiến",
+   "why": "kiến thứ hai tới"
+  },
+  {
+   "t": 12.07,
+   "kind": "hai râu chạm, chữ TAP, TAP!",
+   "why": "\"Tap, tap, hello!\""
+  },
+  {
+   "t": 13.85,
+   "kind": "chụp, sticker 1 bay lên ô; kính lớn dần lấp khung",
+   "why": "lấp ô 1, chuyển cảnh qua kính"
+  },
+  {
+   "t": 14.75,
+   "kind": "đẩy vào Crumb giơ tấm bản đồ",
+   "why": "\"So, they follow a map?\""
+  },
+  {
+   "t": 16.9062,
+   "kind": "giật máy, dấu X trên bản đồ",
+   "why": "\"Nope!\""
+  },
+  {
+   "t": 17.15,
+   "kind": "kính hạ xuống mặt đất",
+   "why": "khoảng lặng trước đáp án"
+  },
+  {
+   "t": 17.6,
+   "kind": "đường mùi sáng trong kính, phóng trong kính",
+   "why": "bí mật 2"
+  },
+  {
+   "t": 19.2,
+   "kind": "lia dài theo kính trượt dọc đường mùi",
+   "why": "cảnh đặc trưng: đàn kiến diễu hành (điệp khúc 1)"
+  },
+  {
+   "t": 21.85,
+   "kind": "Rollo lăn cắt ngang, cả đàn khựng \"!\"",
+   "why": "trứng phục sinh, bất ngờ"
+  },
+  {
+   "t": 23.7,
+   "kind": "chụp, sticker 2 bay lên ô; kính lớn dần → chiếc lá",
+   "why": "lấp ô 2, chuyển cảnh qua kính"
+  },
+  {
+   "t": 25.05,
+   "kind": "phóng trong kính vào chỗ râu chạm rệp, giọt ngọt",
+   "why": "bí mật 3"
+  },
+  {
+   "t": 27,
+   "kind": "đẩy máy, chữ TINY COWS!",
+   "why": "\"Some ants keep tiny cows!\""
+  },
+  {
+   "t": 28.5,
+   "kind": "lia xuống Crumb, giọt thứ hai rơi trúng vụn bánh",
+   "why": "\"They give sweet drops, like milk!\""
+  },
+  {
+   "t": 30.4,
+   "kind": "chụp → match cut qua sticker → trang sổ",
+   "why": "chuyển cảnh kính → sổ có chuyển động nối"
+  },
+  {
+   "t": 31.8,
+   "kind": "Albie đếm chân con rệp, máy đẩy khi đớp",
+   "why": "\"Six legs? In you go!\" nói trong lúc có hành động"
+  },
+  {
+   "t": 34.15,
+   "kind": "lật trang về khu vườn có cây kem",
+   "why": "mở gag"
+  },
+  {
+   "t": 36.4,
+   "kind": "đẩy vào Miss Loupe lắc kính",
+   "why": "\"Not yet, Crumb!\""
+  },
+  {
+   "t": 37.95,
+   "kind": "lia theo Crumb đánh hơi tới cây kem",
+   "why": "đạo cụ gài từ tập 1"
+  },
+  {
+   "t": 39.050000000000004,
+   "kind": "ngẩng lên: Crumb vác bổng cây kem",
+   "why": "\"I can carry it!\""
+  },
+  {
+   "t": 40.05,
+   "kind": "rung máy, kem đổ ụp lên kính",
+   "why": "gag"
+  },
+  {
+   "t": 40.900000000000006,
+   "kind": "đẩy vào kính: ngón tay The Giant \"ngửi\" kem",
+   "why": "nối câu móc \"smell with your fingers\""
+  },
+  {
+   "t": 42.330000000000005,
+   "kind": "lùi ra: đàn kiến diễu hành vào theo phách, sticker bật lên",
+   "why": "điệp khúc lần 2"
+  },
+  {
+   "t": 45.13,
+   "kind": "đẩy vào Miss Loupe hỏi; chữ móc trở lại",
+   "why": "CTA"
+  },
+  {
+   "t": 46.75,
+   "kind": "kính nở ra khung đầu",
+   "why": "vòng lặp liền"
+  }
+ ],
+ "secret": {
+  "kw": [
+   "smell",
+   "antennae",
+   "trail",
+   "cows"
   ]
  }
 }

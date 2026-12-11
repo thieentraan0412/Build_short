@@ -1,72 +1,148 @@
 [
  {
-  "t0": 0,
-  "t1": 2.126,
-  "text": "Can you taste with your feet?"
+  "t0": 2.6,
+  "t1": 4.08,
+  "text": "Butterflies can!",
+  "em": [
+   "butterflies"
+  ]
  },
  {
-  "t0": 2.25,
-  "t1": 4.05,
-  "text": "Butterflies can!"
+  "t0": 4.908,
+  "t1": 6.188,
+  "text": "Let's zoom in!",
+  "em": [
+   "zoom"
+  ]
  },
  {
-  "t0": 4.125,
-  "t1": 6.4319999999999995,
-  "text": "Big secrets of tiny bugs!"
+  "t0": 6.297,
+  "t1": 8.777,
+  "text": "Tiny taste spots on its feet!",
+  "em": [
+   "taste",
+   "feet"
+  ]
  },
  {
-  "t0": 6.5,
-  "t1": 10.199,
-  "text": "A butterfly lands on a flower. Let's zoom in!"
+  "t0": 8.797,
+  "t1": 10.677,
+  "text": "Sweet! Time to eat!",
+  "em": [
+   "sweet",
+   "eat"
+  ]
  },
  {
-  "t0": 10.3,
-  "t1": 13.599,
-  "text": "Tiny taste spots on its feet tell it right away:"
+  "t0": 12.239,
+  "t1": 13.859,
+  "text": "Where are its ears?",
+  "em": [
+   "ears"
+  ]
  },
  {
-  "t0": 14.25,
-  "t1": 16.19,
-  "text": "Sweet! Time to eat!"
+  "t0": 14.049,
+  "t1": 15.409,
+  "text": "On its head?",
+  "em": [
+   "head"
+  ]
  },
  {
-  "t0": 18,
-  "t1": 21.311000000000003,
-  "text": "What about crickets? Where are its ears?"
+  "t0": 15.859,
+  "t1": 17.059,
+  "text": "Nope!"
  },
  {
-  "t0": 21.35,
-  "t1": 23.548000000000002,
-  "text": "On its head? Nope!"
+  "t0": 17.152,
+  "t1": 18.532,
+  "text": "A cricket's ears are",
+  "em": [
+   "ears"
+  ]
  },
  {
-  "t0": 24,
-  "t1": 26.644000000000002,
-  "text": "A cricket's ears are on its front legs!"
+  "t0": 18.552,
+  "t1": 19.91,
+  "text": "on its front legs!",
+  "em": [
+   "front",
+   "legs"
+  ]
  },
  {
-  "t0": 28,
-  "t1": 31.571,
-  "text": "Honeybees can't talk, so they dance!"
+  "t0": 19.93,
+  "t1": 22.47,
+  "text": "Tasting feet and hearing legs!",
+  "em": [
+   "tasting",
+   "feet",
+   "hearing",
+   "legs"
+  ]
  },
  {
-  "t0": 32,
-  "t1": 33.915,
-  "text": "The dance shows the way!"
+  "t0": 24.148,
+  "t1": 26.068,
+  "text": "Honeybees can't talk,",
+  "em": [
+   "talk"
+  ]
  },
  {
-  "t0": 42,
-  "t1": 44.897,
-  "text": "Six legs? In you go!"
+  "t0": 26.291,
+  "t1": 27.931,
+  "text": "so they dance!",
+  "em": [
+   "dance"
+  ]
  },
  {
-  "t0": 44.95,
-  "t1": 48.201,
-  "text": "Go outside with a grown-up, and look closely!"
+  "t0": 29.189,
+  "t1": 31.149,
+  "text": "The dance shows the way!",
+  "em": [
+   "dance",
+   "way"
+  ]
  },
  {
-  "t0": 49,
-  "t1": 51.119,
-  "text": "Hey... is it tasting me?"
+  "t0": 33.75,
+  "t1": 36.25,
+  "text": "Six legs? In you go!",
+  "em": [
+   "legs"
+  ]
+ },
+ {
+  "t0": 38.25,
+  "t1": 40.46,
+  "text": "Hey... is it tasting me?",
+  "em": [
+   "tasting",
+   "me"
+  ]
+ },
+ {
+  "t0": 40.48,
+  "t1": 43.02,
+  "text": "Tasting feet and hearing legs!",
+  "em": [
+   "tasting",
+   "feet",
+   "hearing",
+   "legs"
+  ]
+ },
+ {
+  "t0": 43.813,
+  "t1": 45.653,
+  "text": "Can YOUR feet taste ice cream?",
+  "em": [
+   "your",
+   "feet",
+   "taste"
+  ]
  }
 ]

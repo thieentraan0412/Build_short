@@ -3,62 +3,68 @@
   "id": "L01",
   "text": "Can you taste with your feet?",
   "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.765,
+  "kw": [
+   "taste",
+   "feet"
+  ]
  },
  {
   "id": "L02",
   "text": "Butterflies can!",
   "voice": "af_heart",
-  "speed": 0.9
- },
- {
-  "id": "L03",
-  "text": "Big secrets of tiny bugs!",
-  "voice": "af_heart",
-  "speed": 0.9
- },
- {
-  "id": "L04",
-  "text": "A butterfly lands on a flower.",
-  "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.765,
+  "kw": [
+   "butterflies"
+  ]
  },
  {
   "id": "L05",
   "text": "Let's zoom in!",
   "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.9,
+  "kw": [
+   "zoom"
+  ]
  },
  {
   "id": "L06",
-  "text": "Tiny taste spots on its feet tell it right away:",
+  "text": "Tiny taste spots on its feet!",
   "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.765,
+  "kw": [
+   "taste",
+   "feet"
+  ]
  },
  {
   "id": "L07",
   "text": "Sweet! Time to eat!",
   "voice": "af_heart",
-  "speed": 0.9
- },
- {
-  "id": "L08",
-  "text": "What about crickets?",
-  "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.765,
+  "kw": [
+   "sweet",
+   "eat"
+  ]
  },
  {
   "id": "L09",
   "text": "Where... are its ears?",
   "voice": "af_heart",
-  "speed": 0.9,
-  "asr": "Where are its ears?"
+  "speed": 0.765,
+  "asr": "Where are its ears?",
+  "kw": [
+   "ears"
+  ]
  },
  {
   "id": "L10",
   "text": "On its head?",
   "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.765,
+  "kw": [
+   "head"
+  ]
  },
  {
   "id": "L11",
@@ -70,42 +76,99 @@
   "id": "L12",
   "text": "A cricket's ears are on its front legs!",
   "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.765,
+  "kw": [
+   "ears",
+   "front",
+   "legs"
+  ]
+ },
+ {
+  "id": "L08",
+  "text": "Tasting feet and hearing legs!",
+  "voice": "af_heart",
+  "speed": 0.765,
+  "kw": [
+   "tasting",
+   "feet",
+   "hearing",
+   "legs"
+  ]
  },
  {
   "id": "L13",
   "text": "Honeybees can't talk,",
   "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.765,
+  "kw": [
+   "talk"
+  ]
  },
  {
   "id": "L14",
-  "text": "so they dance!",
+  "text": "So... they dance!",
   "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.765,
+  "asr": "so they dance!",
+  "kw": [
+   "dance"
+  ]
  },
  {
   "id": "L15",
   "text": "The dance shows the way!",
   "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.765,
+  "kw": [
+   "dance",
+   "way"
+  ]
  },
  {
   "id": "L16",
   "text": "Six legs? In you go!",
   "voice": "bm_lewis",
-  "speed": 0.8
- },
- {
-  "id": "L17",
-  "text": "Go outside with a grown-up, and look closely!",
-  "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.8,
+  "kw": [
+   "legs"
+  ],
+  "emo": "proud",
+  "emo_k": 0.5,
+  "home": 41,
+  "catch": true
  },
  {
   "id": "L18",
   "text": "Hey... is it tasting me?",
   "voice": "af_heart",
-  "speed": 0.9
+  "speed": 0.765,
+  "kw": [
+   "tasting",
+   "me"
+  ]
+ },
+ {
+  "id": "L19",
+  "text": "Tasting feet and hearing legs!",
+  "voice": "af_heart",
+  "speed": 0.765,
+  "kw": [
+   "tasting",
+   "feet",
+   "hearing",
+   "legs"
+  ]
+ },
+ {
+  "id": "L20",
+  "text": "Can your feet taste ice cream?",
+  "voice": "af_heart",
+  "speed": 0.9,
+  "asr": "Can YOUR feet taste ice cream?",
+  "kw": [
+   "your",
+   "feet",
+   "taste"
+  ]
  }
 ]

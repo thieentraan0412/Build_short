@@ -1,5 +1,7 @@
 # SHORT-004 · Bảng cue âm thanh
 
+> **Cập nhật 23/11/2026 (dựng lại theo chuẩn 11/2026b, như SHORT-016):** phần dưới đây mô tả bản 52 s. Mốc thời gian của các cue đã dời theo timeline mới (48 s); bỏ cue của nhạc hiệu 2 s và cảnh sổ 10 s; thêm tiếng của ô sticker "1 2 3" (chụp, bay lên ô, dán), bước chân cả đàn theo phách ở hai lần điệp khúc, ngón tay "ngửi" kem và các chuỗi có chủ đích (`run`). Bảng hiện hành: [`SOUND-PLAN.md`](SOUND-PLAN.md), [`TREATMENT.md`](TREATMENT.md) mục 8 và H, `EV` trong [`timeline.js`](timeline.js).
+
 Tiếng động lấy từ [`_shared/audio/toon.py`](../../_shared/audio/toon.py), nhạc cụ từ [`_shared/audio/band.py`](../../_shared/audio/band.py). Không dùng mẫu âm thanh của bên thứ ba. Nhạc theo cảnh: [MUSIC.md](MUSIC.md). Mỗi chuyển cảnh qua kính một tiếng riêng.
 
 | Thời điểm | Hình | Tiếng |

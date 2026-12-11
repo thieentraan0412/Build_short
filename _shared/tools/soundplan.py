@@ -93,7 +93,8 @@ STYLE_EN = {'bounce': 'bouncy two-step', 'skip': 'skipping shuffle', 'march': 'c
             'waltz': 'waltz', 'waltzfloat': 'floating waltz', 'stride': 'stride piano', 'hero': 'heroic fanfare', 'quest': 'adventure quest',
             'sunny': 'sunny ukulele pop', 'hop': 'hopping off-beat groove', 'twinkle': 'twinkling music-box', 'lilt': 'lilting 6/8', 'jingle': 'channel jingle',
             'jig': '12/8 jig', 'bossa': 'bossa nova', 'ska': 'ska', 'samba': 'samba', 'disco': 'disco', 'secondline': 'second-line brass', 'chacha': 'cha-cha-chá',
-            'reggae': 'reggae one-drop', 'cumbia': 'cumbia', 'funk': 'funk', 'tango': 'cartoon tango', 'break': 'comic stop'}
+            'reggae': 'reggae one-drop', 'cumbia': 'cumbia', 'funk': 'funk', 'tango': 'cartoon tango', 'break': 'comic stop',
+            'sleigh': 'sleigh-ride gallop', 'boogie': 'boogie-woogie shuffle', 'zydeco': 'zydeco two-step', 'doowop': '12/8 doo-wop', 'tarantella': '6/8 tarantella'}
 INST_EN = {'pluck': 'ukulele', 'marimba': 'marimba', 'bassn': 'plucked bass', 'buzz': 'buzzy bass', 'upright': 'upright bass', 'tuba': 'tuba',
            'pizzbass': 'low pizzicato', 'pizz': 'pizzicato strings', 'xylo': 'xylophone', 'glock': 'glockenspiel', 'flute': 'flute', 'reed': 'clarinet',
            'horn': 'toy horn', 'steel': 'steel drum', 'celesta': 'celesta', 'harp': 'harp', 'rhodes': 'electric piano', 'vibes': 'vibraphone', 'banjo': 'banjo',
@@ -104,7 +105,9 @@ KIT_EN = {'toy': 'hand claps, shaker and wood blocks', 'pop': 'kick, claps and h
           'bongo': 'bongos and shaker', 'clap': 'hand claps and tambourine', 'tri': 'triangle and shaker', 'comic': 'two-tone wood blocks',
           'bodhran': 'bodhrán', 'rim': 'rim clicks', 'ska': 'ska drums', 'samba': 'samba percussion', 'disco': 'four-on-the-floor disco drums',
           'second': 'second-line snare', 'cha': 'cowbell and guiro', 'dub': 'one-drop drums', 'guira': 'tambora and güira', 'funk': 'funk drums',
-          'tango': 'brush drags and marcato bass'}
+          'tango': 'brush drags and marcato bass', 'sleigh': 'sleigh bells and clip-clop woodblocks',
+          'boogie': 'brushes, shaker and finger snaps', 'rub': 'rubboard scrape, snare and woodblock', 'doowop': 'finger snaps and soft shaker',
+          'tamb': 'frame drum and tambourine'}
 TRANS_EN = {'fill': 'a drum fill', 'riser': 'a riser with reverse cymbal', 'pickup': 'pickup notes of the next instrument', 'run': 'a descending run',
             'gliss': 'a harp glissando', 'swell': 'a sparkle swell', 'drop': 'a slide-whistle drop', 'tail': 'a soft tail', 'soft': 'a soft change under the voice',
             'tay': 'a hand-written stinger'}

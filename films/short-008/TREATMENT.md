@@ -1,229 +1,255 @@
-# SHORT-008 · A Light That Doesn't Get Hot?! 💡 — Treatment
+# SHORT-008 · A Light That Doesn't Get Hot?! 💡 — Treatment (chuẩn 11/2026b)
 
-**Tựa đăng YouTube:** *A Light That Doesn't Get Hot?! 💡 | Big Secrets of Tiny Bugs* (tiếng Việt tham khảo: *Ánh sáng mà không hề nóng?!*)
+> Dựng lại theo chuẩn của SHORT-016 ([`Task.md`](../../Task.md) 23/11/2026: "update từ short 1 đến short 10 theo short 16"), như SHORT-011…013 và SHORT-001…007. Khung: [`_shared/TREATMENT-TEMPLATE.md`](../../_shared/TREATMENT-TEMPLATE.md); quy tắc: [`_shared/QUALITY.md`](../../_shared/QUALITY.md) §1–§10. Giữ câu chuyện "lửa trại Blink" (đêm lạnh, Miss Loupe hơ tay bên đuôi Blink mà tay vẫn đóng băng), cảnh đặc trưng (kính lớn lao vào trong đèn đuôi: giọt vàng, bong bóng xanh, cánh quạt hồng gặp nhau thành tia sáng "pop!", nhiệt kế tí hon chỉ nhích một nấc), gag ("You're so bright, Blink!" — "I'm not glowing!", đúng lúc đuôi bùng chói cả trại) và vòng lặp (ánh sáng đuôi nở thành vòng tròn mở về khung đầu) của bản 22 s. Bản treatment cũ (10/11/2026) nằm trong lịch sử git.
 
-**Thông số:**
-- Bản **B** của tuần 3, SERIES-001 *Secret Senses*, lên sóng Thứ Tư 02/12/2026. Hạn dựng xong: 25/11 (kế hoạch nâng cấp §8).
-- Short dọc 1080×1920, 30 fps, **22 giây**, lưới phim 4/4 ở 120 BPM (11 ô nhịp, mỗi ô 2 s). Khung bản B là 15–25 s.
-- Tiếng Anh cho lời, chữ trên hình và phụ đề. Khán giả 4–8 tuổi.
+**Tựa đăng YouTube:** *A Light That Doesn't Get Hot?! 💡 | Big Secrets of Tiny Bugs* · **Loại:** bản B (25,0 s) · **Ngày đăng:** Thứ Tư 02/12/2026 (bản B tuần 3, SERIES-001 *Secret Senses*)
+**Căn cứ:** đề cương ([`DE-CUONG-CAC-BO.md`](../../DE-CUONG-CAC-BO.md), SHORT-008), dữ kiện và nguồn [`FACTS.md`](FACTS.md) (không thêm dữ kiện mới), SHORT-007 (ánh sáng lạnh bằng kẹo dẻo, cố ý không soi vào trong đèn đuôi), SHORT-009 (lớp cánh).
+**Made for Kids:** không kêu gọi bình luận, đăng ký, like, share trong phim.
 
-**Căn cứ:**
-- Đề cương: [DE-CUONG-CAC-BO.md](../../DE-CUONG-CAC-BO.md), SHORT-008.
-- Khung bản B: [kế hoạch §4.3](../../KE-HOACH-PHAT-TRIEN-KENH.md) và [kế hoạch nâng cấp §4](../../PHAN-TICH-SHORTS/KE-HOACH-NANG-CAP.md#4-bản-b-2024-s) (kính đứng ≤ 3 s, câu cửa miệng có hành động, người nói có trên hình).
-- Ghi chú 008 của kế hoạch nâng cấp (§7): *"Móc đã là hành động (hơ tay). Bí mật 'các chất trộn lại tạo ánh sáng' phải hiện to, thành chuyển động, không chỉ là một đốm sáng trong kính."*
-- Bộ tiêu chí kênh: [`_shared/QUALITY.md`](../../_shared/QUALITY.md), gồm các mục *(11/2026)* và *(SDP)* (Sound Design Plan).
-- Dữ kiện và nguồn: [FACTS.md](FACTS.md).
+## 1. Đánh giá ý tưởng
 
-**Không trùng với các tập kề bên:**
-- **SHORT-007** đã cho thấy *ánh sáng lạnh* bằng kẹo dẻo không chín, và cố ý **không** soi vào trong đèn đuôi ("đó là bí mật của SHORT-008"). Tập này trả lời câu *vì sao*: soi **vào trong** đèn đuôi, các chất trộn với nhau và bật thành ánh sáng. Không dùng kẹo dẻo, không dùng câu "cold light" làm câu chốt.
-- 007 ở vườn đêm có mô rêu, cây nấm, trăng bên phải. Tập này ở **"trại" đêm**: một vòng sỏi như bếp lửa trại, củi là que cỏ, một túp lều lá, trăng lưỡi liềm bên trái. Blink ngồi giữa vòng sỏi: **Blink là "lửa trại"**.
-- **SHORT-009** (bản B, 04/12) soi lớp cánh: tập này không nói về cánh hay "bọ cánh cứng".
-
-## 1. Ba cấu trúc đã cân nhắc
+- **Bí mật khoa học** (đúng phạm vi nguồn): trong đèn đuôi đom đóm, những thứ tí hon (luciferin, oxy, enzyme luciferase) trộn với nhau và tạo ra ánh sáng *gần như không nóng* (FACTS.md §1–§2: "mix the chemical luciferin with oxygen and the enzyme luciferase", "light with minimal heat"; phim nói "almost no heat", không nói "no heat").
+- **Vì sao trẻ 4–8 tuổi tò mò:** câu móc hỏi chính trẻ ("Could you glow without getting hot?"); hình đọc được ngay: một cái "lửa trại" sáng rực mà tay người hơ vẫn đóng băng.
+- **Khoảnh khắc wow:** trong kính r ≈ 310 px, kính lao xuyên vào buồng sáng; các tia "pop!" nhanh dần theo câu giải thích; điệp khúc 1 "Mix, pop, glow!": "mix" một tia, "pop" một tia to, "glow" cả buồng sáng bừng lên (chữ GLOW!), rồi nhiệt kế tí hon trượt vào chỉ nhích một nấc ở chữ "heat".
+- **Không trùng:** SHORT-007 cho thấy ánh sáng lạnh bằng kẹo dẻo không chín và không soi vào đèn đuôi; tập này trả lời *vì sao* (soi vào trong). Bối cảnh trại đêm (vòng sỏi, que cỏ, lều lá, trăng bên trái) khác vườn đêm mô rêu của 007. Nhạc: disco "tiệc que phát sáng" (điệu riêng `disco` của tập).
+- **Ba cấu trúc đã cân nhắc (lượt dựng lại):**
 
 | | Cấu trúc | Ưu | Nhược |
 |---|---|---|---|
-| A | **Đúng dàn ý đề cương:** Miss Loupe đưa tay hơ gần đuôi Blink như hơ bếp. *"Could you glow without getting hot?"* Kính vào đuôi: các chất trộn với nhau tạo ánh sáng gần như không nóng. Gag *"I'm not glowing!"*, đuôi sáng rực. Vòng lặp: Miss Loupe lại hơ tay | Bám kế hoạch; móc đã là hành động | Hơ tay mà không có lý do thì hình nhạt; chưa có gì cho thấy "không nóng" bằng mắt. Câu gag cần một cái cớ để Blink chối |
-| B | **So với bóng đèn:** Miss Loupe đặt Blink cạnh một bóng đèn tròn cũ; tay hơ bóng đèn thì nóng, hơ Blink thì không. Kính soi so sánh hai bên | Phép so sánh rõ (nguồn NPS có so với bóng đèn sợi đốt) | Bóng đèn nóng là thứ trẻ không nên chạm: không làm mẫu hành động nguy hiểm cho trẻ 4–8 tuổi. Hai vật trong kính, bí mật bị chia đôi |
-| C | **"Lửa trại Blink":** đêm lạnh, một vòng sỏi như bếp lửa trại, Blink ngồi giữa làm "lửa". Miss Loupe run cầm cập, chìa hai tay ra hơ… tay vẫn đóng băng. *"Could you glow without getting hot?"* Blink: *"Watch this!"*, đuôi bùng sáng rực, tay Miss Loupe vẫn lạnh cóng. Kính lớn soi **vào trong** đèn đuôi: giọt vàng, bong bóng xanh (khí từ ống thở) và những "cánh quạt" hồng trộn vào nhau, mỗi lần gặp nhau là một tia sáng "pop!"; một cái nhiệt kế tí hon đứng cạnh chỉ nhích lên một chút. Sổ: Blink lao vào trang đúng chữ "go!". Gag: Miss Loupe khen *"You're so bright, Blink!"*, Blink ngượng, chối *"I'm not glowing!"* thì đuôi bùng sáng chói cả trại | Móc bằng hình và hỏi về chính trẻ. "Không nóng" thấy được bằng hai cách: tay vẫn đóng băng và nhiệt kế gần như đứng yên. Bí mật xảy ra thành chuyển động to trong kính. Gag hợp tính cách Blink (tật chối của 007) và đạo cụ của gag (ánh sáng của đuôi) có từ khung 0. Giữ gag và vòng lặp của đề cương | Nhiều đạo cụ (vòng sỏi, lều lá, nhiệt kế, buồng sáng trong kính) |
+| A | Giữ nguyên bản 22 s, chỉ thêm `tune`, đổi các cảnh rón rén / dừng nhịp / dưới 108 BPM sang giọng trưởng | Ít rủi ro | Không có điệp khúc ×2; bí mật "gần như không nóng" chỉ nói một lần; "Watch this!" là tấm phụ đề 2 từ |
+| B | Thêm một câu điệp khúc mới sau "Light with almost no heat!" | Giữ đủ lời cũ | Quá 25 s; hai câu cùng ý liền nhau; các tia "pop" vẫn tách khỏi bài |
+| C | **"Light with almost no heat!" thành điệp khúc 6 từ "Mix, pop, glow! Almost no heat!"**: ba chữ đầu là ba nhịp của bí mật thấy được trong buồng sáng (trộn → tia sáng → bừng sáng), nửa sau giữ đúng chữ "almost no heat"; lần 2 ở trại sau cú bùng chói, Miss Loupe lại hơ tay, đuôi Blink nháy đúng ba chữ mà tay vẫn lấp lánh băng | Điệp khúc gói đủ bí mật (cách tạo ánh sáng + gần như không nóng), bí mật thành nhịp của bài; lần 2 nối lại hình của câu móc (hơ tay) nên phần kết trả lời đúng câu hỏi mở đầu; giữ đủ gag và vòng lặp | Phải đặt các tia sáng, cú bừng sáng và nhiệt kế đúng vào từng chữ của điệp khúc |
 
-**Chọn C.**
-- Giữ của đề cương: nhân vật (Blink có lời, Miss Loupe), câu móc, bí mật, câu gag *"I'm not glowing!"* và vòng lặp (Miss Loupe lại hơ tay).
-- Áp dụng ghi chú 008: móc là hành động; bí mật "các chất trộn lại tạo ánh sáng" chiếm gần nửa khung, thành chuyển động có tiếng.
-- Thêm Albie và cảnh sổ theo khung bản B.
+  **Chọn C.** 22 → 25 s.
+- **Rủi ro và cách xử lý:** "Mix, pop, glow!" là ba từ một âm tiết liền nhau (dễ bị nghe dính) → kiểm cả hai Whisper (cả hai đúng); bản có dấu chấm than giữa câu dài 2,99 s, quá chỗ trước câu hỏi kết → `say` chỉ có dấu phẩy (2,73 s). Mốc từ của Whisper lệch 0,1–0,3 s ở "pop", "glow" → mốc hành động của điệp khúc đo trên chính file giọng (năng lượng và độ hữu thanh). Giọng Blink nâng 8 nửa cung: "Watch me glow!" bị base.en nghe "Watch me go" → "Watch me shine!". Khung đêm tối: nền tím đậm, nhân vật sáng (hồng, xanh bạc hà), chữ có viền tối.
 
-## 2. Logline và mạch truyện
+## 2. Hook tối ưu (0–3 s)
 
-**Logline:** Một đêm lạnh, Miss Loupe hơ tay bên "lửa trại" Blink nhưng tay vẫn lạnh cóng. Kính lớn soi vào đèn đuôi: những hạt tí hon trộn vào nhau và bật thành ánh sáng, gần như không có chút nóng nào.
-
-- **Mở (0–3 s):**
-  - Khung 0: đêm, vòng sỏi lửa trại, Blink ngồi giữa đống que cỏ, đuôi sáng. Miss Loupe run cầm cập, hai tay chìa ra hơ, hơi thở phả thành làn khói. Chữ NOT / HOT?! đủ ở khung 0.
-  - *"Could you glow without getting hot?"* (Miss Loupe hỏi người xem trong lúc hơ tay.)
-  - 1–2 s: băng giá mọc trên hai tay Miss Loupe; cô giật nảy, vẩy tay "brrr!". Blink khúc khích.
-  - Blink: *"Watch this!"* Đuôi bùng sáng rực, cả trại vàng óng. Tay Miss Loupe vẫn còn băng.
-- **Giữa (lời giải):**
-  - Miss Loupe giơ kính: *"Let's zoom in!"*, bật về phía máy, kính lớn r ≈ 310 px.
-  - Trong kính là **buồng sáng của đèn đuôi** (cắt ngang): giọt vàng trôi, bong bóng xanh lùa vào từ một ống nhỏ, những "cánh quạt" hồng quay tít. Khi một giọt vàng và một bong bóng xanh gặp nhau ở cánh quạt hồng: "pop!", một tia sáng. Pop nhanh dần, buồng sáng bừng lên. *"Tiny bits mix together and make light!"*
-  - Một cái nhiệt kế tí hon run run cạnh buồng sáng: vạch đỏ chỉ nhích lên một chút. *"Light with almost no heat!"*
-- **Nhịp "ồ":** trong kính, Blink nháy mắt; Miss Loupe bật cười.
-- **Kết:**
-  - Kính "chụp" buồng sáng → sticker "Mix → light!" vào sổ.
-  - Albie: *"Six legs? In you go!"* Đúng chữ "go!", Blink lao vào trang; trang gợn sóng sáng; sticker Blink tí hon bật lên.
-  - Trang sổ lật về trại. Miss Loupe, tay đã hết băng, khen: *"You're so bright, Blink!"* Blink ngượng, lấy chân che mặt, chối *"I'm not glowing!"*, đúng lúc đó đuôi bùng sáng chói cả trại; Miss Loupe nheo mắt, che kính.
-  - Miss Loupe hỏi người xem: *"What would YOU light up?"*
-  - Chữ móc trở lại. Miss Loupe lại chìa tay hơ; ánh sáng đuôi nở thành vòng tròn, mở về đúng khung đầu (vòng lặp).
-
-**Thông điệp:** một bài học thấy được: ánh sáng của đom đóm không đến từ lửa, mà từ những thứ tí hon trộn vào nhau, nên gần như không nóng. Không làm mẫu việc chạm vào đèn nóng.
-
-## 3. Benchmark
-
-| Tác phẩm | Học | Không lấy |
-|---|---|---|
-| SHORT-006, 007 của chính kênh | Khung bản B 22 s, kính lớn có máy trôi, câu cửa miệng có hành động, phụ đề ở `SAFE.subY`; Blink và cách vẽ quầng sáng đuôi | Vườn rêu, cây nấm, kẹo dẻo, câu "cold light", nhạc bossa |
-| Phim khoa học "cutaway" cho trẻ mầm non | Mở một vật quen ra xem bên trong, mỗi phần một màu và một chuyển động | Nhân vật, hình, nhạc, lời |
-| Hoạt hình "lửa trại" kinh điển | Mô-típ ngồi quanh lửa hơ tay | Mọi nhân vật, thiết kế, bài hát cụ thể |
-
-Tên, nhân vật, thiết kế, kịch bản và nhạc đều của kênh.
-
-## 4. Danh sách cảnh
-
-Thời gian là bản cuối: lời đã đo trên giọng thật và khớp lại trong `timeline.js` (mục 7 ghi quá trình). Mỗi 3–5 s có một chuyện mới.
-
-| # | Thời gian | Khung hình | Máy quay | Chuyện xảy ra | Chuyện mới |
-|---|---|---|---|---|---|
-| 1 | 0:00–0:03,2 | Trung, ngang vòng sỏi | Đẩy nhanh vào ở khung đầu, rung nhẹ khi Miss Loupe giật mình | Miss Loupe hơ tay, chữ NOT / HOT?!; băng mọc trên tay, cô giật nảy vẩy tay; Blink: "Watch this!", đuôi bùng sáng | Hành động ở khung 0, câu hỏi, phản ứng, bùng sáng |
-| 2 | 0:03,2–0:04,6 | Trung | Khoá, đẩy nhẹ | Miss Loupe giơ kính: "Let's zoom in!" | Nhân vật giơ kính |
-| 3 | 0:04,6–0:08,4 | **Kính lớn** (r ≈ 310 px) | Kính trôi, phóng dần vào buồng sáng | Giọt vàng, bong bóng xanh, cánh quạt hồng; "pop!" nhanh dần thành ánh sáng | **Khoảnh khắc wow** |
-| 4 | 0:08,4–0:10,6 | Kính lớn, lia sang nhiệt kế | Kính trôi | Nhiệt kế run run, vạch đỏ nhích một chút: "Light with almost no heat!" | Bằng chứng "gần như không nóng" |
-| 5 | 0:10,6–0:11,4 | Kính lớn, lùi ra thấy Blink | Lùi | Blink nháy mắt, Miss Loupe cười | Nhịp "ồ" |
-| 6 | 0:11,4–0:12,4 | — | Lao xuyên mặt kính | Kính "chụp" → sticker → trang sổ | Chuyển cảnh qua kính |
-| 7 | 0:12,4–0:15,4 | Toàn, trang sổ | Khoá, đẩy nhẹ khi Blink lao vào | Albie: "Six legs? In you go!"; Blink bay vòng, lao vào trang đúng "go!"; sticker Blink tí hon | Câu cửa miệng có hành động |
-| 8 | 0:15,4–0:15,9 | — | Lật trang | Trang sổ lật về trại | Chuyển cảnh lật trang |
-| 9 | 0:15,9–0:19,4 | Trung, trại | Đẩy vào Blink, rung khi bùng sáng | "You're so bright, Blink!" — Blink ngượng: "I'm not glowing!", đuôi bùng chói cả trại, Miss Loupe nheo mắt | Gag |
-| 10 | 0:19,4–0:22,0 | Trung → khung đầu | Về đúng bố cục khung 1 | "What would YOU light up?"; chữ móc trở lại; Miss Loupe lại hơ tay; vòng sáng mở về khung đầu | Câu hỏi cho trẻ, vòng lặp |
-
-## 5. Lời thoại
-
-| # | Ai | Lời | Người nói trên hình | Ghi chú |
-|---|---|---|---|---|
-| L01 | Miss Loupe | Could you glow without getting hot? | Có (đang hơ tay) | Câu móc hỏi về chính trẻ, đúng đề cương |
-| L02 | Blink | Watch this! | Có | Ngắn, hành động ngay sau đó |
-| L03 | Miss Loupe | Let's zoom in! | Có | Câu cửa miệng (tốc độ chuẩn) |
-| L04 | Miss Loupe | Tiny bits mix together and make light! | Có, cầm kính lớn | Bí mật. "Tiny bits" là cách nói cho trẻ của luciferin, luciferase và oxy |
-| L05 | Miss Loupe | Light with almost no heat! | Có, cầm kính lớn | "Almost": đúng chữ "minimal heat" của nguồn, không nói "không nóng chút nào" |
-| L06 | Albie | Six legs? In you go! | Có | Câu cửa miệng, có hành động: Blink lao vào sổ |
-| L07 | Miss Loupe | You're so bright, Blink! | Có | Chơi chữ "bright" (sáng dạ / sáng đèn), gài cho câu gag |
-| L08 | Blink | I'm not glowing! | Có | Gag, tật chối của Blink |
-| L09 | Miss Loupe | What would YOU light up? | Có | Câu hỏi cho trẻ trả lời to |
-
-**Tốc độ:** bản B đọc chậm hơn tập A 15 % (`PACE = .85`); câu cửa miệng giữ tốc độ chuẩn; câu của Blink và câu hỏi cuối giữ tốc độ chuẩn (`pace: 1`).
-
-## 6. Nhạc, tiếng động, chữ
-
-- **Màu nhạc riêng: "Campfire Glow"** (La giáng trưởng, lần đầu kênh dùng).
-  - **Điệu riêng của tập (11/2026 lượt 2, chống trùng giữa các tập): disco.** Không dùng điệu riêng của tập khác; cảnh sổ, gag và cao trào phối theo điệu của tập. Chi tiết: [MUSIC.md](MUSIC.md), [SOUND-PLAN.md](SOUND-PLAN.md), [`PHAN-TICH-SHORTS/NHAC-NEN-KENH.md`](../../PHAN-TICH-SHORTS/NHAC-NEN-KENH.md).
-  - Disco "tiệc que phát sáng" ở sổ và cao trào (11/2026 lượt 2; trước là ukulele quạt quanh lửa trại); **mỗi cú "pop" của buồng sáng là một nốt glockenspiel** (đi lên theo thang ngũ cung, nhanh dần), nên bí mật cũng là một câu nhạc.
-  - Bassoon và pizzicato "run cầm cập" cho cái lạnh; cao trào gag là kèn trumpet và timpani khi đuôi bùng sáng.
-  - Khác 001–007 về giọng (La giáng), điệu và nhạc cụ hát chính. Dựng theo Sound Design Plan (`plan=True`): mỗi cảnh một phong cách, một BPM, một nhạc cụ chính. Bảng: [SOUND-PLAN.md](SOUND-PLAN.md); chi tiết: [MUSIC.md](MUSIC.md).
-- **Tiếng động riêng của tập:** răng va lập cập và hơi thở "phù" (lạnh), băng "kẽo kẹt" mọc trên tay, "brrr" vẩy tay, bùng sáng "whumm", bong bóng xanh "blup" lùa vào, mỗi cú pha trộn "pop + ting", nhiệt kế "tích" nhích một nấc, Blink lao vào trang, đuôi bùng chói "FWOOM", vòng sáng mở về khung đầu. Bảng cue: [SOUND.md](SOUND.md).
-- **Chữ trên hình:** NOT / HOT?! (móc), POP!, sticker "Mix → light!", GLOW!
-
-**Bảng Sound Design Plan** (tóm tắt; bản đầy đủ 7 cột sinh từ `mix.py`: [SOUND-PLAN.md](SOUND-PLAN.md)):
-
-| Phần | Cảnh | Phong cách | BPM | Nhạc cụ hát chính |
-|---|---|---|---|---|
-| Mở đầu | hơ tay, run cầm cập | Funny Comedy (rình rập) | 120 (vòng lặp) | bassoon |
-| Mở đầu | "Watch this!", bùng sáng | Suspense & Surprise (dừng nhịp) | 120 | xylophone (kèn trumpet chặn hợp âm) |
-| Mở đầu | "Let's zoom in!" | Bouncy Rhythm | 128 | marimba |
-| Diễn biến | buồng sáng: trộn và "pop" | Magical Adventure | 108 | celesta (pop = glockenspiel viết tay) |
-| Diễn biến | nhiệt kế, "almost no heat" | Funny Comedy (rón rén) | 100 | clarinet |
-| Diễn biến | nhịp "ồ" | Cute & Sweet | 96 | vibraphone |
-| Diễn biến | sổ, Albie | Happy Kids | 116 | piano đồ chơi |
-| Diễn biến | "You're so bright" | Cute & Sweet | 104 | sáo |
-| Cao trào | "I'm not glowing!", bùng chói | Epic Cartoon | 132 | trumpet + timpani |
-| Kết | câu hỏi, về khung đầu | Playful Cartoon | 120 | glockenspiel |
-
-## 7. Ghi chú sản xuất
-
-- **Hook 0–3 s:**
-  - 0–1 s: máy đẩy nhanh vào; Miss Loupe đang hơ tay, run; chữ móc nảy có tiếng; nhạc chạy từ giây 0.
-  - 1–2 s: băng mọc trên tay, Miss Loupe giật nảy và vẩy tay: phản ứng bằng hành động.
-  - 2–3 s: Blink: *"Watch this!"*, đuôi bùng sáng; tay vẫn đóng băng. Câu hỏi "vì sao sáng mà không nóng?" còn bỏ ngỏ.
-- **Khoảnh khắc wow:** kính lớn r ≈ 310 px; buồng sáng chiếm gần trọn mặt kính; mỗi lần trộn là một tia sáng có tiếng; kính và máy luôn trôi.
-- **"Gần như không nóng" thấy được bằng mắt:** tay Miss Loupe vẫn đóng băng cạnh đuôi đang sáng rực (móc), và nhiệt kế chỉ nhích lên một nấc rất nhỏ (L05). Không có ngọn lửa nào trong phim; vòng sỏi và que cỏ là "lửa trại" giả vờ.
-- **Người nói có trên hình** ở mọi câu; mặt Miss Loupe ở x < 940 px, ngoài cột nút của Shorts.
-- **Đạo cụ của gag gài trước:** ánh sáng đuôi Blink có từ khung 0 và bùng lên ở 2,6 s; tính hay chối của Blink có từ SHORT-007.
-- **Vùng an toàn:** phụ đề ở `SAFE.subY`; mặt nhân vật trên 1250 px khi có phụ đề; chữ móc dưới thanh trên 150 px.
-- **Giọng:** `_shared/voices.js` hiện tại: Miss Loupe `af_heart`, Albie `bm_lewis`, Blink `bf_lily` +8 (chọn ở LONG-001 vì "glowing" bị các giọng khác nghe thành "going").
-- **Thời gian thật của lời** (`voice/dur.json`, sau `voicefx.py`): L01 2,33 s · L02 0,73 · L03 1,00 · L04 2,75 · L05 2,03 · L06 2,30 · L07 1,73 · L08 0,91 · L09 1,13. Cả 9 câu qua Whisper `small.en` và `base.en` ngay lần đầu, không phải đổi chữ.
-- **Sửa trong quá trình (soi khung tĩnh trước khi render):**
-  - Nhân vật nhỏ, nửa dưới khung trống → máy gần hơn (×1,8–2,06), thêm tiền cảnh bụi cỏ đọng sương và sỏi ở mép dưới.
-  - Trong buồng sáng, hạt quá nhỏ và vàng trên nền vàng → hạt to gấp đôi; buồng **bắt đầu tối** (tím đêm) và sáng dần theo từng cú pop, nên giọt vàng, bong bóng xanh, cánh quạt hồng luôn tương phản và độ sáng tăng dần thành chính câu chuyện.
-  - Chữ "BRRR!" đè lên kính → dời sang khoảng trời bên phải.
-  - Readcheck: "BRRR!", "GLOW!" và "SO BRIGHT!" hiện chưa đủ lâu → kéo dài; đổi "SO BRIGHT!" thành "BRIGHT!" và lùi câu hỏi kết 0,2 s để chữ không còn trên hình khi Miss Loupe hỏi.
-  - `qa.py` báo tấm phụ đề hai dòng đầu tiên chạm cột nút phải (x > 940) → tâm phụ đề 495 thay vì 510.
-  - Ảnh bìa: trăng, lều và cỏ ba lá đè chữ → bỏ khỏi ảnh bìa, phóng to nhân vật.
-- **Kiểm tra cuối (10/11/2026):**
-  - Whisper `small.en` và `base.en`: 9/9 câu đúng trên cả hai model.
-  - Readcheck: 8/8 chữ đủ thời gian đọc.
-  - −14,1 LUFS, đỉnh thật −2,9 dBTP, 22,0 s; khung cuối nối khung đầu chênh 1,9/255.
-  - `_shared/qa.py`: **50/50 đạt, 0 cảnh báo, 0 chưa đạt**, gồm cả 8 mục Sound Design Plan.
-
-## 8. Báo cáo giao
-
-### Bảng `qa.py` (`out/qa.json`)
-
-| Nhóm | Mục | Kết quả | Giá trị |
+| Nhịp | Hình | Lời / chữ | Tiếng |
 |---|---|---|---|
-| 1 Hook | Lời đầu tiên | ĐẠT | 0.10 s |
-| 1 Hook | Chuyển động trong giây đầu | ĐẠT | 6.12 |
-| 1 Hook | Chuyển động 1–2,5 s | ĐẠT | 4.89 |
-| 1 Hook | Nhạc ngay từ giây 0 | ĐẠT | -20 dBFS (0–0,5 s) |
-| 1 Hook | Tiếng động ở khung đầu | ĐẠT | 5 tiếng ≤ 0,3 s |
-| 1 Hook | Mật độ tiếng động 0–3 s | ĐẠT | 11 |
-| 1 Hook | Cảnh tựa / logo | ĐẠT | không có |
-| 2 Giữ chân | Đoạn hình đứng yên ≥ 2,5 s | ĐẠT | không có |
-| 2 Giữ chân | Khoảng "chết" (không lời, không tiếng động) ≥ 1,8 s | ĐẠT | không có |
-| 2 Giữ chân | Độ dài trung bình mỗi cảnh | ĐẠT | 7.3 s (3 cảnh, 14 chuyển cảnh mạnh) |
-| 2 Giữ chân | Tốc độ lời | ĐẠT | 1.82 từ/s (40 từ) |
-| 2 Giữ chân | Đoạn không lời dài | ĐẠT | không có |
-| 2 Giữ chân | Hình gần đứng yên kéo dài (kể cả khi có lời) | ĐẠT | không có |
-| 2 Giữ chân | Câu cửa miệng có hành động | ĐẠT | 13.0 s: 2.83 |
-| 4 Âm thanh | Độ to | ĐẠT | -14.1 LUFS |
-| 4 Âm thanh | Đỉnh thật | ĐẠT | -2.9 dBTP |
-| 4 Âm thanh | Lời rõ hơn nhạc + tiếng động | ĐẠT | thấp nhất 11.6 dB (L01) |
-| 4 Âm thanh | Mật độ tiếng động | ĐẠT | 24.1 cue / 10 s (53 cue) |
-| 4 Âm thanh | Tiếng động không lạm dụng, không lấn lời | ĐẠT | dày nhất 7 cue / 1 s (sau 3 s); lời hơn tiếng động thấp nhất 13.2 dB (L01) |
-| 4 Âm thanh | Độ chói (năng lượng > 6 kHz) | ĐẠT | 3.1 % |
-| 4 Âm thanh | Tiếng tụt đột ngột | ĐẠT | 0 |
-| 4 Âm thanh | Lỗ im của nhạc nền | ĐẠT | 0 giây dưới −45 dB |
-| 4 Âm thanh | Âm lượng nhạc đổi theo cảnh | ĐẠT | 24 dB giữa giây to nhất và nhỏ nhất |
-| 4 Âm thanh | Nhạc đổi theo cảnh: đoạn dài nhất cùng một kiểu | ĐẠT | 3.6 s (buồng sáng · trộn và "pop", 5.0–8.6 s); 11 cảnh nhạc |
-| 4 Âm thanh | Số điệu nhạc khác nhau | ĐẠT | 10: hero, hop, quest, skip, sneak, stab, sunny, sway, tiptoe, twinkle |
-| 4 Âm thanh | Hai cảnh nhạc kề nhau khác rõ | ĐẠT | mọi cặp khác nhau ≥ 2 điểm |
-| 4 Âm thanh | Câu đáp của nhạc giữa các câu thoại | ĐẠT | 4 câu đáp (0 tự động, 4 viết tay) |
-| Sound Design Plan | Phong cách nhạc theo cảnh | ĐẠT | 8: Bouncy Rhythm, Cute & Sweet, Epic Cartoon, Funny Comedy, Happy Kids, Magical Adventure, Playful Cartoon, Suspense & Surprise |
-| Sound Design Plan | Nhạc cụ hát chính luân phiên | ĐẠT | 10 nhạc cụ; nhiều nhất celesta 1/10 cảnh |
-| Sound Design Plan | Luân phiên họ nhạc cụ | ĐẠT | 11: bộ gõ, chuông, dàn dây, dây pizzicato, kèn gỗ, kèn đồng, marimba, piano, ukulele, xylophone, đàn hạc |
-| Sound Design Plan | BPM đổi theo nội dung | ĐẠT | 8 mức: 96, 100, 104, 108, 116, 120, 128, 132 (chênh 36) |
-| Sound Design Plan | Không lặp một bản nhạc | ĐẠT | điệu dùng nhiều nhất: sunny 1/10 cảnh |
-| Sound Design Plan | Mở đầu · diễn biến · cao trào · kết | ĐẠT | open 0.0–5.0 s, build 5.0–18.5 s, peak 18.5–19.8 s, end 19.8–22.0 s |
-| Sound Design Plan | Chuyển cảnh âm thanh mềm, đa dạng | ĐẠT | 10 chỗ chuyển: tail ×4, fill ×4, viết tay ×2 |
-| Sound Design Plan | Bảng Sound Design Plan | ĐẠT | SOUND-PLAN.md 11/11 cảnh |
-| 4 Âm thanh | Nhạc có nhịp liền | ĐẠT | 100% số giây có ≥ 3 nốt (trung vị 7 nốt/s) |
-| 5 Hình ảnh | Khung trống / đen | ĐẠT | 0 khung |
-| 5 Hình ảnh | Khung hình và tốc độ | ĐẠT | 1080×1920, 30 fps |
-| 5 Hình ảnh | Vùng giao diện Shorts | ĐẠT | không chạm |
-| 5 Hình ảnh | Phụ đề che mặt nhân vật | ĐẠT | không có |
-| 3 Nội dung | Người nói có trên hình | ĐẠT | mọi câu sau 3 s |
-| 5 Hình ảnh | Chớp sáng mạnh | ĐẠT | tối đa 2 lần/giây |
-| 5 Hình ảnh | Độ rực màu | ĐẠT | 0.57 |
-| 6 Xem lại | Khung cuối nối khung đầu | ĐẠT | chênh 5.3/255 |
-| 6 Xem lại | Câu hỏi kết cho trẻ | ĐẠT | "What would YOU light up?" ở 20.2 s |
-| 6 Xem lại | Cảnh cuối gợi lại câu móc | ĐẠT | có (chữ móc trở lại) |
-| 6 Xem lại | Vòng lặp của bản B | ĐẠT | có |
-| 7 Giọng | Cao độ từng nhân vật | ĐẠT | loupe 205 Hz, blink 339 Hz, albie 97 Hz |
-| 7 Giọng | Các giọng khác nhau rõ | ĐẠT | gần nhất 8.7 nửa cung |
-| 7 Giọng | Giọng trẻ em: blink | ĐẠT | 339 Hz |
+| 0–1 s gây chú ý | đêm lạnh: Miss Loupe quàng khăn run cầm cập, chìa hai tay hơ đuôi Blink như hơ lửa trại, hơi thở phả khói | chữ NOT / HOT?! ở giữa phía trên (`hookStack`, tâm y 640), mặt Miss Loupe và Blink ở dưới chữ (máy đặt thấp) | nhạc nảy hài từ giây 0, chữ nảy "boing · pop", răng va lập cập |
+| 1–2 s nhân vật phản ứng | băng mọc trên hai tay, Miss Loupe giật nảy, vẩy tay "BRRR!" (chữ ở góc trên phải); Blink khúc khích | câu móc "Could you glow without getting hot?" đọc vào phách (tune half-sing, nảy lên La giáng cao ở "HOT") | băng lách tách, "brrr", khúc khích |
+| 2–3 s bí ẩn chưa giải | chữ móc thu lại, máy về bố cục thường; Blink quay ra máy: "Watch me shine!" | Blink: *Watch me shine!* | chữ thu "vút" |
 
-### Checklist thủ công (`_shared/QUALITY.md`)
+Không phụ đề khi chữ móc trên hình (`cardsOf` hide 0–2,65 s).
 
-- [x] 0–1 s gây chú ý: máy đẩy vào, Miss Loupe run hơ tay, chữ móc nảy có tiếng. 1–2 s nhân vật phản ứng: băng mọc, Miss Loupe giật nảy, vẩy tay "BRRR!". 2–3 s bí ẩn: Blink "Watch this!", đuôi bùng sáng mà tay vẫn đóng băng.
-- [x] Mỗi 3–5 s có chuyện mới (bảng cảnh, mục 4).
-- [x] Có gag và bất ngờ: "BRRR!", Blink chối "I'm not glowing!" trong lúc đuôi bùng chói. Nhân vật đúng tính cách: Blink hay chối (SHORT-007), Miss Loupe tò mò, hay giật mình.
-- [x] Nội dung đúng `FACTS.md` ("almost no heat", không nói "no heat at all"; "tiny bits" cho luciferin, luciferase, oxy); hợp 4–8 tuổi; không có lửa thật, không làm mẫu chạm vật nóng.
-- [x] Có bài học thấy được: các hạt trộn lại thành ánh sáng; nhiệt kế chỉ nhích một chút.
-- [x] Biểu cảm đọc được ở cỡ điện thoại; không che mặt, không lơ lửng (khung tĩnh, storyboard).
-- [x] Nhạc đổi theo cảnh (11 cảnh nhạc, 10 điệu, 8 phong cách, BPM 96–132); màu "Campfire Glow" khác các tập trước.
-- [ ] **Nghe lại cả phim**: mình không nghe trực tiếp được. Nhạc đã kiểm bằng số đo (nhịp liền 100 %, câu đáp, đổi cảnh, Sound Design Plan 8/8), còn cảm nhận khi nghe cần chủ kênh nghe lại.
-- [x] *(SDP)* `SOUND-PLAN.md` đủ 11 cảnh; mở đầu, diễn biến, cao trào, kết khác nhau; mỗi chỗ đổi BPM có cầu nối; không cảnh nào lặp bản nhạc của cảnh khác.
-- [x] Kết có điểm nhấn ("ta-da" sau câu chối) và nối về đầu bằng vòng sáng từ đuôi Blink.
-- [x] Không kêu gọi bình luận hay đăng ký; câu hỏi kết là câu trẻ trả lời to.
-- [x] Tựa móc nảy ở khung đầu có tiếng; Miss Loupe phản ứng trong giây đầu.
-- [x] Chuyển cảnh kính → sổ: "chụp" và match cut qua sticker.
-- [x] Cảnh cuối gợi lại câu móc: chữ móc trở lại, Miss Loupe lại chìa tay hơ, vòng sáng mở về khung đầu.
-- [x] Mỗi nhân vật có lời một giọng riêng; Blink có giọng trẻ em (339 Hz).
-- [x] *(11/2026)* Kính lớn r ≈ 310 px; bí mật xảy ra thành chuyển động (tám cú pop có tiếng, buồng sáng bừng lên); kính không đứng quá 3 s.
-- [x] *(11/2026)* "Six legs? In you go!" có hành động (Albie đếm chân, "đớp" đúng "go!" khi Blink lao vào trang; chuyển động 2,83).
-- [x] *(11/2026)* Người nói có trên hình ở mọi câu; đạo cụ của gag (ánh sáng đuôi Blink) có từ khung 0.
-- [x] *(11/2026)* Phụ đề, chữ và mặt nhân vật ngoài vùng giao diện Shorts; phụ đề không che mặt; chữ hành động có bóng đậm; nền đêm xanh tím tương phản với Blink bạc hà, Miss Loupe đỏ berry.
+## 3. Kịch bản hoàn chỉnh (6 nhịp)
+
+| Nhịp | Thời gian | Chuyện xảy ra | Lời (ai nói) |
+|---|---|---|---|
+| Hook | 0–2,9 s | Miss Loupe run, hơ tay, băng mọc, giật nảy; Blink khúc khích, quay ra máy | Miss Loupe: *Could you glow without getting hot?* · Blink: *Watch me shine!* |
+| Setup | 2,9–5,6 s | Đuôi Blink bùng sáng rực cả trại, tay Miss Loupe vẫn đóng băng; cô giơ kính, kính lớn lao vào đèn đuôi | Miss Loupe: *Let's zoom in!* |
+| Discovery | 5,6–12,65 s | Trong buồng sáng: các tia "pop!" nhanh dần; điệp khúc 1: mix · pop · glow (bừng sáng), nhiệt kế chỉ nhích một nấc; kính lùi ra, Blink nháy mắt | Miss Loupe: *Tiny bits mix together and make light!* · *Mix, pop, glow! Almost no heat!* |
+| Surprise | 12,65–19,9 s | Sticker; Albie đếm chân, Blink lao vào trang đúng "go!"; về trại: khen, Blink ngượng che mặt, chối đúng lúc đuôi bùng chói, Miss Loupe nheo mắt (đạo cụ của gag: ánh sáng đuôi, có từ khung 0) | Albie: *Six legs? In you go!* · Miss Loupe: *You're so bright, Blink!* · Blink: *I'm not glowing!* |
+| Payoff | 19,9–22,9 s | Điệp khúc 2: Miss Loupe lại hơ tay, đuôi Blink nháy đúng "Mix, pop, glow!", tay vẫn lấp lánh băng ở "almost no heat", cô bật cười | Miss Loupe: *Mix, pop, glow! Almost no heat!* |
+| CTA | 22,9–25 s | Miss Loupe quay ra hỏi; chữ móc trở lại; vòng sáng nở từ đuôi Blink mở về khung đầu | Miss Loupe: *What would YOU light up?* |
+
+Khai báo đúng các mốc này trong `BEATS` của `timeline.js`. **Thông điệp:** ánh sáng của đom đóm không đến từ lửa mà từ những thứ tí hon trộn vào nhau, nên gần như không nóng (thấy được bằng mắt: tay vẫn lạnh, nhiệt kế chỉ nhích một nấc). Không làm mẫu việc chạm vào đèn nóng.
+
+## 4. Storyboard chi tiết theo timeline
+
+Khớp với `SHOTS` trong `timeline.js` (19 cú); mỗi 2–4 s một thay đổi có mục đích.
+
+| # | Thời gian | Khung hình | Máy quay | Chuyện xảy ra | Vì sao |
+|---|---|---|---|---|---|
+| 1 | 0,0 | trung, vòng sỏi | máy thấp (cy 915), z 1,8 | Miss Loupe hơ tay, chữ móc nảy | hành động ở khung 0 |
+| 2 | 1,2 | trung | rung, đẩy z 1,93 | băng mọc, giật nảy "BRRR!" | phản ứng bằng hành động |
+| 3 | 3,06 | trung | máy về bố cục thường (cy 1070), đẩy z 2,06 | đuôi bùng sáng rực | "Watch me shine!": sáng mà không ấm? |
+| 4 | 4,97 | kính lớn bật lên | — | "Let's zoom in!" | vào bí mật |
+| 5 | 5,47 | trong kính | phóng 1,5 → 6 vào đèn đuôi, xuyên vào buồng sáng | buồng sáng mở ra | bí mật ở trong đèn |
+| 6 | 7,07 | buồng sáng | đẩy sát ×1,16 | các tia "pop!" nhanh dần, chữ POP! | bí mật 1 thành chuyển động |
+| 7 | 9,88 | buồng sáng | lùi ra, rung nhẹ | "glow": bừng sáng, chữ GLOW! | điệp khúc 1 |
+| 8 | 10,16 | buồng sáng | lia 80 px sang nhiệt kế | nhiệt kế trượt vào, nhích một nấc ở "heat" | bí mật 2 |
+| 9 | 11,71 | kính | lùi ra khỏi đèn đuôi | Blink nháy mắt | nhịp "ồ" |
+| 10 | 12,75 | chụp → sticker → sổ | match cut | sticker "Mix and make light!" | chuyển cảnh có chuyển động nối |
+| 11 | 14,15 | sổ | — | Blink bay vào, Albie đếm chân | câu cửa miệng có hành động |
+| 12 | 15,07 | sổ | đẩy nhẹ | Blink lao vào trang đúng "go!" | "In you go!" |
+| 13 | 16,15 | lật trang | máy trôi | về trại | mở gag |
+| 14 | 17,55 | trung | đẩy vào Blink | Blink ngượng che mặt | gag |
+| 15 | 18,81 | trung | rung, BRIGHT! | đuôi bùng chói cả trại | bất ngờ: chối mà lại sáng |
+| 16 | 19,98 | trung | lùi ra z 1,78 | Miss Loupe hơ tay, đuôi nháy theo điệp khúc | điệp khúc 2 |
+| 17 | 21,61 | trung | đẩy vào đôi tay z 2,1 | băng lấp lánh, cô bật cười | nhắc lại bí mật bằng hình |
+| 18 | 22,88 | trung | lia trái, đẩy vào Miss Loupe | câu hỏi kết | trẻ trả lời to |
+| 19 | 24,45 | trung → khung đầu | về đúng khung đầu | vòng sáng mở về khung đầu | vòng lặp liền |
+
+**Không làm** (lỗi đã gặp ở SHORT-010…015): cận cảnh đứng một khung lâu; một bố cục kính dài không đổi (ở đây buồng sáng có đẩy sát, lùi ra, lia sang nhiệt kế); đoạn giải thích chỉ có lời.
+
+## 5. Chuyển động và góc quay
+
+- **Máy:** móc đặt thấp để chữ ở trời và mặt dưới chữ, rung ở cú giật nảy, về bố cục thường khi chữ rời đi; gag đẩy vào Blink khi ngượng, rung ở cú bùng chói; điệp khúc 2 lùi ra rồi đẩy vào đôi tay; câu hỏi lia trái vào Miss Loupe; cuối phim về đúng khung đầu.
+- **Kính:** r ≈ 310 px; ghi `mag` / `pan` (`loupe(…, { mag, pan })`): độ phóng vào đèn đuôi, đẩy sát trong buồng sáng, lùi ra ở "glow", lia sang nhiệt kế.
+- **Nhân vật:** nhân vật v2, mặt luôn vui (`LOOK.cheer`); Miss Loupe đổi biểu cảm theo màu của câu (`tune.mode`: điệp khúc phấn khích, câu móc vui, giải thích giảng giải); Blink khúc khích, ngượng che mặt bằng hai chân trước, "confident" khi chối, cười khi tay Miss Loupe lại lấp lánh băng.
+- **Chuyển cảnh:** kính "chụp" → match cut qua sticker → sổ; lật trang về trại; vòng sáng nở từ đuôi mở về khung đầu. Mỗi chuyển cảnh một tiếng riêng.
+
+## 6. Text và phụ đề
+
+- **Chữ trên hình:** NOT / HOT?! (chữ móc, tâm y 640, trở lại ở cuối), BRRR! (góc trên phải, khi giật nảy), POP! (trái, trong lúc các tia sáng), GLOW! (phải, khi bừng sáng), BRIGHT! (giữa trên, khi bùng chói). Mỗi chữ giữ ≥ 2 s (readcheck).
+- **Phụ đề:** ≤ 7 từ mỗi tấm (`cardsOf`), mỗi tấm một câu, chữ hiện theo lúc nói; từ nhấn (`em`) bằng màu và cỡ; từ khoá của bí mật (`SECRET.kw`): mix, light, glow, heat.
+- **Vùng an toàn:** phụ đề ở `SAFE.subY`, tâm x 500; mặt nhân vật trên 1250 px khi có phụ đề.
+
+## 7. Voiceover (lời đọc theo phách)
+
+Giữ giọng của từng nhân vật ([`voices.js`](../../_shared/voices.js)). **Không nhân vật nào hát.** **Miss Loupe như SHORT-015:** `af_heart`, lời dẫn .765, câu cửa miệng .9, không uốn ngữ điệu.
+
+| Câu | Ai | Lời | Màu | Phách (`tune.at`, `notes`) | Điệp khúc | Nhấn | Ghi chú |
+|---|---|---|---|---|---|---|---|
+| L01 | Miss Loupe | Could you glow without getting hot? | half-sing | .25 · `5 5 6 5 3 5 6 1'` | | glow, hot | câu móc, nảy lên ở "HOT" |
+| L02 | Blink | Watch me shine! | nói | | | shine | sửa lời (tấm 2 từ; "glow" bị nghe "go") |
+| L03 | Miss Loupe | Let's zoom in! | half-sing (`CATCH_TUNE.zoom`) | P_ZOOM + 1 phách | | zoom | câu cửa miệng .9 |
+| L04 | Miss Loupe | Tiny bits mix together and make light! | sing-talk | 5,77 · `5 5 6 5 3 2 3 6 5 3` | | mix, light | giải thích |
+| L05 | Miss Loupe | Mix, pop, glow! Almost no heat! | sing | 9,0 · `1:1 3:1 5:1 6 5 5 1` | glow ×1 | mix, pop, glow, heat | sửa lời (điệp khúc) |
+| L06 | Albie | Six legs? In you go! | nói | | | legs | câu cửa miệng |
+| L07 | Miss Loupe | You're so bright, Blink! | nói | | | bright | lời khen của gag |
+| L08 | Blink | I'm not glowing! | nói | | | not | tật chối; tốc độ .8 (4,8 → dưới 4,0 âm tiết/s) |
+| L10 | Miss Loupe | Mix, pop, glow! Almost no heat! | sing | 20,0 | glow ×2 | mix, pop, glow, heat | điệp khúc 2 |
+| L09 | Miss Loupe | What would YOU light up? | half-sing | 23,0 · `5 5 6 5 1'` | | you, light | CTA, .684 thay .9 (1,56 s) |
+
+Tốc độ: câu nói ≤ 3,5 âm tiết/s; câu hỏi kết ≤ 2 s. 69 % số từ đọc vào phách.
+
+## 8. SFX và nhạc nền
+
+- **Móc:** răng va lập cập, hơi thở, băng mọc lách tách, giật nảy, "brrr", khúc khích, chữ móc thu "vút", bùng sáng (lấp lánh + ting). Dưới câu móc các tiếng này nhỏ lại (lời rõ ≥ 12 dB).
+- **Kính:** "vút" giơ kính, kính bật, lao vào (xoáy), bong bóng; mỗi tia sáng một "pop + ting" đi lên (chuỗi `run: 'pops'`); bừng sáng (lấp lánh, ding), chữ GLOW!; nhiệt kế trượt vào (swipe), run lập cập, "tích"; lùi ra, nháy mắt.
+- **Sổ:** chụp, lao xuyên kính, giấy, dán, ding; Blink bay vào (zip), Albie đếm (chuỗi), nhảy, "đớp", sticker tí hon, lật trang.
+- **Gag và kết:** ngượng (lấp lánh), bùng chói "FWOOM", nheo mắt "hả?", dịu lại; xoa tay hơ, đuôi nháy theo điệp khúc (chuỗi `run: 'flash2'`), băng lấp lánh, máy đẩy vào, chữ móc trở lại, vòng sáng.
+- **Nhạc từng cảnh:** bảng mục A và `SOUND-PLAN.md`.
+
+## 9. CTA
+
+*"What would YOU light up?"* (1,30 s, trong 4 s cuối): câu hỏi cho trẻ trả lời to, có từ khoá "light" của bí mật; hợp Made for Kids, không comment / subscribe / like / share.
+
+## 10. Checklist trước khi xuất bản
+
+- [x] `sh films/short-008/build.sh` chạy trọn; `qa.py` không còn CHƯA ĐẠT; mọi CẢNH BÁO đã sửa hoặc ghi lý do (báo cáo cuối file)
+- [x] Checklist thủ công cuối [`QUALITY.md`](../../_shared/QUALITY.md) và §8.5 (phần đo được; phần nghe để chủ kênh duyệt)
+- [ ] Final Audio Checklist (mục F): chủ kênh nghe và điền
+- [x] Dữ kiện đúng `FACTS.md`; "almost no heat" giữ đúng "minimal heat" của nguồn, kể cả trong điệp khúc
+
+## A. Music Direction
+
+- **Phong cách tổng thể:** Playful Kids Pop + Funny Educational Song + Bouncy & Catchy; "tiệc disco que phát sáng" trong một đêm lạnh.
+- **Giọng:** La giáng trưởng · **BPM** theo phần: móc 120, "Let's zoom in!" 128, buồng sáng 112, điệp khúc 1 120, sổ / gag 116 (cảnh nhạc 112–132), điệp khúc 2 + câu hỏi 120 · **Điệu riêng của tập** (`SIGNATURE`): `disco`.
+- **Nhạc cụ chính:** bassoon, marimba, celesta, trumpet (giai điệu điệp khúc), xylophone, sáo, trombone, glockenspiel; dàn dây spiccato, đàn hạc, ukulele, pizzicato; bộ gõ disco, phách gỗ, tom, chổi, vỗ tay.
+- **Cảm xúc:** mở đầu buồn cười, tò mò (nảy hài, "run cầm cập") · diễn biến kỳ diệu, khám phá (phiêu lưu trong đèn) · cao trào vỡ lẽ (điệp khúc 1, disco đầy đủ) và cao trào hài (bùng chói, phi nước kiệu 132) · kết vui, đọc theo (điệp khúc 2), mời gọi (câu hỏi).
+- **Bài hát của tập** (`SONG`): "Campfire Glow", 6 phần (móc A 120 `Ab Db` · B 128 `Db Ab` · C 112 `Ab Fm Db Eb` · D 120 `Ab Eb Db Eb` · E 116 `Db Ab` · F 120 `Eb Ab Eb Db`). **Motif** = giai điệu điệp khúc `1:1 3:1 5:1 6:.5 5:.5 5:.5 1:1.5` (La giáng – Đô – Mi giáng leo lên mỗi phách một bậc như ánh sáng bừng, rồi hạ về). **Điệp khúc** "Mix, pop, glow! Almost no heat!" ×2 (9,0 s và 20,0 s), trumpet chơi giai điệu dưới câu, vỗ tay phách 2 và 4.
+
+| Cảnh | Thời gian | Phong cách | Điệu · BPM | Nhạc cụ hát chính | Năng lượng |
+|---|---|---|---|---|---|
+| móc · run cầm cập | 0–3,6 | Funny Comedy | hop · 120 (song) | bassoon (marimba gõ nhanh) | 2 |
+| "Let's zoom in!" | 3,6–5,5 | Bouncy Rhythm | disco · 128 (song) | marimba | 3 |
+| buồng sáng | 5,5–8,8 | Magical Adventure | quest · 112 (song) | celesta | 2 |
+| điệp khúc 1 | 8,8–12,65 | Happy Kids | disco · 120 (song) | trumpet | 3 |
+| chụp → sổ | 12,65–13,55 | (viết tay) | jingle | marimba, đàn hạc | 2 |
+| sổ | 13,55–16,15 | Happy Kids | bounce · 116 | xylophone | 2 |
+| về trại · khen | 16,15–18,7 | Cute & Sweet | sunny · 112 | sáo | 2 |
+| bùng chói | 18,7–19,85 | Epic Cartoon | gallop · 132 | trombone | 3 |
+| điệp khúc 2 | 19,85–22,75 | Happy Kids | disco · 120 (song, reprise) | trumpet | 3 |
+| câu hỏi | 22,75–25 | Playful Cartoon | skip · 120 (song) | glockenspiel | 2 |
+
+## B. Music Timeline *(sinh tự động: `SOUND-PLAN.md`)*
+
+Xem [`SOUND-PLAN.md`](SOUND-PLAN.md) (Music Timeline có cột Vocal Style).
+
+## C. Sing-along Dialogue
+
+Bản phác ở mục 7; bản cuối *(sinh tự động)* trong `SOUND-PLAN.md`. Nhịp và cách nhấn: "MIX, | POP, | GLOW! | al-MOST no HEAT!", mỗi chữ của nửa đầu một phách (đúng nhịp đọc của bản nói: 0 · 0,5 · 1,0 s), trẻ giơ ba ngón tay theo ba chữ; nửa sau hạ về La giáng ở "heat".
+
+## D. AI Music Generation Prompts *(sinh tự động: `SOUND-PLAN.md`)*
+
+Xem `SOUND-PLAN.md` (chỉ để tham khảo; nhạc trong phim tổng hợp bằng code, không có giọng hát).
+
+## E. Sound Effects Timeline *(sinh tự động: `SOUND-PLAN.md`)*
+
+Bảng đầy đủ từ `events.json` trong `SOUND-PLAN.md`; phác ở mục 8.
+
+## F. Final Audio Checklist
+
+- [ ] Nhạc có sinh động không? · [ ] Có thay đổi theo cảnh không? · [ ] Lời thoại có giai điệu không?
+- [ ] Có đoạn nhạc dễ nhớ không? · [ ] Lời có rõ, vào phách không? · [ ] Nhạc nền có lấn át giọng không?
+- [ ] SFX có khớp hành động không? · [ ] Âm nhạc có tạo cảm xúc và giữ chân người xem không?
+
+(Chủ kênh nghe và đánh dấu; số đo liên quan ở báo cáo cuối file.)
+
+## G. Vocal & Musical QC
+
+- **Trước khi dựng:** từ khó: "luciferin / luciferase" không nói trong phim (lời dùng "tiny bits", FACTS.md §1); "Mix, pop, glow!" ba từ một âm tiết liền nhau (dễ dính); "heat", "light", "legs" có phụ âm cuối; Blink +8 nửa cung: "glow" dễ bị nghe "go" (đã đổi câu "Watch me shine!"; "glowing" của gag vẫn đúng với giọng `bf_lily`); câu hỏi kết "YOU" viết hoa trên phụ đề → `say` chữ thường.
+- **Sau khi dựng:** [`VOCAL-QC.md`](VOCAL-QC.md); kết quả ở báo cáo cuối file.
+
+## H. Thiết kế âm thanh theo cảnh, 4 lớp
+
+| Cảnh | Năng lượng | Voice (câu · `emo`) | Music | SFX | Ambient |
+|---|---|---|---|---|---|
+| hook 0–3,6 | high | L01 curious, L02 playful | nảy hài 120 (bassoon, marimba) | răng va, băng, giật nảy, brrr, khúc khích, bùng sáng | trại đêm (gió trầm, dế xa) |
+| zoom 3,6–5,5 | normal | L03 excited | disco 128 (marimba) | giơ kính, kính bật, lao vào | trại đêm |
+| lamp 5,5–8,8 | calm | L04 surprised | phiêu lưu 112 (celesta, đàn hạc) | bong bóng, các tia pop | trại đêm |
+| chorus1 8,8–12,75 | peak | L05 excited (điệp khúc) | disco đầy (trumpet chơi điệp khúc) | pop, bừng sáng, GLOW!, nhiệt kế, tích, lùi ra, nháy mắt, chụp | trại đêm |
+| album 12,75–16,6 | normal | L06 proud | pop nảy 116 (xylophone) | dán, ding, zip, đếm, nhảy, đớp, lật trang | phòng giấy |
+| praise 16,6–18,7 | calm | L07 happy | nắng ấm 112 (sáo, đàn hạc) | ngượng | trại đêm |
+| blaze 18,7–19,85 | peak | L08 playful | phi nước kiệu 132 (trombone), "ta-da" | FWOOM, hả?, dịu lại | trại đêm |
+| chorus2 19,85–22,75 | high | L10 happy (điệp khúc) | disco reprise (trumpet) | xoa tay, đuôi nháy ×3, băng lấp lánh | trại đêm |
+| cta 22,75–25 | normal | L09 happy | shuffle 120 (glockenspiel) | đẩy máy, chữ móc, vòng sáng | trại đêm |
+
+"Sợ hãi" không có trong tập; cái lạnh làm thành buồn cười (run cầm cập, "BRRR!"), cú bùng chói là giật mình vui (Miss Loupe nheo mắt nhưng vẫn cười).
+
+## Ghi chú sản xuất · Báo cáo giao
+
+**Kết quả (26/11/2026):** [short-008.mp4](short-008.mp4) (1080×1920, 30 fps, 25,0 s, −13,8 LUFS, đỉnh −3,0 dBTP), phụ đề [short-008.srt](short-008.srt), ảnh bìa [poster-shorts-9x16.jpg](poster-shorts-9x16.jpg) và [thumbnail-16x9.jpg](thumbnail-16x9.jpg), [storyboard.jpg](storyboard.jpg), [modelsheet.jpg](modelsheet.jpg) (vẽ lại bằng mã mới, nhân vật v2; `build.sh` nay vẽ cả hai), [SOUND-PLAN.md](SOUND-PLAN.md), [VOCAL-QC.md](VOCAL-QC.md). Dựng lại bằng `sh films/short-008/build.sh`.
+
+**Ghi chú sản xuất (lượt 11/2026b):**
+- `voice_regen.py --adopt` một lần trên bộ giọng cũ: L01, L03, L04, L07 (Miss Loupe, đã ở .765 / .9 như SHORT-015) giữ file cũ; L06 giữ bản nói cũ và được `emote.py` uốn ngữ điệu (proud); tạo mới L02 ("Watch me shine!"), L05 / L10 (điệp khúc, 2,73 s), L08 (tốc độ .8), L09 (câu hỏi kết, .684, 1,56 s). Cả hai Whisper nghe đúng mọi câu.
+- Thử trước khi chốt lời: "Watch me glow!" (Blink +8 nửa cung) bị base.en nghe "Watch me go"; "Watch my tail glow!" → "…tail gun", "Watch this glow!" → "…globe"; "Watch me shine!" và "Hey, watch this!" qua cả hai. Điệp khúc có chấm than giữa câu dài 2,99 s; `say` chỉ dấu phẩy 2,73 s. L08 ở .8 vẫn qua cả hai Whisper (bản .85 có dấu ba chấm bị base.en nghe "I know it's living").
+- Mốc từ của Whisper ở điệp khúc lệch ("pop" 0,80–0,85 s, "glow" 0,88 s) → đo lại trên file giọng bằng năng lượng và độ hữu thanh (Mix 0,02 · pop 0,52 · glow 1,00 · almost 1,58 · no 1,97 · heat 2,18 s, `CHW` trong `timeline.js`); giai điệu điệp khúc viết lại theo đúng nhịp đọc (mỗi chữ của "Mix, pop, glow" một phách).
+- Bỏ các cảnh dưới chuẩn "luôn vui tươi" của bản cũ: móc rón rén ở Fa thứ, dừng nhịp "Watch this!", nhiệt kế rón rén 100 BPM, nhịp "ồ" 96 BPM, khen đung đưa 104 BPM. Mọi cảnh ở giọng trưởng, ≥ 108 BPM.
+- Hình: chữ móc tâm y 640 (nhích lên so với 'mid' để không đè vòng kính), máy đặt thấp trong 3 s đầu (mặt Miss Loupe y ≈ 1300, Blink ≈ 1200), "BRRR!" dời lên góc trên phải; kính ghi `mag` / `pan` (đẩy sát khi các tia sáng nhanh dần, lùi ra ở "glow", lia sang nhiệt kế); điệp khúc 2 mới (hơ tay, đuôi nháy ba nhịp, băng lấp lánh); cuối phim máy về đúng khung đầu (`hookCam(0)`).
+- Lần dựng 1: 87 đạt · 6 cảnh báo. Đã sửa:
+  - nhạc đệm dưới lời 8,2 dB: 73 % năng lượng nhạc của mọi khoảng trống nằm ở 11,6–13,75 s (cao trào điệp khúc 1 kéo qua cú chụp, marimba, đàn hạc) → cảnh âm thanh "nháy mắt" năng lượng thường, hạ nhạc ở khoảng trống đó, nâng nhạc dưới câu giải thích trong cảnh êm (1,5) → 5,7 dB;
+  - chủ đề của tập 0 lần → chủ đề đi nhịp móc kép, vào khoảng trống 1 s sau điệp khúc 1;
+  - "pop nảy + xylophone" đã quen ở 3 tập → cảnh sổ đổi sang piano đồ chơi;
+  - L08 4,8 âm tiết/s, từ nhấn "glowing" chỉ +0,1 nửa cung (cuối câu cao độ đi xuống) → nhấn "not", tốc độ .85 rồi .8; L09 4,2 âm tiết/s → tốc độ .684;
+  - điểm chuyển động 8,43 s không có tiếng (tấm phụ đề của câu giải thích rời đi) → bong bóng xanh lùa vào đúng lúc đó; biểu cảm giảng giải giữ tới khi điệp khúc vào.
+- Lần dựng 3: 91 đạt · 2 cảnh báo: nhạc lùi dưới câu theo phách 5,1 dB (sau khi nâng nhạc dưới lời). Bước "lấp lỗ im" của nhạc bù lại khoảng một nửa mức hạ của `LEVEL`, nên chỉnh thẳng độ sâu duck dưới câu theo phách (.46 → .61, gần bằng câu nói vì phim nói gần liền); ba số đo đạt cùng lúc: duck 8,8 / 6,7 dB, nhạc đệm dưới lời 5,7 dB, lời rõ thấp nhất 12,4 dB. Tiếng "run cầm cập" dưới câu móc nhỏ lại (`FXG`).
+- Lần dựng 4 (chạy `build.sh` trọn từ đầu): 93 đạt · 0 cảnh báo · 0 chưa đạt. Sau đó chỉ vẽ lại `modelsheet.jpg` / `storyboard.jpg` ở đúng cỡ cũ (1920×1440 / 1920×1620, đã sửa trong `build.sh`).
+- Khung tĩnh / vùng che: `safezone.mjs` không còn đoạn nào trong vùng che; khung cuối khớp khung đầu (chênh 2,0/255).
+
+### Bảng `qa.py` (`out/qa.json`, lần chạy `build.sh` cuối)
+
+**93 đạt · 0 cảnh báo · 0 chưa đạt.**
+
+| Nhóm | Số mục | Kết quả | Số đo chính |
+|---|---|---|---|
+| 1 Hook | 7 | đạt hết | lời đầu 0,13 s; chuyển động giây đầu 4,54, 1–2,5 s 8,40; 11 cue trong 0–3 s |
+| 2 Giữ chân | 7 | đạt hết | tốc độ lời 1,92 từ/s; câu cửa miệng có hành động 4,46 |
+| 3 Nội dung | 1 | đạt | người nói có trên hình mọi câu sau 3 s |
+| 4 Âm thanh | 17 | đạt hết | −13,8 LUFS, −3,0 dBTP; lời rõ thấp nhất 12,4 dB; nhạc đệm dưới lời 5,7 dB, 3,1 nốt / giây lời; đổi cảnh nghe ra 9/9; chủ đề của tập 1 lần |
+| Sound Design Plan | 12 | đạt hết | 7 phong cách, 8 nhạc cụ hát chính, 10 họ; BPM 112–132; disco 35 %; không trùng 15 Short khác |
+| 5 Hình ảnh | 7 | đạt hết | không chạm vùng giao diện; mặt vui mọi khung; độ rực 0,60; chớp sáng tối đa 2 lần/giây |
+| 6 Xem lại | 4 | đạt hết | khung cuối nối khung đầu 2,0/255; chữ móc trở lại |
+| 7 Giọng | 3 | đạt hết | Miss Loupe 198 Hz, Blink 327 Hz, Albie 101 Hz; gần nhất 8,6 nửa cung |
+| 8a–8d Chuẩn mới | 18 | đạt hết | 25,0 s; 6 nhịp; 19 cú, nhịp đổi hình dài nhất 1,6 s, 18/19 cú đo thấy; chữ móc y 393–890; 69 % số từ vào phách; điệp khúc ×2 (8,9 và 19,9 s); motif 2 lần; Miss Loupe 200 Hz (−0,2 nửa cung so với SHORT-015), dải ngữ điệu 8,5; duck 8,8 / 6,7 dB; 44 loại tiếng, 3 chuỗi |
+| 9 Vocal QC | 12 | đạt hết | 0 LỖI · 0 CẦN NGHE |
+| 10 Âm thanh theo cảnh | 5 | đạt hết | LRA 4,9 LU; cao trào – cảnh êm +4,1 LU; nền 100 % số giây; 100 % điểm chuyển động mạnh có tiếng |
+
+Không còn mục CẢNH BÁO nào để ghi lý do.
+
+### VOCAL-QC.md (mục A và G)
+
+- **A. Bảng phân tích lỗi:** không phát hiện lỗi đo được (0 LỖI, 0 CẦN NGHE trên 10 câu).
+- **G. Final Quality Checklist:** 12/12 tiêu chí đo được ĐẠT (phát âm, không sai từ, không nuốt âm, không lặp từ, giai điệu, không méo, tốc độ, nhịp, cảm xúc / nhấn nhá, nhất quán giọng, không bị nhạc che, phụ đề khớp). Phần chỉ nghe / xem được: **chủ kênh cần nghe** (người dựng không nghe được bằng tai; mọi kết luận ở trên là số đo).
+
+### Thiết kế âm thanh theo cảnh (4 lớp) · LRA
+
+Bảng đầy đủ trong [`SOUND-PLAN.md`](SOUND-PLAN.md) mục "Thiết kế âm thanh theo cảnh (4 lớp)" (khớp mục H ở trên; thêm cảnh âm thanh "wink" năng lượng thường từ hết điệp khúc 1 tới cú chụp). LRA 4,9 LU (4–9); cao trào (−12,0 LUFS ngắn hạn) to hơn cảnh êm (−16,1) +4,1 LU.
+
+### Checklist thủ công (`_shared/QUALITY.md` cuối file, §8.5, §9.5, §10)
+
+Phần đo được đã kiểm (khung tĩnh 0 / 1,5 / 2,7 / 3,4 / 5–12,4 / 13–25 s, vùng che, vòng lặp, storyboard). Phần nghe / xem bằng tai mắt để chủ kênh duyệt:
+- [x] 0–1 s gây chú ý (hơ tay, run, chữ móc) · 1–2 s băng mọc, giật nảy "BRRR!" · 2–3 s "Watch me shine!"
+- [x] Mỗi 3–5 s có chuyện mới (bảng mục 4); có gag (khen → ngượng → chối, đuôi bùng chói) và bất ngờ (buồng sáng bừng lên)
+- [x] Nội dung đúng `FACTS.md` ("tiny bits", "almost no heat"); phù hợp 4–8 tuổi; thông điệp thấy được (tay vẫn lạnh, nhiệt kế chỉ nhích một nấc)
+- [x] Mặt nhân vật vui ở mọi khung (`qa.py`); nhạc giọng trưởng, không cảnh hồi hộp
+- [x] Chuyển cảnh kính → sổ có chuyển động nối; cảnh cuối gợi lại câu móc; vòng lặp liền
+- [x] Không kêu gọi bình luận / đăng ký; câu hỏi kết cho trẻ trả lời to
+- [ ] Nghe lại cả phim: nhạc sinh động, đổi theo cảnh; lời vào phách; điệp khúc dễ nhớ; lời rõ (chủ kênh nghe)
+- [ ] Giọng từng nhân vật như các tập trước (Miss Loupe như SHORT-015, số đo đạt); Blink và Albie nay có uốn ngữ điệu theo cảm xúc, Blink ở L08 chậm hơn (.8) (chủ kênh nghe)
+- [ ] Xem ở cỡ điện thoại: chữ móc to, giữa phía trên; mỗi 2–4 s có thay đổi có mục đích (chủ kênh xem)
+- [ ] Bản đã lên lịch dùng nhân vật v1; bản này là v2 (chủ kênh quyết định)

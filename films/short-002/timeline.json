@@ -1,96 +1,471 @@
 {
  "bpm": 120,
- "dur": 22,
+ "dur": 25,
  "secs": [
   {
    "id": "picnic",
    "t0": 0,
-   "t1": 13.8
+   "t1": 2.45
+  },
+  {
+   "id": "lens",
+   "t0": 2.45,
+   "t1": 10.757
+  },
+  {
+   "id": "wow",
+   "t0": 10.757,
+   "t1": 13.5
   },
   {
    "id": "album",
-   "t0": 13.8,
-   "t1": 22
+   "t0": 13.5,
+   "t1": 16.75
+  },
+  {
+   "id": "gag",
+   "t0": 16.75,
+   "t1": 25
   }
  ],
  "lines": [
   {
    "id": "L01",
+   "emo": "curious",
    "who": "loupe",
-   "t": 0.1,
+   "text": "What if your socks could taste your snack?",
+   "em": [
+    "socks",
+    "taste"
+   ],
+   "t": 0.13,
    "dur": 2.511,
-   "card": 1,
-   "text": "What if your socks could taste your snack?"
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 50,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 50,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 52,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.87,
+      "d": 0.25,
+      "m": 50,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.12,
+      "d": 0.25,
+      "m": 47,
+      "syl": 4,
+      "w": 4
+     },
+     {
+      "t": 1.37,
+      "d": 0.25,
+      "m": 50,
+      "syl": 5,
+      "w": 5
+     },
+     {
+      "t": 1.62,
+      "d": 0.25,
+      "m": 52,
+      "syl": 6,
+      "w": 6
+     },
+     {
+      "t": 1.87,
+      "d": 0.75,
+      "m": 54,
+      "syl": 7,
+      "w": 7
+     }
+    ]
+   }
   },
   {
    "id": "L02",
+   "emo": "excited",
    "who": "loupe",
-   "t": 2.75,
-   "dur": 0.999,
-   "card": 1,
    "text": "Let's zoom in!",
-   "catch": true
+   "em": [
+    "zoom"
+   ],
+   "catch": true,
+   "t": 2.864,
+   "dur": 0.999,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2344,
+      "m": 48,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3544,
+      "d": 0.2344,
+      "m": 50,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.5888,
+      "d": 0.4688,
+      "m": 52,
+      "syl": 2,
+      "w": 2
+     }
+    ]
+   }
   },
   {
    "id": "L03",
+   "emo": "curious",
    "who": "loupe",
-   "t": 4.4,
+   "text": "Its feet have tiny taste spots.",
+   "em": [
+    "feet",
+    "taste"
+   ],
+   "t": 4.458,
    "dur": 2.503,
-   "card": 2,
-   "text": "Its feet have tiny taste spots."
-  },
-  {
-   "id": "L04",
-   "who": "loupe",
-   "t": 7,
-   "dur": 1.083,
-   "card": 2,
-   "text": "It's sweet!"
+   "tune": {
+    "mode": "sing-talk",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.2778,
+      "m": 50,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.3978,
+      "d": 0.2778,
+      "m": 50,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.6756,
+      "d": 0.2778,
+      "m": 47,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.9533,
+      "d": 0.2778,
+      "m": 50,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.2311,
+      "d": 0.2778,
+      "m": 52,
+      "syl": 4,
+      "w": 3
+     },
+     {
+      "t": 1.5089,
+      "d": 0.2778,
+      "m": 50,
+      "syl": 5,
+      "w": 4
+     },
+     {
+      "t": 1.7867,
+      "d": 0.8333,
+      "m": 47,
+      "syl": 6,
+      "w": 5
+     }
+    ]
+   }
   },
   {
    "id": "L05",
+   "emo": "excited",
    "who": "loupe",
-   "t": 8.75,
-   "dur": 2.306,
-   "card": 3,
-   "text": "So out comes its curly straw!"
+   "text": "Sweet on the feet? Out comes the straw!",
+   "em": [
+    "sweet",
+    "feet",
+    "straw"
+   ],
+   "say": "Sweet, on the feet? Out comes the straw!",
+   "was": "\"It's sweet!\" · \"So out comes its curly straw!\"",
+   "why": "gộp hai câu thành điệp khúc 8 từ (nguyên nhân → kết quả như thí nghiệm của Minnich), nhắc lại ở cuối phim để trẻ đọc theo; TTS đọc \"Sweet,\" (có phẩy) vì không phẩy thì base.en nghe \"It’s sweet on the feet\"",
+   "t": 7.63,
+   "dur": 3.077,
+   "tune": {
+    "mode": "sing",
+    "pre": 0.12,
+    "chorus": "sweet",
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 50,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 50,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 52,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.87,
+      "d": 0.5,
+      "m": 50,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.62,
+      "d": 0.25,
+      "m": 52,
+      "syl": 4,
+      "w": 4
+     },
+     {
+      "t": 1.87,
+      "d": 0.25,
+      "m": 50,
+      "syl": 5,
+      "w": 5
+     },
+     {
+      "t": 2.12,
+      "d": 0.25,
+      "m": 47,
+      "syl": 6,
+      "w": 6
+     },
+     {
+      "t": 2.37,
+      "d": 0.5,
+      "m": 43,
+      "syl": 7,
+      "w": 7
+     }
+    ]
+   }
   },
   {
    "id": "L06",
+   "emo": "surprised",
    "who": "loupe",
    "t": 11.75,
    "dur": 0.574,
-   "card": 4,
    "text": "Wow!",
    "pace": 1
   },
   {
    "id": "L07",
+   "emo": "proud",
    "who": "albie",
    "t": 14.6,
    "dur": 2.297,
-   "card": 5,
    "text": "Six legs? In you go!",
+   "em": [
+    "legs"
+   ],
    "catch": true
   },
   {
    "id": "L08",
+   "emo": "startled",
+   "emo_k": 0.9,
    "who": "albie",
-   "t": 17.85,
+   "t": 17.62,
    "dur": 1.718,
-   "card": 6,
    "text": "Not my pages!",
    "say": "NOT my pages!",
-   "pace": 1
+   "pace": 1,
+   "em": [
+    "pages"
+   ]
+  },
+  {
+   "id": "L10",
+   "emo": "happy",
+   "who": "loupe",
+   "text": "Sweet on the feet? Out comes the straw!",
+   "em": [
+    "sweet",
+    "feet",
+    "straw"
+   ],
+   "say": "Sweet, on the feet? Out comes the straw!",
+   "t": 19.63,
+   "dur": 3.077,
+   "tune": {
+    "mode": "sing",
+    "pre": 0.12,
+    "chorus": "sweet",
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 50,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 50,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 52,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.87,
+      "d": 0.5,
+      "m": 50,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.62,
+      "d": 0.25,
+      "m": 52,
+      "syl": 4,
+      "w": 4
+     },
+     {
+      "t": 1.87,
+      "d": 0.25,
+      "m": 50,
+      "syl": 5,
+      "w": 5
+     },
+     {
+      "t": 2.12,
+      "d": 0.25,
+      "m": 47,
+      "syl": 6,
+      "w": 6
+     },
+     {
+      "t": 2.37,
+      "d": 0.5,
+      "m": 43,
+      "syl": 7,
+      "w": 7
+     }
+    ]
+   }
   },
   {
    "id": "L09",
+   "emo": "happy",
    "who": "loupe",
-   "t": 20.45,
-   "dur": 1.314,
-   "card": 7,
    "text": "What would YOUR feet taste?",
-   "pace": 1
+   "em": [
+    "your",
+    "feet",
+    "taste"
+   ],
+   "cta": true,
+   "was": "What would YOUR feet taste? (tốc độ .9)",
+   "why": "đọc ở tốc độ lời dẫn .765 thay .9: ở .9 là 4,2 âm tiết/s, nhanh với trẻ 4–8 tuổi; vẫn ≤ 2 s",
+   "t": 23.38,
+   "dur": 1.629,
+   "tune": {
+    "mode": "half-sing",
+    "pre": 0.12,
+    "chorus": null,
+    "measured": true,
+    "notes": [
+     {
+      "t": 0.12,
+      "d": 0.25,
+      "m": 47,
+      "syl": 0,
+      "w": 0
+     },
+     {
+      "t": 0.37,
+      "d": 0.25,
+      "m": 50,
+      "syl": 1,
+      "w": 1
+     },
+     {
+      "t": 0.62,
+      "d": 0.25,
+      "m": 50,
+      "syl": 2,
+      "w": 2
+     },
+     {
+      "t": 0.87,
+      "d": 0.25,
+      "m": 52,
+      "syl": 3,
+      "w": 3
+     },
+     {
+      "t": 1.12,
+      "d": 0.5,
+      "m": 54,
+      "syl": 4,
+      "w": 4
+     }
+    ]
+   }
   }
  ],
  "hit": {
@@ -103,15 +478,23 @@
   "curl": 1.9,
   "pull": 2.45,
   "lensIn": 2.6,
+  "titleOut": [
+   2.55,
+   2.9
+  ],
   "zoom": 3.6,
   "tap": 4.5,
+  "spots": [
+   5.198,
+   5.518,
+   5.938
+  ],
   "sweet": 7,
-  "sigA": 8,
-  "sigB": 8.9,
-  "straw": 9.2,
-  "sip": 10.2,
-  "lensOut": 10.3,
-  "push": 10.6,
+  "sigA": 7.7299999999999995,
+  "sigB": 9.31,
+  "straw": 9.41,
+  "sip": 10.31,
+  "lensOut": 10.757,
   "wow": 11.75,
   "shoe": [
    12.5,
@@ -131,16 +514,320 @@
    13.8,
    14.15
   ],
-  "irisA": 13.5,
-  "irisB": 13.8,
   "stamp": 14.3,
-  "fly": 16.8,
-  "land": 17.6,
-  "sipPage": 18.5,
-  "mmm": 19.65,
-  "recall": 21,
-  "takeoff": 21.25,
-  "spot": 21.55,
-  "loop": 22
+  "counts": [
+   14.6,
+   14.96
+  ],
+  "go": 16.32,
+  "fly": 16.75,
+  "land": 17.45,
+  "peek": [
+   18.9,
+   19.6
+  ],
+  "glow2": 19.779999999999998,
+  "straw2": 21.41,
+  "sipPage": 22.11,
+  "mmm": 22.757,
+  "recall": 24,
+  "takeoff": 24.25,
+  "spot": 24.55,
+  "loop": 25
+ },
+ "standard": "2026-11b",
+ "song": {
+  "key": "G",
+  "tonic": 7,
+  "film": 120,
+  "parts": [
+   {
+    "t0": 0,
+    "t1": 2.75,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "G D"
+   },
+   {
+    "t0": 2.75,
+    "t1": 4.3,
+    "bpm": 128,
+    "beat": 0.46875,
+    "origin": 2.75,
+    "meter": 4,
+    "chords": "C D"
+   },
+   {
+    "t0": 4.3,
+    "t1": 7.1,
+    "bpm": 108,
+    "beat": 0.555556,
+    "origin": 4.3,
+    "meter": 4,
+    "chords": "G Em C D"
+   },
+   {
+    "t0": 7.1,
+    "t1": 19.6,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "D G Em C"
+   },
+   {
+    "t0": 19.6,
+    "t1": 25,
+    "bpm": 120,
+    "beat": 0.5,
+    "origin": 0,
+    "meter": 4,
+    "chords": "D G Em D"
+   }
+  ],
+  "chart": [
+   [
+    0,
+    2,
+    "G"
+   ],
+   [
+    2,
+    2.75,
+    "D"
+   ],
+   [
+    2.75,
+    4.3,
+    "C"
+   ],
+   [
+    4.3,
+    6.522,
+    "G"
+   ],
+   [
+    6.522,
+    7.1,
+    "Em"
+   ],
+   [
+    7.1,
+    8,
+    "D"
+   ],
+   [
+    8,
+    10,
+    "G"
+   ],
+   [
+    10,
+    12,
+    "Em"
+   ],
+   [
+    12,
+    14,
+    "C"
+   ],
+   [
+    14,
+    16,
+    "D"
+   ],
+   [
+    16,
+    18,
+    "G"
+   ],
+   [
+    18,
+    19.6,
+    "Em"
+   ],
+   [
+    19.6,
+    20,
+    "D"
+   ],
+   [
+    20,
+    22,
+    "G"
+   ],
+   [
+    22,
+    24,
+    "Em"
+   ],
+   [
+    24,
+    25,
+    "D"
+   ]
+  ],
+  "motif": [
+   {
+    "b": 0,
+    "d": 0.5,
+    "s": 7
+   },
+   {
+    "b": 0.5,
+    "d": 0.5,
+    "s": 7
+   },
+   {
+    "b": 1,
+    "d": 0.5,
+    "s": 9
+   },
+   {
+    "b": 1.5,
+    "d": 1,
+    "s": 7
+   }
+  ]
+ },
+ "beats": [
+  {
+   "id": "hook",
+   "t0": 0,
+   "t1": 2.85,
+   "what": "Flutter dậm chân lên miếng dưa, cái vòi tự bung ra như lò xo; \"What if your socks could taste your snack?\"; đốm sáng nháy ở bàn chân"
+  },
+  {
+   "id": "setup",
+   "t0": 2.85,
+   "t1": 4.458,
+   "what": "Máy kéo xa, Miss Loupe trượt vào: \"Let's zoom in!\", kính phóng vào bàn chân"
+  },
+  {
+   "id": "discovery",
+   "t0": 4.458,
+   "t1": 10.757,
+   "what": "Điểm nếm sáng lần lượt trên ba bàn chân · nước dưa: SWEET! · điệp khúc 1: tia \"ngọt\" chạy từ chân lên đầu, vòi duỗi ra hút"
+  },
+  {
+   "id": "surprise",
+   "t0": 10.757,
+   "t1": 19.6,
+   "what": "\"Wow!\" Miss Loupe gõ giày… chẳng nếm được gì; chụp sticker; Albie \"Six legs? In you go!\"; Flutter đậu lên trang giấy của Albie: \"Not my pages!\""
+  },
+  {
+   "id": "payoff",
+   "t0": 19.6,
+   "t1": 23.38,
+   "what": "Miss Loupe soi kính vào chân Flutter trên trang: điểm nếm sáng, vòi duỗi ra; điệp khúc lần 2 (trẻ đọc theo); \"Mmm!\""
+  },
+  {
+   "id": "cta",
+   "t0": 23.38,
+   "t1": 25,
+   "what": "\"What would YOUR feet taste?\"; chữ móc trở lại; Flutter bay vụt vào ống kính, đốm mắt mở ra khung đầu"
+  }
+ ],
+ "shots": [
+  {
+   "t": 0,
+   "kind": "trung, góc thấp: Flutter hạ xuống miếng dưa, chữ móc ở giữa phía trên",
+   "why": "hành động ở khung 0, chữ móc nảy"
+  },
+  {
+   "t": 0.76,
+   "kind": "đẩy nhanh vào đầu Flutter khi vòi bung; Flutter cúi nhìn cái vòi rồi quay ra \"hả?\"",
+   "why": "bí ẩn đọc bằng mắt, nhân vật phản ứng"
+  },
+  {
+   "t": 2.45,
+   "kind": "kéo xa, Miss Loupe trượt vào",
+   "why": "lộ cả miếng dưa, khăn picnic"
+  },
+  {
+   "t": 3.6,
+   "kind": "kính phóng ×3 vào bàn chân",
+   "why": "\"Let's zoom in!\": vào bí mật"
+  },
+  {
+   "t": 5.198,
+   "kind": "lia trong kính qua ba bàn chân, điểm nếm sáng lần lượt",
+   "why": "bí mật 1: chân có điểm nếm"
+  },
+  {
+   "t": 7,
+   "kind": "nước dưa dâng lên chân, chữ SWEET!, kính phóng thêm",
+   "why": "chân nếm thấy ngọt"
+  },
+  {
+   "t": 8.03,
+   "kind": "kính trượt theo tia \"ngọt\" từ chân lên đầu",
+   "why": "điệp khúc 1: nguyên nhân → kết quả"
+  },
+  {
+   "t": 9.41,
+   "kind": "kính ở đầu: vòi duỗi ra, hút",
+   "why": "\"Out comes the straw!\""
+  },
+  {
+   "t": 11.057,
+   "kind": "kính rời đi, máy đẩy vào Miss Loupe",
+   "why": "nhịp \"ồ\""
+  },
+  {
+   "t": 12.05,
+   "kind": "Miss Loupe nhìn xuống giày, gõ hai cái, nhún vai",
+   "why": "gag: người không nếm bằng chân"
+  },
+  {
+   "t": 13,
+   "kind": "lia về Flutter, kính \"chụp\" → match cut qua sticker → trang sổ",
+   "why": "chuyển cảnh kính → sổ có chuyển động nối"
+  },
+  {
+   "t": 14.6,
+   "kind": "đẩy nhẹ vào Albie, đầu trang đếm chân trên sticker; nảy lên đúng \"go!\", sticker lắc",
+   "why": "câu cửa miệng có hành động"
+  },
+  {
+   "t": 16.75,
+   "kind": "Flutter bay vào, đậu lên trang giấy-tay của Albie",
+   "why": "mở gag (đạo cụ: cái vòi đã thấy ở móc)"
+  },
+  {
+   "t": 17.62,
+   "kind": "Albie giật mình vui, các tab dựng lên: \"Not my pages!\"",
+   "why": "bất ngờ, đúng tật của Albie"
+  },
+  {
+   "t": 18.9,
+   "kind": "lùi máy sang phải: Miss Loupe trượt vào với kính",
+   "why": "người nói của điệp khúc 2 có trên hình"
+  },
+  {
+   "t": 19.979999999999997,
+   "kind": "kính soi chân Flutter trên trang: điểm nếm sáng",
+   "why": "điệp khúc 2: \"Sweet on the feet?\""
+  },
+  {
+   "t": 21.41,
+   "kind": "vòi duỗi ra hút góc trang",
+   "why": "\"Out comes the straw!\" lần 2, trẻ đọc theo"
+  },
+  {
+   "t": 23.48,
+   "kind": "bóng thoại \"Mmm!\"; đẩy vào Miss Loupe, cô quay ra hỏi; trang sổ trượt lên, chữ móc trở lại; Flutter bay vụt vào ống kính",
+   "why": "câu hỏi kết cho trẻ trả lời to, vòng lặp liền"
+  }
+ ],
+ "secret": {
+  "kw": [
+   "feet",
+   "taste",
+   "sweet",
+   "straw"
+  ]
  }
 }

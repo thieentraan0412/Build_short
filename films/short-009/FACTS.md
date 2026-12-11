@@ -7,7 +7,7 @@ Mỗi điều nói hoặc cho thấy trong phim có nguồn trích nguyên văn 
 - **[WB]** Wikipedia, *Beetle* (mã nguồn bài): https://en.wikipedia.org/w/index.php?title=Beetle&action=raw
 - **[WF]** Wikipedia, *Firefly* (mã nguồn bài): https://en.wikipedia.org/w/index.php?title=Firefly&action=raw
 
-## 0. Móc: "Which one is a fly?" — Blink: "Me! I'm a firefly!" — "Nope!"
+## 0. Móc: "Which one is a fly?" — Blink: "Me, me! I'm a firefly!" — "Nope!"
 
 - **Trong hình:** Fizz (ruồi) đáp xuống cạnh Blink (đom đóm). Blink đoán sai vì tên mình có chữ "fly".
 - **Trích nguyên văn:**
@@ -48,12 +48,23 @@ Mỗi điều nói hoặc cho thấy trong phim có nguồn trích nguyên văn 
 - **Trích nguyên văn:** [WB] "When viewed from below, the thorax is that part from which all three pairs of legs and both pairs of wings arise."
 - **Kết luận:** **[Đã kiểm]** (câu cửa miệng của kênh).
 
-## 4. Gag: Fizz bắt chước — "Nice try, Fizz!"
+## 4. Gag: Fizz bắt chước (bản 11/2026b: câu "Nice try, Fizz!" bỏ, điệp khúc lần 2 thay vào)
 
 - **Trong hình:** Fizz nhấc hai cánh như tấm cánh, gồng đuôi cho sáng, chỉ ra một tia "xì".
 - **Giới hạn:** chuyện đùa. Ruồi nhà không phát sáng; phim không nói ruồi phát sáng được. Tia "xì" là cường điệu hoạt hình cho "cố mà không được".
 - **Kết luận:** hư cấu, có chủ đích.
 
-## 5. Câu hỏi kết: "How many wings does a fly have?"
+## 5. Câu hỏi kết: "How many wings on a fly?"
 
+- (26/11/2026) Rút gọn từ "How many wings does a fly have?" để đọc chậm trong ≤ 2 s; nghĩa không đổi.
 - Đáp án trẻ hô to: "Two!" (mục 1).
+
+## 6. Điệp khúc (26/11/2026, chuẩn 11/2026b): "Count the wings to find the fly!"
+
+- **Trong hình:** lần 1 trong kính, Fizz vỗ hai cánh, số 1, 2 bật lên; lần 2 sau gag, Fizz vỗ đúng hai cánh, số 1, 2 bật trên cánh.
+- **Trích nguyên văn:**
+  - [WFL] "The possession of a single pair of wings distinguishes most true flies from other insects with "fly" in their names."
+  - [WFL] "named for the single pair of wings"
+- **Giới hạn:** nguồn nói "most true flies" (không phải mọi ruồi: có loài ruồi thứ cấp không cánh, mục 1). Điệp khúc là một cách làm cho trẻ ("đếm cánh để tìm ruồi"), không nói "con nào hai cánh cũng là ruồi"; lời không đổi kiến thức để vào nhịp.
+- **Kết luận:** **[Đã kiểm]**.
+

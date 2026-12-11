@@ -1,0 +1,70 @@
+[
+ {
+  "t0": 3.149,
+  "t1": 5.749,
+  "text": "One, two, three, four, five, six!",
+  "em": [
+   "six"
+  ]
+ },
+ {
+  "t0": 5.95,
+  "t1": 7.81,
+  "text": "BZZT! Not a bug!",
+  "em": [
+   "not",
+   "bug"
+  ]
+ },
+ {
+  "t0": 7.898,
+  "t1": 10.038,
+  "text": "It's a tiny ice crystal!",
+  "em": [
+   "ice",
+   "crystal"
+  ]
+ },
+ {
+  "t0": 10.13,
+  "t1": 13.11,
+  "text": "Six icy arms, not six legs!",
+  "em": [
+   "six",
+   "icy",
+   "arms",
+   "six",
+   "legs"
+  ]
+ },
+ {
+  "t0": 16.05,
+  "t1": 17.89,
+  "text": "Now... zero arms!",
+  "em": [
+   "zero"
+  ]
+ },
+ {
+  "t0": 18.13,
+  "t1": 21.11,
+  "text": "Six icy arms, not six legs!",
+  "em": [
+   "six",
+   "icy",
+   "arms",
+   "six",
+   "legs"
+  ]
+ },
+ {
+  "t0": 21.38,
+  "t1": 23.12,
+  "text": "Can YOU count its arms?",
+  "em": [
+   "you",
+   "count",
+   "arms"
+  ]
+ }
+]
